@@ -1,6 +1,6 @@
 # DNL mathématiques en espagnol au lycée | Parcours 90 h
 
-[Consulter le site](https://hadrim-dnl.github.io/mathematiques-espagnol/) · [Dépôt GitHub](https://github.com/hadrim-Dnl/mathematiques-espagnol) · [Sitemap](https://hadrim-dnl.github.io/mathematiques-espagnol/sitemap.xml) · [robots.txt](https://hadrim-dnl.github.io/mathematiques-espagnol/robots.txt)
+[Consulter le site](https://hadrim-dnl.github.io/mathematiques-espagnol/) · [Dépôt GitHub](https://github.com/hadrim-Dnl/mathematiques-espagnol) · [Sitemap](https://hadrim-dnl.github.io/mathematiques-espagnol/sitemap.xml) · [robots.txt](https://hadrim-dnl.github.io/robots.txt)
 
 ## Présentation
 
@@ -13,6 +13,21 @@ Ressources pédagogiques bilingues français-espagnol pour l'enseignement des ma
 - numération précolombienne, géométrie de l'Alhambra, Potosí et inflation, statistiques et muralisme, Gaudí, Borges, musique et festivités hispaniques ;
 - pages bilingues reliées par `hreflang`.
 
+## Champs disciplinaires | Ámbitos disciplinares
+
+Le parcours mobilise **sept ensembles disciplinaires complémentaires** :
+
+1. **Mathématiques / Matemáticas** : numération, calcul algébrique, équations, inéquations, proportionnalité, géométrie plane et spatiale, transformations, trigonométrie, fonctions, second degré, dérivation, suites, probabilités, statistiques, logique, combinatoire et modélisation.
+2. **Espagnol scientifique / Español científico** : lexique bilingue, description, justification, argumentation, médiation, interaction et présentation orale, avec une progression CECRL/MCER A2 → B1 → B2.
+3. **Histoire, géographie et patrimoine / Historia, geografía y patrimonio** : civilisations précolombiennes, Al-Ándalus, Potosí, routes commerciales, démographie, urbanisme latino-américain, fêtes et traditions.
+4. **Arts et architecture / Artes y arquitectura** : Alhambra, art mudéjar, Antoni Gaudí, muralisme mexicain, art cinétique latino-américain, art numérique, fractales et art conceptuel.
+5. **Littérature et humanités / Literatura y humanidades** : Jorge Luis Borges, Octavio Paz, labyrinthes, infini, poésie, réalisme magique, narration et lecture critique.
+6. **Musique, sciences et numérique / Música, ciencias y tecnología digital** : rythme, proportions, périodicité, fonctions, signaux, algorithmique, simulations, stylométrie, corpus et humanités numériques.
+7. **Sciences sociales et économiques / Ciencias sociales y económicas** : commerce, monnaies, pourcentages, inflation, indicateurs démographiques, représentation des données, corrélation et causalité.
+
+> Les contextes culturels ne sont pas décoratifs : ils servent de sources, de situations-problèmes et de supports de communication scientifique.  
+> Los contextos culturales no son decorativos: funcionan como fuentes, situaciones problemáticas y soportes de comunicación científica.
+
 ## Référencement technique
 
 Le site utilise :
@@ -22,7 +37,7 @@ Le site utilise :
 - des titres et descriptions propres à chaque ressource ;
 - Open Graph et Twitter Cards ;
 - des données structurées Schema.org de type `WebSite`, `WebPage`, `Course`, `BreadcrumbList` ou `EducationalOrganization` selon les pages ;
-- [`sitemap.xml`](https://hadrim-dnl.github.io/mathematiques-espagnol/sitemap.xml) et [`robots.txt`](https://hadrim-dnl.github.io/mathematiques-espagnol/robots.txt).
+- [`sitemap.xml`](https://hadrim-dnl.github.io/mathematiques-espagnol/sitemap.xml) et [`robots.txt`](https://hadrim-dnl.github.io/robots.txt).
 
 Après ajout, suppression ou renommage d'une page :
 
