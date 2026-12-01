@@ -60,3 +60,12 @@ Mohammed HADRI, projet pédagogique de DNL mathématiques-espagnol au lycée.
 ## Licence
 
 Les conditions de réutilisation restent à préciser. Les licences des textes, images, médias et documents tiers doivent être vérifiées avant redistribution.
+
+
+### Maintenance SEO et maillage interne
+
+- Conserver une canonical autoréférente et une `og:url` identique sur chaque page.
+- Vérifier les paires `hreflang` françaises et espagnoles après chaque renommage.
+- Maintenir les liens précédent/accueil/suivant entre les six modules de Seconde.
+- Régénérer `sitemap.xml` après ajout ou suppression et ne dater `lastmod` qu’après une modification réelle.
+- Tester les URL prioritaires dans Google Search Console après publication.
