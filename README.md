@@ -1,14 +1,11 @@
 # DNL mathématiques en espagnol au lycée | Parcours 90 h
 
-[![Site GitHub Pages](https://img.shields.io/badge/site-GitHub%20Pages-222?logo=githubpages&logoColor=white)](https://hadrim-dnl.github.io/mathematiques-espagnol/)
-[![Dépôt GitHub](https://img.shields.io/badge/dépôt-GitHub-181717?logo=github)](https://github.com/hadrim-Dnl/mathematiques-espagnol)
-[![GitHub last commit](https://img.shields.io/github/last-commit/hadrim-Dnl/mathematiques-espagnol)](https://github.com/hadrim-Dnl/mathematiques-espagnol/commits/)
-[![GitHub repo size](https://img.shields.io/github/repo-size/hadrim-Dnl/mathematiques-espagnol)](https://github.com/hadrim-Dnl/mathematiques-espagnol)
-[![GitHub issues](https://img.shields.io/github/issues/hadrim-Dnl/mathematiques-espagnol)](https://github.com/hadrim-Dnl/mathematiques-espagnol/issues)
+[![Site GitHub Pages](https://img.shields.io/badge/site-GitHub%20Pages-222222?logo=githubpages&logoColor=white)](https://hadrim-dnl.github.io/mathematiques-espagnol/)
+[![Dépôt GitHub](https://img.shields.io/badge/dépôt-GitHub-181717?logo=github&logoColor=white)](https://github.com/hadrim-Dnl/mathematiques-espagnol)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/fr/docs/Web/HTML)
-[![Langues](https://img.shields.io/badge/langues-français%20%7C%20español-0b7285)](https://hadrim-dnl.github.io/mathematiques-espagnol/)
-[![Sitemap](https://img.shields.io/badge/SEO-sitemap.xml-success)](https://hadrim-dnl.github.io/mathematiques-espagnol/sitemap.xml)
-[![robots.txt](https://img.shields.io/badge/SEO-robots.txt-success)](https://hadrim-dnl.github.io/mathematiques-espagnol/robots.txt)
+[![Langues](https://img.shields.io/badge/langues-français%20%7C%20español-0B7285)](https://hadrim-dnl.github.io/mathematiques-espagnol/)
+[![Sitemap XML](https://img.shields.io/badge/SEO-sitemap.xml-2EA44F)](https://hadrim-dnl.github.io/mathematiques-espagnol/sitemap.xml)
+[![robots.txt](https://img.shields.io/badge/SEO-robots.txt-2EA44F)](https://hadrim-dnl.github.io/mathematiques-espagnol/robots.txt)
 
 Ce dépôt rassemble des ressources pédagogiques destinées à l'enseignement des **mathématiques en espagnol au lycée**, dans le cadre de la **DNL (discipline non linguistique)**. Le site propose un parcours bilingue français-espagnol organisé pour accompagner les apprentissages mathématiques, linguistiques et culturels.
 
