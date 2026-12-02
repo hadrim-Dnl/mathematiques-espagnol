@@ -1,9 +1,6 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
-<head>
-<link href="https://hadrim-dnl.github.io/mathematiques-espagnol/17-Fichas-Curso-C%C3%A1lculos-Estad%C3%ADsticos.html" rel="canonical"/>
-
-
+<head><link href="https://hadrim-dnl.github.io/mathematiques-espagnol/17-Fichas-Curso-C%C3%A1lculos-Estad%C3%ADsticos.html" rel="canonical"/>
 
 <link crossorigin="anonymous" href="https://commons.wikimedia.org" rel="preconnect"/><link href="//commons.wikimedia.org" rel="dns-prefetch"/>
 <meta charset="utf-8"/>
@@ -11,7 +8,7 @@
 <link href="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%0A%3Ctitle%3EBandera%20de%20Espa%C3%B1a%3C%2Ftitle%3E%0A%3Cdesc%3EFavicon%20con%20tres%20franjas%20horizontales%20roja%2C%20amarilla%20y%20roja.%3C%2Fdesc%3E%0A%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2210%22%20fill%3D%22%23AA151B%22%2F%3E%0A%3Crect%20y%3D%2216%22%20width%3D%2264%22%20height%3D%2232%22%20fill%3D%22%23F1BF00%22%2F%3E%0A%3Crect%20x%3D%220.75%22%20y%3D%220.75%22%20width%3D%2262.5%22%20height%3D%2262.5%22%20rx%3D%229.25%22%0A%20%20%20%20%20%20fill%3D%22none%22%20stroke%3D%22%237A1015%22%20stroke-width%3D%221.5%22%2F%3E%0A%3C%2Fsvg%3E" id="favicon-drapeau-espagnol" rel="icon" type="image/svg+xml"/>
 <meta content="Ficha Curso DNL Matemáticas en español sobre media, mediana, cuartiles, dispersión y elección de indicadores." name="description"/>
 <title>Cálculos estadísticos: indicadores, dispersión e interpretación | Ficha de curso DNL</title>
-<meta content="noindex, nofollow" name="robots"/><link as="image" fetchpriority="high" href="https://commons.wikimedia.org/wiki/Special:FilePath/Playfair%20TimeSeries-1.png?width=1280" imagesizes="100vw" imagesrcset="https://commons.wikimedia.org/wiki/Special:FilePath/Playfair%20TimeSeries-1.png?width=480 480w, https://commons.wikimedia.org/wiki/Special:FilePath/Playfair%20TimeSeries-1.png?width=768 768w, https://commons.wikimedia.org/wiki/Special:FilePath/Playfair%20TimeSeries-1.png?width=1024 1024w, https://commons.wikimedia.org/wiki/Special:FilePath/Playfair%20TimeSeries-1.png?width=1280 1280w, https://commons.wikimedia.org/wiki/Special:FilePath/Playfair%20TimeSeries-1.png?width=1600 1600w" rel="preload"/>
+<link as="image" fetchpriority="high" href="https://commons.wikimedia.org/wiki/Special:FilePath/Playfair%20TimeSeries-1.png?width=1280" imagesizes="100vw" imagesrcset="https://commons.wikimedia.org/wiki/Special:FilePath/Playfair%20TimeSeries-1.png?width=480 480w, https://commons.wikimedia.org/wiki/Special:FilePath/Playfair%20TimeSeries-1.png?width=768 768w, https://commons.wikimedia.org/wiki/Special:FilePath/Playfair%20TimeSeries-1.png?width=1024 1024w, https://commons.wikimedia.org/wiki/Special:FilePath/Playfair%20TimeSeries-1.png?width=1280 1280w, https://commons.wikimedia.org/wiki/Special:FilePath/Playfair%20TimeSeries-1.png?width=1600 1600w" rel="preload"/>
 <style id="styles-uiux-wcag-22-aa">:root{
   color-scheme:light;
   --ink:#18333b;--muted:#53656a;--page:#eef7f7;--paper:#fffefb;--soft:#e6f3f3;
@@ -301,11 +298,32 @@ nav,.nav{max-width:100%}.nav-inner,body>nav{display:flex;flex-wrap:wrap;justify-
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}:where(*,*::before,*::after){animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 @media(forced-colors:active){:where(a,button,input,textarea,select,summary,[tabindex]):focus-visible{outline:3px solid Highlight!important}}
 @media print{nav,.nav,.skip,.skip-link,.print-actions,.actions,.no-print,header.ui-header-final>.ui-hero-actions{display:none!important}body{color:#111!important;background:#fff!important;font-size:10pt!important}header.ui-header-final>.ui-hero-media{display:none!important}header.ui-header-final>.ui-hero-title{padding:.5cm!important}header.ui-header-final>.ui-hero-title h1{color:#111!important}article,section,figure,table,details{break-inside:avoid;page-break-inside:avoid}thead{display:table-header-group}}
+</style><meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/><meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="googlebot"/><meta content="https://hadrim-dnl.github.io/mathematiques-espagnol/17-Fichas-Curso-C%C3%A1lculos-Estad%C3%ADsticos.html" property="og:url"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": ["WebPage", "LearningResource"], "name": "Cálculos estadísticos: indicadores, dispersión e interpretación", "headline": "Cálculos estadísticos: indicadores, dispersión e interpretación | Ficha de curso DNL", "description": "Ficha Curso DNL Matemáticas en español sobre media, mediana, cuartiles, dispersión y elección de indicadores.", "url": "https://hadrim-dnl.github.io/mathematiques-espagnol/17-Fichas-Curso-C%C3%A1lculos-Estad%C3%ADsticos.html", "inLanguage": "es", "isAccessibleForFree": true, "learningResourceType": "course", "educationalLevel": "Lycée", "publisher": {"@type": "EducationalOrganization", "name": "Lycée-Pensionnat Sacré-Cœur, Reims"}}</script><style id="audit-final-wcag-seo">
+/* Couche finale vérifiée : mobile-first, WCAG 2.2 AA et impression */
+html,body{max-width:100%;overflow-x:hidden!important}
+:where(header,nav,main,section,article,aside,footer,div,figure,details){min-width:0}
+:where(img,picture,svg,video,canvas,iframe){max-width:100%;height:auto}
+:where(a,button,input,textarea,select,summary,[tabindex]):focus-visible{outline:3px solid var(--focus,#ffbf47)!important;outline-offset:3px!important}
+:where(button,nav a,.nav a,summary){min-height:2.75rem}
+.nav-inner,body>nav{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:.45rem!important;overflow:visible!important;max-width:100%!important}
+.nav strong,.nav-title,body>nav>strong{grid-column:1/-1!important;text-align:center!important;white-space:normal!important}
+.nav a,body>nav>a{width:100%!important;min-width:0!important;white-space:normal!important;text-align:center!important}
+.table-wrap{width:100%;max-width:100%;overflow-x:auto!important;scrollbar-gutter:stable;overscroll-behavior-inline:contain;-webkit-overflow-scrolling:touch}
+.table-wrap:focus-visible{outline:3px solid var(--focus,#ffbf47);outline-offset:2px}
+.grid>*,.cuadricula>*,.gallery>*,.video-grid>*,.cols>*,.coh-grid>*{min-width:0}
+.actions,.acciones,.print-actions{display:grid;grid-template-columns:minmax(0,1fr);gap:.65rem}.actions>*,.acciones>*,.print-actions>*{width:100%}
+.gallery-item img,.card img,.tarjeta img,figure img{max-width:100%;height:auto!important;object-fit:contain!important;object-position:center!important;filter:none!important;opacity:1!important;transform:none!important}
+footer,footer.footer{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;width:100%!important;text-align:center!important}
+footer>*,footer.footer>*{width:100%!important;max-width:var(--max,76rem)!important;margin-inline:auto!important;text-align:center!important}
+@media(min-width:23.4375rem){.nav-inner,body>nav{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(min-width:48rem){.nav-inner,body>nav{grid-template-columns:repeat(3,minmax(0,1fr))!important}.actions,.acciones,.print-actions{display:flex;flex-wrap:wrap;justify-content:center}.actions>*,.acciones>*,.print-actions>*{width:auto}}
+@media(min-width:64rem){.nav-inner,body>nav{display:flex!important;flex-wrap:wrap!important;justify-content:center!important}.nav a,body>nav>a{width:auto!important}}
+@media(max-width:23.4375rem){main,.container{width:100%!important;padding-inline:.75rem!important}.grid,.cuadricula,.gallery,.video-grid,.cols,.coh-grid{grid-template-columns:minmax(0,1fr)!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{html,body{overflow:visible!important}nav,.nav,.skip,.skip-link,.no-print,.sin-imprimir,.actions,.acciones,.print-actions,button{display:none!important}.table-wrap{overflow:visible!important;border:0!important}.table-wrap table{min-width:0!important;width:100%!important}thead{display:table-header-group}footer{display:block!important;color:#111!important;background:#fff!important;border-top:1px solid #333!important;text-align:center!important}footer>*{color:#111!important;text-align:center!important}}
 </style></head>
 <body><a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
 <header class="hero hero-photo-below ui-header-final" id="top">
-
-
 <figure class="ui-hero-media"><a aria-label="Abrir el gráfico histórico de William Playfair en una pestaña nueva" href="https://commons.wikimedia.org/wiki/File:Playfair_TimeSeries-1.png" rel="noopener noreferrer" target="_blank" title="Abrir el gráfico histórico de William Playfair en una pestaña nueva"><img alt="Gráfico cronológico histórico de William Playfair" decoding="async" fetchpriority="high" src="https://commons.wikimedia.org/wiki/Special:FilePath/Playfair%20TimeSeries-1.png?width=1600"/></a></figure><div class="ui-hero-title"><h1 id="titulo-principal">Cálculos estadísticos: indicadores, dispersión e interpretación</h1></div></header>
 <nav aria-label="Navegación por las secciones de la ficha" class="nav"><div class="nav-inner"><strong>Navegación</strong><a href="#formulario">Formulario</a><a href="#tendencia">Tendencia central</a><a href="#dispersion">Dispersión</a><a href="#decision">Decidir</a><a href="#plantillas">Plantillas</a><a href="#errores">Errores</a><a href="#entrenamiento-matematico">Entrenamiento</a><a href="#extensiones">Extensiones</a></div></nav>
 <main id="contenido-principal" tabindex="-1">
