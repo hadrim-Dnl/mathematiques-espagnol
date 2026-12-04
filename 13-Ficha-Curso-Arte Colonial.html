@@ -415,7 +415,138 @@ nav,.nav{max-width:100%}.nav-inner,body>nav{display:flex;flex-wrap:wrap;justify-
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}:where(*,*::before,*::after){animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 @media(forced-colors:active){:where(a,button,input,textarea,select,summary,[tabindex]):focus-visible{outline:3px solid Highlight!important}}
 @media print{nav,.nav,.skip,.skip-link,.print-actions,.actions,.no-print,header.ui-header-final>.ui-hero-actions{display:none!important}body{color:#111!important;background:#fff!important;font-size:10pt!important}header.ui-header-final>.ui-hero-media{display:none!important}header.ui-header-final>.ui-hero-title{padding:.5cm!important}header.ui-header-final>.ui-hero-title h1{color:#111!important}article,section,figure,table,details{break-inside:avoid;page-break-inside:avoid}thead{display:table-header-group}}
-</style><meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/><meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="googlebot"/><meta content="https://hadrim-dnl.github.io/mathematiques-espagnol/13-Ficha-Curso-Arte%20Colonial.html" property="og:url"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": ["WebPage", "LearningResource"], "name": "Arte colonial hispanoamericano: proporciones, tercios, escala y perspectiva", "headline": "Arte colonial hispanoamericano: proporciones, tercios, escala y perspectiva | Curso DNL Matemáticas", "description": "Curso DNL de Matemáticas sobre arte colonial hispanoamericano: proporciones, regla de los tercios, escalas, áreas, semejanza, simetría y perspectiva.", "url": "https://hadrim-dnl.github.io/mathematiques-espagnol/13-Ficha-Curso-Arte%20Colonial.html", "inLanguage": "es", "isAccessibleForFree": true, "learningResourceType": "course", "educationalLevel": "Lycée", "publisher": {"@type": "EducationalOrganization", "name": "Lycée-Pensionnat Sacré-Cœur, Reims"}}</script><style id="related-resource-model">.related-resource{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:center;width:min(100%,76rem);margin:2rem auto;padding:1rem}.related-resource a{display:inline-flex;min-height:44px;align-items:center;justify-content:center;max-width:100%;padding:.7rem 1rem;border:2px solid currentColor;border-radius:999px;font-weight:800;text-align:center}@media(max-width:23.4375rem){.related-resource{flex-direction:column;width:calc(100% - 1.5rem)}.related-resource a{width:100%}}@media print{.related-resource{display:none!important}}</style></head>
+</style><meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/><meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="googlebot"/><meta content="https://hadrim-dnl.github.io/mathematiques-espagnol/13-Ficha-Curso-Arte%20Colonial.html" property="og:url"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": ["WebPage", "LearningResource"], "name": "Arte colonial hispanoamericano: proporciones, tercios, escala y perspectiva", "headline": "Arte colonial hispanoamericano: proporciones, tercios, escala y perspectiva | Curso DNL Matemáticas", "description": "Curso DNL de Matemáticas sobre arte colonial hispanoamericano: proporciones, regla de los tercios, escalas, áreas, semejanza, simetría y perspectiva.", "url": "https://hadrim-dnl.github.io/mathematiques-espagnol/13-Ficha-Curso-Arte%20Colonial.html", "inLanguage": "es", "isAccessibleForFree": true, "learningResourceType": "course", "educationalLevel": "Lycée", "publisher": {"@type": "EducationalOrganization", "name": "Lycée-Pensionnat Sacré-Cœur, Reims"}}</script><style id="related-resource-model">.related-resource{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:center;width:min(100%,76rem);margin:2rem auto;padding:1rem}.related-resource a{display:inline-flex;min-height:44px;align-items:center;justify-content:center;max-width:100%;padding:.7rem 1rem;border:2px solid currentColor;border-radius:999px;font-weight:800;text-align:center}@media(max-width:23.4375rem){.related-resource{flex-direction:column;width:calc(100% - 1.5rem)}.related-resource a{width:100%}}@media print{.related-resource{display:none!important}}</style>
+
+
+
+
+
+
+<!-- STYLE-OR-MAILLAGE-FIN-DEBUT -->
+<style id="style-or-maillage-fin">
+:root {
+  --maillage-or-clair: #f8d96a;
+  --maillage-or: #d4a72c;
+  --maillage-or-fonce: #725300;
+  --maillage-texte: #211800;
+  --maillage-focus: #005fcc;
+}
+
+/*
+  Maillage en bas des pages :
+  - seo-sequence-nav : parcours, module precedent, module suivant ;
+  - related-resource : fiche de cours, fiche de travail, retour au module.
+*/
+nav.seo-sequence-nav,
+nav.related-resource {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: .75rem !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: min(calc(100% - 1.5rem), 76rem) !important;
+  max-width: 76rem !important;
+  margin: 2rem auto !important;
+  padding: 1rem !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  text-align: center !important;
+}
+
+nav.seo-sequence-nav > a,
+nav.related-resource > a {
+  display: inline-flex !important;
+  min-width: 0 !important;
+  min-height: 2.75rem !important;
+  max-width: 100% !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: .75rem 1.1rem !important;
+  color: var(--maillage-texte) !important;
+  background: linear-gradient(
+    180deg,
+    var(--maillage-or-clair) 0%,
+    var(--maillage-or) 100%
+  ) !important;
+  border: 2px solid var(--maillage-or-fonce) !important;
+  border-radius: .8rem !important;
+  box-shadow: 0 .28rem .65rem rgb(70 48 0 / 24%) !important;
+  font: inherit !important;
+  font-weight: 850 !important;
+  line-height: 1.25 !important;
+  text-align: center !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  overflow-wrap: anywhere !important;
+  cursor: pointer !important;
+  touch-action: manipulation !important;
+  transition: transform 160ms ease, box-shadow 160ms ease,
+              color 160ms ease, background 160ms ease !important;
+}
+
+nav.seo-sequence-nav > a:hover,
+nav.related-resource > a:hover {
+  color: #ffffff !important;
+  background: var(--maillage-or-fonce) !important;
+  border-color: var(--maillage-or-fonce) !important;
+  box-shadow: 0 .42rem .9rem rgb(70 48 0 / 32%) !important;
+  transform: translateY(-1px) !important;
+}
+
+nav.seo-sequence-nav > a:focus-visible,
+nav.related-resource > a:focus-visible {
+  outline: 3px solid var(--maillage-focus) !important;
+  outline-offset: 3px !important;
+}
+
+nav.seo-sequence-nav > a:active,
+nav.related-resource > a:active {
+  box-shadow: none !important;
+  transform: translateY(0) !important;
+}
+
+nav.seo-sequence-nav > a[aria-current="page"],
+nav.related-resource > a[aria-current="page"] {
+  color: #ffffff !important;
+  background: var(--maillage-or-fonce) !important;
+  border-color: #3f2d00 !important;
+  box-shadow: inset 0 0 0 2px #fff0ad !important;
+}
+
+/* Mobile : un bouton par ligne, sans debordement horizontal. */
+@media (max-width: 23.4375rem) {
+  nav.seo-sequence-nav,
+  nav.related-resource {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: calc(100% - 1rem) !important;
+    padding: .5rem !important;
+  }
+
+  nav.seo-sequence-nav > a,
+  nav.related-resource > a {
+    width: 100% !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  nav.seo-sequence-nav > a,
+  nav.related-resource > a {
+    transition: none !important;
+  }
+}
+
+@media print {
+  nav.seo-sequence-nav,
+  nav.related-resource {
+    display: none !important;
+  }
+}
+</style>
+<!-- STYLE-OR-MAILLAGE-FIN-FIN -->
+
+</head>
 <body><a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
 <header aria-labelledby="titre-page" class="hero hero-photo-below ui-header-final" id="top" role="banner">
 <figure class="ui-hero-media"><a aria-label="Abrir la fotografía del interior barroco de la Iglesia de la Compañía de Quito en una pestaña nueva" class="img-link" href="https://commons.wikimedia.org/wiki/File:Iglesia_de_La_Compa%C3%B1%C3%ADa,_Quito,_Ecuador,_2015-07-22,_DD_149-151_HDR.JPG" rel="noopener noreferrer" target="_blank" title="Abrir la fotografía del interior barroco de la Iglesia de la Compañía de Quito en una pestaña nueva"><img alt="Interior barroco dorado de la Iglesia de la Compañía de Quito" decoding="async" fetchpriority="high" src="https://commons.wikimedia.org/wiki/Special:FilePath/Iglesia%20de%20La%20Compa%C3%B1%C3%ADa%2C%20Quito%2C%20Ecuador%2C%202015-07-22%2C%20DD%20149-151%20HDR.JPG?width=1600"/></a></figure><div class="ui-hero-title"><h1 id="titre-page">Arte colonial hispanoamericano: proporciones, tercios, escala y perspectiva</h1></div></header>

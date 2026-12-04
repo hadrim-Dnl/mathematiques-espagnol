@@ -305,5 +305,136 @@ footer>*,footer.footer>*{width:100%!important;max-width:var(--max,76rem)!importa
 @media(max-width:23.4375rem){main,.container{width:100%!important;padding-inline:.75rem!important}.grid,.cuadricula,.gallery,.video-grid,.cols,.coh-grid{grid-template-columns:minmax(0,1fr)!important}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media print{html,body{overflow:visible!important}nav,.nav,.skip,.skip-link,.no-print,.sin-imprimir,.actions,.acciones,.print-actions,button{display:none!important}.table-wrap{overflow:visible!important;border:0!important}.table-wrap table{min-width:0!important;width:100%!important}thead{display:table-header-group}footer{display:block!important;color:#111!important;background:#fff!important;border-top:1px solid #333!important;text-align:center!important}footer>*{color:#111!important;text-align:center!important}}
-</style><style id="related-resource-model">.related-resource{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:center;width:min(100%,76rem);margin:2rem auto;padding:1rem}.related-resource a{display:inline-flex;min-height:44px;align-items:center;justify-content:center;max-width:100%;padding:.7rem 1rem;border:2px solid currentColor;border-radius:999px;font-weight:800;text-align:center}@media(max-width:23.4375rem){.related-resource{flex-direction:column;width:calc(100% - 1.5rem)}.related-resource a{width:100%}}@media print{.related-resource{display:none!important}}</style></head><body><a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a><header class="hero hero-photo-below ui-header-final" id="top">
+</style><style id="related-resource-model">.related-resource{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:center;width:min(100%,76rem);margin:2rem auto;padding:1rem}.related-resource a{display:inline-flex;min-height:44px;align-items:center;justify-content:center;max-width:100%;padding:.7rem 1rem;border:2px solid currentColor;border-radius:999px;font-weight:800;text-align:center}@media(max-width:23.4375rem){.related-resource{flex-direction:column;width:calc(100% - 1.5rem)}.related-resource a{width:100%}}@media print{.related-resource{display:none!important}}</style>
+
+
+
+
+
+
+<!-- STYLE-OR-MAILLAGE-FIN-DEBUT -->
+<style id="style-or-maillage-fin">
+:root {
+  --maillage-or-clair: #f8d96a;
+  --maillage-or: #d4a72c;
+  --maillage-or-fonce: #725300;
+  --maillage-texte: #211800;
+  --maillage-focus: #005fcc;
+}
+
+/*
+  Maillage en bas des pages :
+  - seo-sequence-nav : parcours, module precedent, module suivant ;
+  - related-resource : fiche de cours, fiche de travail, retour au module.
+*/
+nav.seo-sequence-nav,
+nav.related-resource {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: .75rem !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: min(calc(100% - 1.5rem), 76rem) !important;
+  max-width: 76rem !important;
+  margin: 2rem auto !important;
+  padding: 1rem !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  text-align: center !important;
+}
+
+nav.seo-sequence-nav > a,
+nav.related-resource > a {
+  display: inline-flex !important;
+  min-width: 0 !important;
+  min-height: 2.75rem !important;
+  max-width: 100% !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: .75rem 1.1rem !important;
+  color: var(--maillage-texte) !important;
+  background: linear-gradient(
+    180deg,
+    var(--maillage-or-clair) 0%,
+    var(--maillage-or) 100%
+  ) !important;
+  border: 2px solid var(--maillage-or-fonce) !important;
+  border-radius: .8rem !important;
+  box-shadow: 0 .28rem .65rem rgb(70 48 0 / 24%) !important;
+  font: inherit !important;
+  font-weight: 850 !important;
+  line-height: 1.25 !important;
+  text-align: center !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  overflow-wrap: anywhere !important;
+  cursor: pointer !important;
+  touch-action: manipulation !important;
+  transition: transform 160ms ease, box-shadow 160ms ease,
+              color 160ms ease, background 160ms ease !important;
+}
+
+nav.seo-sequence-nav > a:hover,
+nav.related-resource > a:hover {
+  color: #ffffff !important;
+  background: var(--maillage-or-fonce) !important;
+  border-color: var(--maillage-or-fonce) !important;
+  box-shadow: 0 .42rem .9rem rgb(70 48 0 / 32%) !important;
+  transform: translateY(-1px) !important;
+}
+
+nav.seo-sequence-nav > a:focus-visible,
+nav.related-resource > a:focus-visible {
+  outline: 3px solid var(--maillage-focus) !important;
+  outline-offset: 3px !important;
+}
+
+nav.seo-sequence-nav > a:active,
+nav.related-resource > a:active {
+  box-shadow: none !important;
+  transform: translateY(0) !important;
+}
+
+nav.seo-sequence-nav > a[aria-current="page"],
+nav.related-resource > a[aria-current="page"] {
+  color: #ffffff !important;
+  background: var(--maillage-or-fonce) !important;
+  border-color: #3f2d00 !important;
+  box-shadow: inset 0 0 0 2px #fff0ad !important;
+}
+
+/* Mobile : un bouton par ligne, sans debordement horizontal. */
+@media (max-width: 23.4375rem) {
+  nav.seo-sequence-nav,
+  nav.related-resource {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: calc(100% - 1rem) !important;
+    padding: .5rem !important;
+  }
+
+  nav.seo-sequence-nav > a,
+  nav.related-resource > a {
+    width: 100% !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  nav.seo-sequence-nav > a,
+  nav.related-resource > a {
+    transition: none !important;
+  }
+}
+
+@media print {
+  nav.seo-sequence-nav,
+  nav.related-resource {
+    display: none !important;
+  }
+}
+</style>
+<!-- STYLE-OR-MAILLAGE-FIN-FIN -->
+
+</head><body><a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a><header class="hero hero-photo-below ui-header-final" id="top">
 <figure class="ui-hero-media"><a aria-label="Abrir el gráfico histórico de William Playfair en una pestaña nueva" href="https://commons.wikimedia.org/wiki/File:Playfair_TimeSeries-1.png" rel="noopener noreferrer" target="_blank" title="Abrir el gráfico histórico de William Playfair en una pestaña nueva"><img alt="Gráfico cronológico histórico de William Playfair" decoding="async" fetchpriority="high" src="https://commons.wikimedia.org/wiki/Special:FilePath/Playfair%20TimeSeries-1.png?width=1600"/></a></figure><div class="ui-hero-title"><h1 id="titulo-principal">Cálculos estadísticos: indicadores, dispersión e interpretación</h1></div></header><nav aria-label="Navegación por las secciones de la ficha" class="nav"><div class="nav-inner"><strong>Navegación</strong><a href="#objetivos">1. Objetivos</a><a href="#basico">2. Nivel 1</a><a href="#intermedio">3. Nivel 2</a><a href="#avanzado">4. Nivel 3</a><a href="#experto">5. Nivel 4</a><a href="#extensiones">6. Extensión</a><a href="#top">Arriba</a></div></nav><main id="contenido-principal" tabindex="-1"><section class="tarjeta" id="objetivos"><h2 id="1-objetivos-y-metodo">1. Objetivos y método</h2><p>Ordena cada serie, conserva la unidad, escribe el cálculo y formula una interpretación prudente.</p><p><strong>Convención de cuartiles:</strong> en la serie ordenada de n valores, Q1 es el valor de rango ⌈n/4⌉ y Q3 el valor de rango ⌈3n/4⌉.</p></section><section id="basico"><div class="titulo"><h2 id="2.-nivel-1--iniciacion">2. Nivel 1 — Iniciación</h2><p>Leer y calcular los indicadores centrales más sencillos.</p></div><article class="ejercicio basico" id="ex1"><h3 id="ejercicio-1">Ejercicio 1 — Media sencilla</h3><p>Las poblaciones de cinco barrios son 10 000, 12 000, 14 000, 16 000 y 18 000 habitantes. Calcula la media, conserva la unidad e indica qué aspecto de la distribución no describe este indicador.</p><div class="respuesta"><textarea aria-label="Respuesta del ejercicio 1: Media sencilla" data-answer="" id="ans1" placeholder="Escribe aquí tus cálculos, la unidad y una frase de interpretación..." rows="6"></textarea></div></article><article class="ejercicio basico" id="ex2"><h3 id="ejercicio-2">Ejercicio 2 — Mediana</h3><p>Las edades de cinco personas, ya ordenadas, son 8, 9, 10, 11 y 12 años. Determina la mediana y justifica por qué ocupa la posición central.</p><div class="respuesta"><textarea aria-label="Respuesta del ejercicio 2: Mediana" data-answer="" id="ans2" placeholder="Escribe aquí tus cálculos, la unidad y una frase de interpretación..." rows="6"></textarea></div></article><article class="ejercicio basico" id="ex3"><h3 id="ejercicio-3">Ejercicio 3 — Efecto de un valor extremo</h3><p>Compara las series A = 2, 3, 4, 5, 6 y B = 2, 3, 4, 5, 16. Calcula la media y la mediana de cada serie. Explica cómo influye el valor 16 en cada indicador.</p><div class="respuesta"><textarea aria-label="Respuesta del ejercicio 3: Efecto de un valor extremo" data-answer="" id="ans3" placeholder="Escribe aquí tus cálculos, la unidad y una frase de interpretación..." rows="6"></textarea></div></article><article class="ejercicio basico" id="ex4"><h3 id="ejercicio-4">Ejercicio 4 — Resumen estadístico</h3><p>Las calificaciones de un grupo se resumen así: media 7/10, mediana 7/10, mínimo 4/10 y máximo 10/10. Calcula el rango en puntos. Indica qué puede afirmarse y qué información no puede reconstruirse con estos cuatro indicadores.</p><div class="respuesta"><textarea aria-label="Respuesta del ejercicio 4: Resumen estadístico" data-answer="" id="ans4" placeholder="Escribe aquí tus cálculos, la unidad y una frase de interpretación..." rows="6"></textarea></div></article></section><section id="intermedio"><div class="titulo"><h2 id="3.-nivel-2--consolidacion">3. Nivel 2 — Consolidación</h2><p>Calcular, convertir unidades y elegir un indicador pertinente.</p></div><article class="ejercicio intermedio" id="ex5"><h3 id="ejercicio-5">Ejercicio 5 — Media de poblaciones</h3><p>Las poblaciones de cinco territorios, en millones de habitantes, son 12, 18, 20, 30 y 45. Calcula la media, clasifica los valores por debajo y por encima de ella y explica una limitación de este indicador.</p><div class="respuesta"><textarea aria-label="Respuesta del ejercicio 5: Media de poblaciones" data-answer="" id="ans5" placeholder="Escribe aquí tus cálculos, la unidad y una frase de interpretación..." rows="6"></textarea></div></article><article class="ejercicio intermedio" id="ex6"><h3 id="ejercicio-6">Ejercicio 6 — Mediana con número par</h3><p>Las poblaciones de seis municipios, en miles de habitantes, son 20, 24, 28, 32, 40 y 60. Calcula la mediana y exprésala también en habitantes.</p><div class="respuesta"><textarea aria-label="Respuesta del ejercicio 6: Mediana con número par" data-answer="" id="ans6" placeholder="Escribe aquí tus cálculos, la unidad y una frase de interpretación..." rows="6"></textarea></div></article><article class="ejercicio intermedio" id="ex7"><h3 id="ejercicio-7">Ejercicio 7 — Rango</h3><p>Las densidades de cinco territorios son 15, 22, 35, 50 y 80 hab./km². Calcula el rango e interpreta su significado y su límite.</p><div class="respuesta"><textarea aria-label="Respuesta del ejercicio 7: Rango" data-answer="" id="ans7" placeholder="Escribe aquí tus cálculos, la unidad y una frase de interpretación..." rows="6"></textarea></div></article><article class="ejercicio intermedio" id="ex8"><h3 id="ejercicio-8">Ejercicio 8 — Media o mediana</h3><p>Los ingresos mensuales de cinco personas son 900 €, 950 €, 1 000 €, 1 050 € y 6 000 €. Calcula la media y la mediana. Elige el indicador más pertinente para describir un ingreso típico y justifica tu elección.</p><div class="respuesta"><textarea aria-label="Respuesta del ejercicio 8: Media o mediana" data-answer="" id="ans8" placeholder="Escribe aquí tus cálculos, la unidad y una frase de interpretación..." rows="6"></textarea></div></article></section><section id="avanzado"><div class="titulo"><h2 id="4.-nivel-3--profundizacion-opcional">4. Nivel 3 — Profundización opcional</h2><p>Estudiar los cuartiles, el RIC y los posibles valores atípicos.</p></div><article class="ejercicio avanzado" id="ex9"><h3 id="ejercicio-9">Ejercicio 9 — Cuartiles</h3><p>Las poblaciones de nueve territorios, en millones de habitantes y ya ordenadas, son 8, 12, 15, 18, 20, 24, 30, 42 y 60. Aplica la convención indicada para obtener Q1 y Q3.</p><div class="respuesta"><textarea aria-label="Respuesta del ejercicio 9: Cuartiles" data-answer="" id="ans9" placeholder="Escribe aquí tus cálculos, la unidad y una frase de interpretación..." rows="6"></textarea></div></article><article class="ejercicio avanzado" id="ex10"><h3 id="ejercicio-10">Ejercicio 10 — Rango y RIC</h3><p>Con la serie del ejercicio 9, calcula el rango y el rango intercuartílico (RIC). Explica qué parte de la dispersión mide cada indicador.</p><div class="respuesta"><textarea aria-label="Respuesta del ejercicio 10: Rango y RIC" data-answer="" id="ans10" placeholder="Escribe aquí tus cálculos, la unidad y una frase de interpretación..." rows="6"></textarea></div></article><article class="ejercicio avanzado" id="ex11"><h3 id="ejercicio-11">Ejercicio 11 — Regla de 1,5 × RIC</h3><p>Se dan Q1 = 10 y Q3 = 30. Calcula el RIC y los límites Q1 − 1,5 × RIC y Q3 + 1,5 × RIC. Decide si 2 y 65 se señalan como posibles valores atípicos. No concluyas que un valor señalado deba eliminarse.</p><div class="respuesta"><textarea aria-label="Respuesta del ejercicio 11: Regla de Tukey" data-answer="" id="ans11" placeholder="Escribe aquí tus cálculos, la unidad y una frase de interpretación..." rows="6"></textarea></div></article><article class="ejercicio avanzado" id="ex12"><h3 id="ejercicio-12">Ejercicio 12 — Comparar media y mediana</h3><p>En una serie de poblaciones de países, la media es 57,2 millones de habitantes y la mediana es 31 millones. Calcula la diferencia y formula una interpretación prudente sin afirmar una causa ni asegurar la forma de la distribución.</p><div class="respuesta"><textarea aria-label="Respuesta del ejercicio 12: Distribución asimétrica" data-answer="" id="ans12" placeholder="Escribe aquí tus cálculos, la unidad y una frase de interpretación..." rows="6"></textarea></div></article></section><section id="experto"><div class="titulo"><h2 id="5.-nivel-4--desafio-opcional-guiado">5. Nivel 4 — Desafío opcional guiado</h2><p>Comparar centro y dispersión y auditar una interpretación.</p></div><article class="ejercicio experto" id="ex13"><h3 id="ejercicio-13">Ejercicio 13 — Valor típico</h3><p>Dos series de un mismo índice, sin unidad, son A = 10, 12, 14, 16, 18 y B = 10, 12, 14, 16, 100. Calcula la media y la mediana de cada serie. Elige el indicador más pertinente para representar un valor típico de B y justifica tu elección.</p><div class="respuesta"><textarea aria-label="Respuesta del ejercicio 13: Valor típico" data-answer="" id="ans13" placeholder="Escribe aquí tus cálculos, la unidad y una frase de interpretación..." rows="6"></textarea></div></article><article class="ejercicio experto" id="ex14"><h3 id="ejercicio-14">Ejercicio 14 — Centro y dispersión</h3><p>Dos regiones presentan valores de un mismo índice, sin unidad: A = 40, 42, 44, 46, 48 y B = 10, 20, 40, 60, 90. Calcula la media y el rango de cada serie. Compara su dispersión únicamente según el rango.</p><div class="respuesta"><textarea aria-label="Respuesta del ejercicio 14: Centro y dispersión" data-answer="" id="ans14" placeholder="Escribe aquí tus cálculos, la unidad y una frase de interpretación..." rows="6"></textarea></div></article><article class="ejercicio experto" id="ex15"><h3 id="ejercicio-15">Ejercicio 15 — Convención de cuartiles</h3><p>La serie ordenada es 2, 4, 5, 7, 9, 12, 15, 20. Calcula Q1 y Q3 con la convención indicada. Explica por qué un programa que utilice otra convención puede dar resultados diferentes.</p><div class="respuesta"><textarea aria-label="Respuesta del ejercicio 15: Convención de cuartiles" data-answer="" id="ans15" placeholder="Escribe aquí tus cálculos, la unidad y una frase de interpretación..." rows="6"></textarea></div></article><article class="ejercicio experto" id="ex16"><h3 id="ejercicio-16">Ejercicio 16 — Auditoría de una interpretación</h3><p>En una serie de poblaciones de países, la media es 57,2 millones de habitantes y la mediana es 31 millones. Evalúa la frase «La población típica es de 57,2 millones» y propón una reformulación prudente.</p><div class="respuesta"><textarea aria-label="Respuesta del ejercicio 16: Auditoría de una interpretación" data-answer="" id="ans16" placeholder="Escribe aquí tus cálculos, la unidad y una frase de interpretación..." rows="6"></textarea></div></article></section><details class="tarjeta extension" id="extensiones"><summary aria-expanded="false">6. Extensión</summary><p>Apoyos para relacionar el cálculo estadístico con la historia de la visualización de datos y con la lectura de un diagrama de caja.</p><div class="gallery"><div class="gallery-item"><a aria-label="Abrir la imagen: Diagrama de mortalidad de Florence Nightingale (se abre en una pestaña nueva)" class="img-link" href="https://commons.wikimedia.org/wiki/File:Nightingale-mortality.jpg" rel="noopener noreferrer" target="_blank" title="Abrir la imagen en una pestaña nueva"><img alt="Diagrama de mortalidad de Florence Nightingale" decoding="async" draggable="false" loading="lazy" referrerpolicy="no-referrer" sizes="(min-width: 1024px) 50vw, 100vw" src="https://commons.wikimedia.org/wiki/Special:FilePath/Nightingale-mortality.jpg?width=768" srcset="https://commons.wikimedia.org/wiki/Special:FilePath/Nightingale-mortality.jpg?width=480 480w, https://commons.wikimedia.org/wiki/Special:FilePath/Nightingale-mortality.jpg?width=768 768w, https://commons.wikimedia.org/wiki/Special:FilePath/Nightingale-mortality.jpg?width=1024 1024w, https://commons.wikimedia.org/wiki/Special:FilePath/Nightingale-mortality.jpg?width=1280 1280w, https://commons.wikimedia.org/wiki/Special:FilePath/Nightingale-mortality.jpg?width=1600 1600w"/></a><div class="caption">Diagrama polar de Florence Nightingale: identifica la variable, las categorías, la escala y el período antes de interpretar las áreas.</div></div><div class="gallery-item"><a aria-label="Abrir la imagen: Diagrama de caja comparado con una distribución (se abre en una pestaña nueva)" class="img-link" href="https://commons.wikimedia.org/wiki/File:Boxplot_vs_PDF.png" rel="noopener noreferrer" target="_blank" title="Abrir la imagen en una pestaña nueva"><img alt="Diagrama de caja comparado con una distribución" decoding="async" draggable="false" loading="lazy" referrerpolicy="no-referrer" sizes="(min-width: 1024px) 50vw, 100vw" src="https://commons.wikimedia.org/wiki/Special:FilePath/Boxplot%20vs%20PDF.png?width=768" srcset="https://commons.wikimedia.org/wiki/Special:FilePath/Boxplot%20vs%20PDF.png?width=480 480w, https://commons.wikimedia.org/wiki/Special:FilePath/Boxplot%20vs%20PDF.png?width=768 768w, https://commons.wikimedia.org/wiki/Special:FilePath/Boxplot%20vs%20PDF.png?width=1024 1024w, https://commons.wikimedia.org/wiki/Special:FilePath/Boxplot%20vs%20PDF.png?width=1280 1280w, https://commons.wikimedia.org/wiki/Special:FilePath/Boxplot%20vs%20PDF.png?width=1600 1600w"/></a><div class="caption">Diagrama de caja y distribución: localiza Q1, la mediana y Q3; relaciona la caja con el 50 % central y verifica la convención utilizada.</div></div></div></details><div class="acciones sin-imprimir"><button data-action="download" type="button">Descargar respuestas</button><button class="fantasma" data-action="clear" type="button">Borrar respuestas</button><button class="secundario" data-action="print" type="button">Imprimir</button></div></main><script id="extension-state">(()=>{"use strict";const prefix="dnl:trabajo-calculos-estadisticos:extension:",items=[...document.querySelectorAll("details.extension")];const close=()=>items.forEach((d,i)=>{d.open=false;d.querySelector("summary")?.setAttribute("aria-expanded","false");try{localStorage.setItem(prefix+(d.id||i),"closed")}catch(e){}});close();document.addEventListener("DOMContentLoaded",close);window.addEventListener("pageshow",close);window.addEventListener("load",close);document.addEventListener("visibilitychange",()=>{if(!document.hidden)close()});document.addEventListener("dnl-reset",close);items.forEach((d,i)=>d.addEventListener("toggle",()=>{d.querySelector("summary")?.setAttribute("aria-expanded",String(d.open));try{localStorage.setItem(prefix+(d.id||i),d.open?"open":"closed")}catch(e){}}))})();</script><script id="acciones-locales">(()=>{"use strict";const key="dnl:trabajo-calculos-estadisticos:respuestas",fields=[...document.querySelectorAll("textarea[data-answer]")],save=()=>localStorage.setItem(key,JSON.stringify(Object.fromEntries(fields.map(x=>[x.id,x.value]))));document.addEventListener("DOMContentLoaded",()=>{try{const d=JSON.parse(localStorage.getItem(key)||"{}");fields.forEach(x=>x.value=d[x.id]||"")}catch(e){}fields.forEach(x=>x.addEventListener("input",save));document.querySelector('[data-action="print"]')?.addEventListener("click",()=>print());document.querySelector('[data-action="clear"]')?.addEventListener("click",()=>{fields.forEach(x=>x.value="");localStorage.removeItem(key);document.dispatchEvent(new Event("dnl-reset"))});document.querySelector('[data-action="download"]')?.addEventListener("click",()=>{const text=fields.map((x,i)=>"Ejercicio "+(i+1)+":\n"+x.value+"\n").join("\n"),a=document.createElement("a");a.href=URL.createObjectURL(new Blob([text],{type:"text/plain;charset=utf-8"}));a.download="respuestas-calculos-estadisticos.txt";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),0)})})})();</script><nav aria-label="Recurso pedagógico asociado" class="related-resource"><a href="17-Fichas-Curso-Cálculos-Estadísticos.html">Consultar la ficha de curso: cálculos estadísticos</a><a aria-current="page" href="17-Fichas-Trabajo-Cálculos Estadísticos.html">Abrir la ficha de trabajo: cálculos estadísticos</a><a href="Seconde-Modulo4-ES-avec-lien-FR.html">Volver al módulo 4</a></nav><footer><p>🌄 Ficha de trabajo DNL · Matemáticas en español · « Cálculos estadísticos: indicadores, dispersión e interpretación » · Lycée-Pensionnat Sacré-Cœur, Reims · © 2026-2027 · CC BY-NC-SA 4.0.</p></footer><script id="media-fallback-uiux">(()=>{"use strict";const fail=image=>{if(image.dataset.failed)return;image.dataset.failed="1";image.hidden=true;const host=image.closest("figure,.gallery-item,.card,.box,.bg")||image.parentElement;if(!host||host.querySelector(".offline-message"))return;const message=document.createElement("p");message.className="offline-message";message.setAttribute("role","status");message.textContent=image.dataset.offlineMessage||"Imagen no disponible.";(host.querySelector("figcaption,.caption")||host).prepend(message)};document.querySelectorAll("img").forEach(image=>{image.addEventListener("error",()=>fail(image),{once:true});if(image.complete&&image.naturalWidth===0)fail(image)});document.querySelectorAll("details").forEach(d=>d.addEventListener("toggle",()=>d.querySelector("summary")?.setAttribute("aria-expanded",String(d.open))))})();</script></body></html>

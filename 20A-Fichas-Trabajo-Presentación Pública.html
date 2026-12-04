@@ -313,7 +313,138 @@ footer>*,footer.footer>*{width:100%!important;max-width:var(--max,76rem)!importa
 @media(max-width:23.4375rem){main,.container{width:100%!important;padding-inline:.75rem!important}.grid,.cuadricula,.gallery,.video-grid,.cols,.coh-grid{grid-template-columns:minmax(0,1fr)!important}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media print{html,body{overflow:visible!important}nav,.nav,.skip,.skip-link,.no-print,.sin-imprimir,.actions,.acciones,.print-actions,button{display:none!important}.table-wrap{overflow:visible!important;border:0!important}.table-wrap table{min-width:0!important;width:100%!important}thead{display:table-header-group}footer{display:block!important;color:#111!important;background:#fff!important;border-top:1px solid #333!important;text-align:center!important}footer>*{color:#111!important;text-align:center!important}}
-</style><style id="related-resource-model">.related-resource{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:center;width:min(100%,76rem);margin:2rem auto;padding:1rem}.related-resource a{display:inline-flex;min-height:44px;align-items:center;justify-content:center;max-width:100%;padding:.7rem 1rem;border:2px solid currentColor;border-radius:999px;font-weight:800;text-align:center}@media(max-width:23.4375rem){.related-resource{flex-direction:column;width:calc(100% - 1.5rem)}.related-resource a{width:100%}}@media print{.related-resource{display:none!important}}</style></head><body><a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+</style><style id="related-resource-model">.related-resource{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:center;width:min(100%,76rem);margin:2rem auto;padding:1rem}.related-resource a{display:inline-flex;min-height:44px;align-items:center;justify-content:center;max-width:100%;padding:.7rem 1rem;border:2px solid currentColor;border-radius:999px;font-weight:800;text-align:center}@media(max-width:23.4375rem){.related-resource{flex-direction:column;width:calc(100% - 1.5rem)}.related-resource a{width:100%}}@media print{.related-resource{display:none!important}}</style>
+
+
+
+
+
+
+<!-- STYLE-OR-MAILLAGE-FIN-DEBUT -->
+<style id="style-or-maillage-fin">
+:root {
+  --maillage-or-clair: #f8d96a;
+  --maillage-or: #d4a72c;
+  --maillage-or-fonce: #725300;
+  --maillage-texte: #211800;
+  --maillage-focus: #005fcc;
+}
+
+/*
+  Maillage en bas des pages :
+  - seo-sequence-nav : parcours, module precedent, module suivant ;
+  - related-resource : fiche de cours, fiche de travail, retour au module.
+*/
+nav.seo-sequence-nav,
+nav.related-resource {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: .75rem !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: min(calc(100% - 1.5rem), 76rem) !important;
+  max-width: 76rem !important;
+  margin: 2rem auto !important;
+  padding: 1rem !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  text-align: center !important;
+}
+
+nav.seo-sequence-nav > a,
+nav.related-resource > a {
+  display: inline-flex !important;
+  min-width: 0 !important;
+  min-height: 2.75rem !important;
+  max-width: 100% !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: .75rem 1.1rem !important;
+  color: var(--maillage-texte) !important;
+  background: linear-gradient(
+    180deg,
+    var(--maillage-or-clair) 0%,
+    var(--maillage-or) 100%
+  ) !important;
+  border: 2px solid var(--maillage-or-fonce) !important;
+  border-radius: .8rem !important;
+  box-shadow: 0 .28rem .65rem rgb(70 48 0 / 24%) !important;
+  font: inherit !important;
+  font-weight: 850 !important;
+  line-height: 1.25 !important;
+  text-align: center !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  overflow-wrap: anywhere !important;
+  cursor: pointer !important;
+  touch-action: manipulation !important;
+  transition: transform 160ms ease, box-shadow 160ms ease,
+              color 160ms ease, background 160ms ease !important;
+}
+
+nav.seo-sequence-nav > a:hover,
+nav.related-resource > a:hover {
+  color: #ffffff !important;
+  background: var(--maillage-or-fonce) !important;
+  border-color: var(--maillage-or-fonce) !important;
+  box-shadow: 0 .42rem .9rem rgb(70 48 0 / 32%) !important;
+  transform: translateY(-1px) !important;
+}
+
+nav.seo-sequence-nav > a:focus-visible,
+nav.related-resource > a:focus-visible {
+  outline: 3px solid var(--maillage-focus) !important;
+  outline-offset: 3px !important;
+}
+
+nav.seo-sequence-nav > a:active,
+nav.related-resource > a:active {
+  box-shadow: none !important;
+  transform: translateY(0) !important;
+}
+
+nav.seo-sequence-nav > a[aria-current="page"],
+nav.related-resource > a[aria-current="page"] {
+  color: #ffffff !important;
+  background: var(--maillage-or-fonce) !important;
+  border-color: #3f2d00 !important;
+  box-shadow: inset 0 0 0 2px #fff0ad !important;
+}
+
+/* Mobile : un bouton par ligne, sans debordement horizontal. */
+@media (max-width: 23.4375rem) {
+  nav.seo-sequence-nav,
+  nav.related-resource {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: calc(100% - 1rem) !important;
+    padding: .5rem !important;
+  }
+
+  nav.seo-sequence-nav > a,
+  nav.related-resource > a {
+    width: 100% !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  nav.seo-sequence-nav > a,
+  nav.related-resource > a {
+    transition: none !important;
+  }
+}
+
+@media print {
+  nav.seo-sequence-nav,
+  nav.related-resource {
+    display: none !important;
+  }
+}
+</style>
+<!-- STYLE-OR-MAILLAGE-FIN-FIN -->
+
+</head><body><a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
 <header class="edupython-premier-encadre hero hero-photo-below ui-header-final" id="top">
 <figure class="ui-hero-media"><a aria-label="Abrir la fotografía de la sala de la Asamblea General de las Naciones Unidas en una pestaña nueva" href="https://commons.wikimedia.org/wiki/File:UN_General_Assembly_hall.jpg" rel="noopener noreferrer" target="_blank" title="Abrir la fotografía de la sala de la Asamblea General de las Naciones Unidas en una pestaña nueva"><img alt="Sala de la Asamblea General de las Naciones Unidas preparada para una presentación pública" decoding="async" fetchpriority="high" height="794" src="https://upload.wikimedia.org/wikipedia/commons/0/05/UN_General_Assembly_hall.jpg" width="1280"/></a></figure><div class="ui-hero-title"><h1 id="titulo-principal">Ficha 20A — Trabajo — Presentación de un informe</h1></div></header>
 <nav aria-label="Navegación por las secciones de la ficha" class="nav"><div class="nav-inner"><strong>Navegación</strong><a href="#basico">Iniciación</a><a href="#intermedio">Consolidación</a><a href="#avanzado">Razonamiento</a><a href="#experto">Desafío</a><a href="#rubrica">Rúbrica</a><a href="#extensiones">Extensión</a><a href="#top">Arriba</a></div></nav>

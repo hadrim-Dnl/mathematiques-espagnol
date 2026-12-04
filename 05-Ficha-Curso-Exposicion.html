@@ -171,7 +171,138 @@ footer p{max-width:var(--ui-content);margin:0;color:#fff}
 
 html,body{overflow-x:clip!important}.hero-photo-layout{display:flex!important;min-height:0!important;padding:0!important;flex-direction:column!important;background:#49366f!important}.hero-photo-layout>.hero-bg{position:relative!important;inset:auto!important;z-index:0!important;order:0!important;width:100%!important;height:auto!important;margin:0!important}.hero-photo-layout>.hero-bg a,.hero-photo-layout>.hero-bg img{display:block;width:100%!important;height:auto!important}.hero-photo-layout>.hero-bg img{aspect-ratio:auto!important;object-fit:contain!important;background:#eee9dc}.hero-photo-layout>.hero-content{order:1!important;width:min(100%,76rem)!important;margin:auto!important;padding:clamp(1.25rem,4vw,2.5rem) clamp(.75rem,3vw,2rem)!important;background:transparent!important}.actions,.print-actions{display:flex!important;flex-wrap:wrap!important;align-items:center!important;justify-content:center!important;gap:.75rem!important;width:min(100%,76rem)!important;margin:1rem auto!important;padding-inline:clamp(.75rem,3vw,2rem)!important}.actions>button,.print-actions>button{margin:0!important}.media-credit{margin:.5rem 0 0;padding:.65rem .8rem;color:#526268;background:#fffaf0;font-size:.875rem}.table,.table-wrap{max-width:100%;overflow-x:auto}.table:focus-visible,.table-wrap:focus-visible{outline:.2rem solid #ffbf47;outline-offset:.2rem}footer,footer p{width:100%;text-align:center;overflow-wrap:anywhere}@media(max-width:23.4375rem){main,.container,.wrap{padding:.75rem!important}.actions,.print-actions{flex-direction:column!important}.actions>button,.print-actions>button{width:min(100%,22rem)!important}table,.align-table{min-width:30rem}}@media print{.actions,.print-actions{display:none!important}.hero-bg{display:block!important}.hero-bg img{width:100%!important;max-height:5.2cm!important;object-fit:contain!important}details.extension,details.extension[open],details.extension-block,details.extension-block[open]{display:block!important;overflow:visible!important}details.extension>summary,details.extension-block>summary{display:none!important}details.extension>*:not(summary),details.extension-block>*:not(summary){display:block!important}.table,.table-wrap{overflow:visible!important}textarea{min-height:4cm;border:1px solid #777!important}footer{break-inside:avoid}}</style><meta content="https://hadrim-dnl.github.io/mathematiques-espagnol/05-Ficha-Curso-Exposicion.html" property="og:url"/><meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="googlebot"/><style id="audit-final-wcag-seo">
 html,body{max-width:100%;overflow-x:clip}*,*::before,*::after{box-sizing:border-box}img,video,iframe,svg,canvas{max-width:100%;height:auto}.btn-complete[data-session],.actions,.print-actions,.document-actions{margin-inline:auto;justify-content:center;text-align:center}.btn-complete[data-session]{display:flex;width:fit-content}.footer,footer,footer p,.footer-content{width:100%;text-align:center;margin-inline:auto}:where(a,button,input,textarea,select,summary,[tabindex]):focus-visible{outline:.2rem solid #ffbf47;outline-offset:.2rem}a,button,summary{min-height:2.75rem}.table-wrap{max-width:100%;overflow-x:auto}@media(max-width:23.4375rem){.btn-complete[data-session],.actions>button,.print-actions>button,.document-actions>button{width:100%}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
-</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "url": "https://hadrim-dnl.github.io/mathematiques-espagnol/05-Ficha-Curso-Exposicion.html", "name": "Exposición y mediación matemática | DNL", "description": "Curso DNL para organizar un estand, preparar una mediación oral, proponer una tarea al visitante, verificar la comprensión y evaluar con criterios.", "inLanguage": "es-ES", "educationalLevel": "Lycée / Seconde", "isPartOf": {"@type": "WebSite", "name": "DNL mathématiques en espagnol au lycée | Parcours 90 h", "url": "https://hadrim-dnl.github.io/mathematiques-espagnol/"}}</script></head>
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "url": "https://hadrim-dnl.github.io/mathematiques-espagnol/05-Ficha-Curso-Exposicion.html", "name": "Exposición y mediación matemática | DNL", "description": "Curso DNL para organizar un estand, preparar una mediación oral, proponer una tarea al visitante, verificar la comprensión y evaluar con criterios.", "inLanguage": "es-ES", "educationalLevel": "Lycée / Seconde", "isPartOf": {"@type": "WebSite", "name": "DNL mathématiques en espagnol au lycée | Parcours 90 h", "url": "https://hadrim-dnl.github.io/mathematiques-espagnol/"}}</script>
+
+
+
+
+
+
+<!-- STYLE-OR-MAILLAGE-FIN-DEBUT -->
+<style id="style-or-maillage-fin">
+:root {
+  --maillage-or-clair: #f8d96a;
+  --maillage-or: #d4a72c;
+  --maillage-or-fonce: #725300;
+  --maillage-texte: #211800;
+  --maillage-focus: #005fcc;
+}
+
+/*
+  Maillage en bas des pages :
+  - seo-sequence-nav : parcours, module precedent, module suivant ;
+  - related-resource : fiche de cours, fiche de travail, retour au module.
+*/
+nav.seo-sequence-nav,
+nav.related-resource {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: .75rem !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: min(calc(100% - 1.5rem), 76rem) !important;
+  max-width: 76rem !important;
+  margin: 2rem auto !important;
+  padding: 1rem !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  text-align: center !important;
+}
+
+nav.seo-sequence-nav > a,
+nav.related-resource > a {
+  display: inline-flex !important;
+  min-width: 0 !important;
+  min-height: 2.75rem !important;
+  max-width: 100% !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: .75rem 1.1rem !important;
+  color: var(--maillage-texte) !important;
+  background: linear-gradient(
+    180deg,
+    var(--maillage-or-clair) 0%,
+    var(--maillage-or) 100%
+  ) !important;
+  border: 2px solid var(--maillage-or-fonce) !important;
+  border-radius: .8rem !important;
+  box-shadow: 0 .28rem .65rem rgb(70 48 0 / 24%) !important;
+  font: inherit !important;
+  font-weight: 850 !important;
+  line-height: 1.25 !important;
+  text-align: center !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  overflow-wrap: anywhere !important;
+  cursor: pointer !important;
+  touch-action: manipulation !important;
+  transition: transform 160ms ease, box-shadow 160ms ease,
+              color 160ms ease, background 160ms ease !important;
+}
+
+nav.seo-sequence-nav > a:hover,
+nav.related-resource > a:hover {
+  color: #ffffff !important;
+  background: var(--maillage-or-fonce) !important;
+  border-color: var(--maillage-or-fonce) !important;
+  box-shadow: 0 .42rem .9rem rgb(70 48 0 / 32%) !important;
+  transform: translateY(-1px) !important;
+}
+
+nav.seo-sequence-nav > a:focus-visible,
+nav.related-resource > a:focus-visible {
+  outline: 3px solid var(--maillage-focus) !important;
+  outline-offset: 3px !important;
+}
+
+nav.seo-sequence-nav > a:active,
+nav.related-resource > a:active {
+  box-shadow: none !important;
+  transform: translateY(0) !important;
+}
+
+nav.seo-sequence-nav > a[aria-current="page"],
+nav.related-resource > a[aria-current="page"] {
+  color: #ffffff !important;
+  background: var(--maillage-or-fonce) !important;
+  border-color: #3f2d00 !important;
+  box-shadow: inset 0 0 0 2px #fff0ad !important;
+}
+
+/* Mobile : un bouton par ligne, sans debordement horizontal. */
+@media (max-width: 23.4375rem) {
+  nav.seo-sequence-nav,
+  nav.related-resource {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: calc(100% - 1rem) !important;
+    padding: .5rem !important;
+  }
+
+  nav.seo-sequence-nav > a,
+  nav.related-resource > a {
+    width: 100% !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  nav.seo-sequence-nav > a,
+  nav.related-resource > a {
+    transition: none !important;
+  }
+}
+
+@media print {
+  nav.seo-sequence-nav,
+  nav.related-resource {
+    display: none !important;
+  }
+}
+</style>
+<!-- STYLE-OR-MAILLAGE-FIN-FIN -->
+
+</head>
 <body><a class="skip" href="#contenido">Ir al contenido principal</a>
 <header class="hero hero-photo-layout" id="top">
 <div class="hero-bg"><a aria-label="Sala del Museo de Arte Precolombino de Santiago (se abre en una nueva pestaña)" class="imglink" href="https://commons.wikimedia.org/wiki/File:Mueso_de_Arte_Precolombino.jpg" rel="noopener noreferrer" target="_blank" title="Abrir la fotografía en una pestaña nueva"><img alt="Sala del Museo de Arte Precolombino de Santiago" data-offline-message="Imagen no disponible sin conexión." decoding="async" fetchpriority="high" height="1944" src="https://commons.wikimedia.org/wiki/Special:FilePath/Mueso%20de%20Arte%20Precolombino.jpg?width=1600" style="max-width:100%;height:auto" width="2592"/></a></div><div class="hero-content"><h1 id="titulo-pagina">Mediación oral: explicar, hacer actuar y verificar</h1></div></header>

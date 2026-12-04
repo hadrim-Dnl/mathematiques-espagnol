@@ -344,7 +344,138 @@ header.ui-header-final>.top-actions a{display:inline-flex!important;min-height:2
 header.ui-header-final>.top-actions a:hover,header.ui-header-final>.top-actions a:focus-visible{color:#1f1805!important;background:#f2c65f!important;border-color:#fff!important}
 @media(max-width:23.4375rem){header.ui-header-final>.top-actions{display:grid!important;grid-template-columns:minmax(0,1fr)!important}header.ui-header-final>.top-actions a{width:100%!important}}
 @media print{header.ui-header-final :is(.hero-bg,.hero-media),header.ui-header-final>.top-actions{display:none!important}header.ui-header-final>.hero-content{padding:.5cm!important}header.ui-header-final>.hero-content>h1{color:#111!important}}
-</style><meta content="https://hadrim-dnl.github.io/mathematiques-espagnol/08-Fichas-Trabajo-Taller-Azulejos.html" property="og:url"/><meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="googlebot"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "url": "https://hadrim-dnl.github.io/mathematiques-espagnol/08-Fichas-Trabajo-Taller-Azulejos.html", "name": "Taller de azulejos: construir y validar una teselación | DNL", "description": "Ficha de actividades sobre los azulejos: construir una tesela, repetir un motivo mediante transformaciones, controlar las medidas y validar una teselación en español.", "inLanguage": "es-ES", "isPartOf": {"@type": "WebSite", "name": "DNL mathématiques en espagnol au lycée | Parcours 90 h", "url": "https://hadrim-dnl.github.io/mathematiques-espagnol/"}}</script><style id="audit-module2-final">html,body{min-width:0!important;max-width:100%;overflow-x:clip}*,*::before,*::after{box-sizing:border-box}img,video,iframe,svg,canvas{max-width:100%;height:auto}.hero-bg img,.hero img,header img{filter:none!important;opacity:1!important}.btn-complete[data-session],.print-actions,.document-actions,.actions{margin-inline:auto;justify-content:center;text-align:center}.btn-complete[data-session]{display:flex;width:fit-content}.related-resource{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center;width:min(100% - 1.5rem,76rem);margin:2rem auto;padding:1rem}.related-resource a{display:inline-flex;min-height:2.75rem;align-items:center;justify-content:center;max-width:100%;padding:.7rem 1rem;border:2px solid currentColor;border-radius:999px;font-weight:800;text-align:center}.table-wrap{max-width:100%;overflow-x:auto}footer,footer p{width:100%;margin-inline:auto;text-align:center}:where(a,button,input,textarea,select,summary,[tabindex]):focus-visible{outline:.2rem solid #ffbf47;outline-offset:.2rem}@media(max-width:23.4375rem){.related-resource{flex-direction:column}.related-resource a,.btn-complete[data-session],.print-actions>button,.document-actions>button,.actions>button{width:100%}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}</style></head><body><a class="skip" href="#contenido">Ir al contenido principal</a>
+</style><meta content="https://hadrim-dnl.github.io/mathematiques-espagnol/08-Fichas-Trabajo-Taller-Azulejos.html" property="og:url"/><meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="googlebot"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "url": "https://hadrim-dnl.github.io/mathematiques-espagnol/08-Fichas-Trabajo-Taller-Azulejos.html", "name": "Taller de azulejos: construir y validar una teselación | DNL", "description": "Ficha de actividades sobre los azulejos: construir una tesela, repetir un motivo mediante transformaciones, controlar las medidas y validar una teselación en español.", "inLanguage": "es-ES", "isPartOf": {"@type": "WebSite", "name": "DNL mathématiques en espagnol au lycée | Parcours 90 h", "url": "https://hadrim-dnl.github.io/mathematiques-espagnol/"}}</script><style id="audit-module2-final">html,body{min-width:0!important;max-width:100%;overflow-x:clip}*,*::before,*::after{box-sizing:border-box}img,video,iframe,svg,canvas{max-width:100%;height:auto}.hero-bg img,.hero img,header img{filter:none!important;opacity:1!important}.btn-complete[data-session],.print-actions,.document-actions,.actions{margin-inline:auto;justify-content:center;text-align:center}.btn-complete[data-session]{display:flex;width:fit-content}.related-resource{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center;width:min(100% - 1.5rem,76rem);margin:2rem auto;padding:1rem}.related-resource a{display:inline-flex;min-height:2.75rem;align-items:center;justify-content:center;max-width:100%;padding:.7rem 1rem;border:2px solid currentColor;border-radius:999px;font-weight:800;text-align:center}.table-wrap{max-width:100%;overflow-x:auto}footer,footer p{width:100%;margin-inline:auto;text-align:center}:where(a,button,input,textarea,select,summary,[tabindex]):focus-visible{outline:.2rem solid #ffbf47;outline-offset:.2rem}@media(max-width:23.4375rem){.related-resource{flex-direction:column}.related-resource a,.btn-complete[data-session],.print-actions>button,.document-actions>button,.actions>button{width:100%}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}</style>
+
+
+
+
+
+
+<!-- STYLE-OR-MAILLAGE-FIN-DEBUT -->
+<style id="style-or-maillage-fin">
+:root {
+  --maillage-or-clair: #f8d96a;
+  --maillage-or: #d4a72c;
+  --maillage-or-fonce: #725300;
+  --maillage-texte: #211800;
+  --maillage-focus: #005fcc;
+}
+
+/*
+  Maillage en bas des pages :
+  - seo-sequence-nav : parcours, module precedent, module suivant ;
+  - related-resource : fiche de cours, fiche de travail, retour au module.
+*/
+nav.seo-sequence-nav,
+nav.related-resource {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: .75rem !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: min(calc(100% - 1.5rem), 76rem) !important;
+  max-width: 76rem !important;
+  margin: 2rem auto !important;
+  padding: 1rem !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  text-align: center !important;
+}
+
+nav.seo-sequence-nav > a,
+nav.related-resource > a {
+  display: inline-flex !important;
+  min-width: 0 !important;
+  min-height: 2.75rem !important;
+  max-width: 100% !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: .75rem 1.1rem !important;
+  color: var(--maillage-texte) !important;
+  background: linear-gradient(
+    180deg,
+    var(--maillage-or-clair) 0%,
+    var(--maillage-or) 100%
+  ) !important;
+  border: 2px solid var(--maillage-or-fonce) !important;
+  border-radius: .8rem !important;
+  box-shadow: 0 .28rem .65rem rgb(70 48 0 / 24%) !important;
+  font: inherit !important;
+  font-weight: 850 !important;
+  line-height: 1.25 !important;
+  text-align: center !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  overflow-wrap: anywhere !important;
+  cursor: pointer !important;
+  touch-action: manipulation !important;
+  transition: transform 160ms ease, box-shadow 160ms ease,
+              color 160ms ease, background 160ms ease !important;
+}
+
+nav.seo-sequence-nav > a:hover,
+nav.related-resource > a:hover {
+  color: #ffffff !important;
+  background: var(--maillage-or-fonce) !important;
+  border-color: var(--maillage-or-fonce) !important;
+  box-shadow: 0 .42rem .9rem rgb(70 48 0 / 32%) !important;
+  transform: translateY(-1px) !important;
+}
+
+nav.seo-sequence-nav > a:focus-visible,
+nav.related-resource > a:focus-visible {
+  outline: 3px solid var(--maillage-focus) !important;
+  outline-offset: 3px !important;
+}
+
+nav.seo-sequence-nav > a:active,
+nav.related-resource > a:active {
+  box-shadow: none !important;
+  transform: translateY(0) !important;
+}
+
+nav.seo-sequence-nav > a[aria-current="page"],
+nav.related-resource > a[aria-current="page"] {
+  color: #ffffff !important;
+  background: var(--maillage-or-fonce) !important;
+  border-color: #3f2d00 !important;
+  box-shadow: inset 0 0 0 2px #fff0ad !important;
+}
+
+/* Mobile : un bouton par ligne, sans debordement horizontal. */
+@media (max-width: 23.4375rem) {
+  nav.seo-sequence-nav,
+  nav.related-resource {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: calc(100% - 1rem) !important;
+    padding: .5rem !important;
+  }
+
+  nav.seo-sequence-nav > a,
+  nav.related-resource > a {
+    width: 100% !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  nav.seo-sequence-nav > a,
+  nav.related-resource > a {
+    transition: none !important;
+  }
+}
+
+@media print {
+  nav.seo-sequence-nav,
+  nav.related-resource {
+    display: none !important;
+  }
+}
+</style>
+<!-- STYLE-OR-MAILLAGE-FIN-FIN -->
+
+</head><body><a class="skip" href="#contenido">Ir al contenido principal</a>
 <header class="hero hero-photo-below ui-header-final" id="top">
 <figure class="hero-bg"><a class="imglink" href="https://commons.wikimedia.org/wiki/Category:Azulejos_in_the_Alhambra" rel="noopener noreferrer" target="_blank" title="Abrir la fotografía en una pestaña nueva"><img alt="Azulejos geométricos de la Alhambra" data-offline-message="Imagen no disponible sin conexión." decoding="async" fetchpriority="high" src="https://commons.wikimedia.org/wiki/Special:FilePath/Alhambra%20Tiles%2C%20Granada%20%285987791930%29.jpg?width=1600"/></a></figure><div class="hero-content"><h1>Ficha 08 — Trabajo — Sesión 3 — Construir una tesela y comprobar una regla de teselación</h1></div></header><nav aria-label="Navegación de la ficha" class="nav" id="navegacion-trabajo-azulejos"><div class="nav-inner"><div class="nav-title">Navegación:</div><a href="#basico">Apoyo</a><a href="#intermedio">Consolidación</a><a href="#avanzado">Profundización</a><a href="#experto">Desafío guiado</a><a href="#rubrica">Criterios</a><a href="#extensiones">Ampliación</a><a href="#top">Arriba</a></div></nav>
 <main id="contenido" tabindex="-1">
