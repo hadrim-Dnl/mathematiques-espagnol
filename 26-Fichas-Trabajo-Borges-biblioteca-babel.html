@@ -37,7 +37,7 @@
 .sequence-60{margin:16px 0}.sequence-60 th,.sequence-60 td{padding:9px 10px}.differentiation-box{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}.differentiation-box>div{background:#F8FAFC;border-left:5px solid #64748B;border-radius:10px;padding:12px 14px}@media(max-width:760px){.differentiation-box{grid-template-columns:1fr}}
 .session-plan{background:#fff;border:1px solid #DDD6FE;border-left:6px solid #4B2E83;border-radius:14px;padding:22px;margin:22px 0;box-shadow:0 6px 18px rgba(68,33,84,.07)}.session-plan h2{margin-top:0}.session-plan table{width:100%;border-collapse:collapse;margin:12px 0}.session-plan th,.session-plan td{border:1px solid #DDD6FE;padding:9px 10px;vertical-align:top}.session-plan th{background:#4B2E83;color:#fff}.session-plan ul,.session-plan ol{margin-left:22px}.session-plan li{margin:5px 0}.task-box{background:#EFF6FF;border-left:5px solid #256EA8;border-radius:10px;padding:12px 14px;margin:12px 0}.evidence-box{background:#F0FDF4;border-left:5px solid #2E7D32;border-radius:10px;padding:12px 14px;margin:12px 0}.alert-box{background:#FFF7ED;border-left:5px solid #EA580C;border-radius:10px;padding:12px 14px;margin:12px 0}.diff-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}.diff-grid>div{background:#F8FAFC;border-left:5px solid #64748B;border-radius:10px;padding:12px 14px}@media(max-width:760px){.diff-grid{grid-template-columns:1fr}}
 
-/* Harmonisation finale de la séance 26 */
+
 footer,footer p{text-align:center}footer{display:flex;align-items:center;justify-content:center}footer p{width:100%;margin-inline:auto}
 @media print{footer,footer p{text-align:center!important;justify-content:center!important}}
 </style>
@@ -53,7 +53,7 @@ table{display:block!important;width:100%!important;max-width:100%;overflow-x:aut
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
 @media print{body{background:#fff}.nav,.video,.video-container,.map,button{display:none!important}header{min-height:auto!important;padding:1rem!important;background:#fff!important;color:#000!important}header::after,.hero-bg-literatura{display:none!important}header h1,header p{color:#000!important;text-shadow:none!important}.card,.exercise,.session-summary,.session-plan,details.extension{box-shadow:none!important;break-inside:avoid}table{display:table!important;overflow:visible!important}th{position:static}}
 </style><style id="wcag-rgaa-borges-2026">.skip-link{position:fixed;left:.75rem;top:.75rem;z-index:10000;padding:.75rem 1rem;border:3px solid currentColor;border-radius:.5rem;background:#fff;color:#111;font-weight:850;transform:translateY(-180%);transition:transform .15s}.skip-link:focus{transform:translateY(0)}.sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}:is(a,button,input,textarea,select,summary):focus-visible{outline:3px solid #ffbf47!important;outline-offset:3px!important}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.skip-link{transition:none!important}}</style><style id="suppression-encadre-titre-hero">
-/* Supprime uniquement le grand encadre colore devant la photo. */
+
 .hero .hero-content,
 header.hero .hero-content,
 body > header.hero .hero-content {
@@ -66,7 +66,7 @@ body > header.hero .hero-content {
     -webkit-backdrop-filter: none !important;
 }
 
-/* Conserve le titre lisible directement sur la photographie. */
+
 .hero .hero-content h1,
 .hero .hero-content p,
 .hero .hero-content .tag,
@@ -74,12 +74,12 @@ body > header.hero .hero-content {
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.95) !important;
 }
 
-/* Le bloc n'ajoute plus de marge coloree autour du titre. */
+
 .hero .hero-content {
     padding: 0.35rem !important;
 }
 
-/* A l'impression, aucun fond colore n'est ajoute. */
+
 @media print {
     .hero .hero-content,
     header.hero .hero-content,
@@ -92,41 +92,38 @@ body > header.hero .hero-content {
 }
 </style>
 <style id="items-hero-centres-et-compacts">
-/*
-   Petits items situes dans l'en-tete photographie :
-   DNL Matematicas - Espanol, Sesion 1, Datos demograficos, etc.
-*/
+
 .hero > .tag,
 .hero > .badge,
 .hero .hero-content > .tag,
 .hero .hero-content > .badge,
 header.hero > .tag,
 header.hero > .badge {
-    /* Empêche l'encadre de prendre toute la largeur disponible. */
+    
     display: inline-flex !important;
     width: fit-content !important;
     max-width: calc(100% - 1rem) !important;
     min-width: 0 !important;
 
-    /* Centre l'item dans l'en-tête, y compris lorsque .hero est une grille. */
+    
     justify-self: center !important;
     align-self: center !important;
     align-items: center !important;
     justify-content: center !important;
 
-    /* Réduit l'encadre au texte intérieur. */
+    
     min-height: 0 !important;
     margin: 0.12rem auto !important;
     padding: 0.20rem 0.48rem !important;
     border-radius: 999px !important;
 
-    /* Maintient le texte proprement centré. */
+    
     line-height: 1.15 !important;
     text-align: center !important;
     white-space: normal !important;
 }
 
-/* Centre également le groupe si les items sont placés dans un conteneur. */
+
 .hero .tags,
 .hero .badges,
 .hero .meta,
@@ -141,7 +138,7 @@ header.hero > .badge {
     margin-inline: auto !important;
 }
 
-/* Sur petit écran, les items restent compacts et visibles. */
+
 @media (max-width: 30rem) {
     .hero > .tag,
     .hero > .badge,
@@ -155,7 +152,7 @@ header.hero > .badge {
     }
 }
 
-/* Impression : conserve des items compacts sans fond inutile. */
+
 @media print {
     .hero > .tag,
     .hero > .badge,
@@ -171,7 +168,7 @@ header.hero > .badge {
 }
 </style>
 <style id="audit-final-2026-2027">
-/* Ajustements finaux audit 2026-2027 */
+
 html{overflow-x:hidden}body{overflow-x:hidden}
 header.hero-structure{display:flex!important;min-height:0!important;padding:0!important;flex-direction:column!important;background:var(--u-deep,#241b35)!important}
 header.hero-structure::after{display:none!important}
@@ -189,13 +186,6 @@ footer p{width:100%;max-width:76rem;margin:0 auto!important;text-align:center!im
 
 .student-response{min-height:4.5rem;margin:.75rem 0;border:1px dashed #7b6f82;border-radius:.6rem;background:#fff;padding:.6rem}.student-response::before{content:"Respuesta / Réponse :";color:#645d6b;font-size:.85rem;font-weight:700}
 </style><meta content="https://hadrim-dnl.github.io/mathematiques-espagnol/26-Fichas-Trabajo-Borges-biblioteca-babel.html" property="og:url"/><style id="related-resource-model">.related-resource{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:center;width:min(100%,76rem);margin:2rem auto;padding:1rem}.related-resource a{display:inline-flex;min-height:44px;align-items:center;justify-content:center;max-width:100%;padding:.7rem 1rem;border:2px solid currentColor;border-radius:999px;font-weight:800;text-align:center}@media(max-width:23.4375rem){.related-resource{flex-direction:column;width:calc(100% - 1.5rem)}.related-resource a{width:100%}}@media print{.related-resource{display:none!important}}</style>
-
-
-
-
-
-
-<!-- STYLE-OR-MAILLAGE-FIN-DEBUT -->
 <style id="style-or-maillage-fin">
 :root {
   --maillage-or-clair: #f8d96a;
@@ -205,11 +195,7 @@ footer p{width:100%;max-width:76rem;margin:0 auto!important;text-align:center!im
   --maillage-focus: #005fcc;
 }
 
-/*
-  Maillage en bas des pages :
-  - seo-sequence-nav : parcours, module precedent, module suivant ;
-  - related-resource : fiche de cours, fiche de travail, retour au module.
-*/
+
 nav.seo-sequence-nav,
 nav.related-resource {
   display: flex !important;
@@ -287,7 +273,7 @@ nav.related-resource > a[aria-current="page"] {
   box-shadow: inset 0 0 0 2px #fff0ad !important;
 }
 
-/* Mobile : un bouton par ligne, sans debordement horizontal. */
+
 @media (max-width: 23.4375rem) {
   nav.seo-sequence-nav,
   nav.related-resource {
@@ -317,60 +303,46 @@ nav.related-resource > a[aria-current="page"] {
   }
 }
 </style>
-<!-- STYLE-OR-MAILLAGE-FIN-FIN -->
-
 </head>
 <body><a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
 <header aria-labelledby="titulo-principal" class="hero-structure" id="top" role="banner">
-<figure class="hero-photo"><img alt="Jorge Luis Borges dans une bibliothèque, image d’ouverture de la fiche de travail" fetchpriority="high" loading="eager" src="https://commons.wikimedia.org/wiki/Special:FilePath/Borges%20biblioteca%20nacional.jpg?width=1200"/><figcaption class="media-credit">Fuente de la imagen: Wikimedia Commons.</figcaption></figure><div class="hero-title">
+<figure class="hero-photo"><img alt="Jorge Luis Borges en una biblioteca, imagen de apertura de la ficha de trabajo" decoding="async" fetchpriority="high" loading="eager" referrerpolicy="no-referrer" src="https://commons.wikimedia.org/wiki/Special:FilePath/Borges%20biblioteca%20nacional.jpg?width=1200"/></figure><div class="hero-title">
 <h1 id="titulo-principal">Ficha 26 — Actividades — Sesión 1 · La biblioteca de Babel</h1>
 <p>Ficha de trabajo · DNL Matemáticas en español · Combinatoria, potencias, información y pensamiento crítico</p>
 <div class="tags"><span class="tag">DNL Matemáticas en español</span><span class="tag">Borges</span><span class="tag">16 actividades guiadas · 1 a 6 esenciales</span></div>
 </div></header>
-<div aria-label="Acciones de la ficha" class="document-actions no-print" role="group"><button data-action="reset" type="button">Reiniciar progreso</button><button data-action="print" type="button">Imprimir</button></div><nav aria-label="Navegación por las secciones de la ficha" class="nav"><div class="nav-inner"><strong>📍 Navegación:</strong><a href="#inicio">Org.</a><a href="#competencias">Comp.</a><a href="#vocabulario">Voc.</a><a href="#apoyo">Base</a><a href="#consolidacion">Calcular</a><a href="#profundizacion">Prof.</a><a href="#desafio">Síntesis</a><a href="#extensiones">Ext.</a><a href="#top">↑</a></div></nav><section class="coh-panel" id="alineacion-final-modulo6"><h2 id="objetivos-representaciones-y-criterios-de-exito">Objetivos, representaciones y criterios de éxito</h2><p>Esta ficha de trabajo aplica el método con actividades graduadas y controles explícitos. Tema: La biblioteca de Babel. Nivel: Seconde.</p><div class="coh-grid"><div class="coh-card"><strong>Comprender</strong>Distinguir texto literario, situación-problema, modelo matemático e interpretación.</div><div class="coh-card"><strong>Modelizar y calcular</strong>Utilizar producto, potencia, posiciones independientes, orden de magnitud y distinción finito/infinito; escribir qué se cuenta antes de efectuar el cálculo.</div><div class="coh-card"><strong>Representar</strong>Construir tabla dato-valor-unidad, cadena de productos y escritura exponencial, con etiquetas, criterio y leyenda cuando proceda.</div><div class="coh-card"><strong>Razonar y comunicar</strong>explicar qué cuenta la potencia, comprobar las hipótesis y formular el límite en un español sencillo y preciso.</div></div><table class="coh-table"><caption class="sr-only">Tabla 1: Ficha 26 — Actividades — Sesión 1 · La biblioteca de Babel</caption><thead><tr><th scope="col">Etapa</th><th scope="col">Acción esperada</th><th scope="col">Control</th></tr></thead><tbody><tr><td>1. Situación</td><td>Identificar elementos, posiciones, opciones o decisiones.</td><td>El objeto contado o representado está nombrado.</td></tr><tr><td>2. Hipótesis</td><td>Precisar independencia, compatibilidad, unicidad o dirección.</td><td>Las condiciones del modelo son visibles.</td></tr><tr><td>3. Cálculo</td><td>Escribir el producto, la potencia o el conteo.</td><td>El resultado se comprueba con un ejemplo pequeño, un árbol o una lista.</td></tr><tr><td>4. Representación</td><td>Construir una tabla, un árbol, una matriz, un mapa o un grafo.</td><td>La representación responde a la pregunta sin añadir relaciones inexistentes.</td></tr><tr><td>5. Conclusión</td><td>Volver al sentido literario y anunciar el límite.</td><td>Frase breve: «El modelo muestra…, pero no demuestra…».</td></tr></tbody></table><p class="coh-ok">Recorrido esencial: actividades iniciales y de consolidación. Probabilidades, matrices amplias, recíprocas complejas y paradojas formales quedan en ampliación guiada.</p></section>
+<div aria-label="Acciones de la ficha" class="document-actions no-print" role="group"><button data-action="reset" type="button">Reiniciar progreso</button><button data-action="print" type="button">Imprimir</button></div><nav aria-label="Navegación por las secciones de la ficha" class="nav"><div class="nav-inner"><strong>📍 Navegación:</strong><a href="#vocabulario">Vocabulario</a><a href="#apoyo">Bases</a><a href="#consolidacion">Calcular</a><a href="#profundizacion">Profundización</a><a href="#desafio">Síntesis</a><a href="#extensiones">Extensión</a><a href="#top">↑</a></div></nav>
 <main id="contenido-principal" tabindex="-1">
-<section class="card" id="inicio">
-<h2 id="1-herramientas">1. Herramientas</h2>
-<p class="lead">La ficha acompaña la sesión 1 del módulo. El objetivo no es obtener un número desarrollado, sino construir un modelo: contar las posiciones, escribir una potencia y explicar por qué el resultado es finito pero inmenso.</p>
-<div aria-live="polite" class="progress-wrap"><strong>Progreso de la ficha</strong><div aria-hidden="true" class="bar"><div class="fill" id="globalFill"></div></div><p class="progress-text" id="globalText">0/16 actividades marcadas</p></div>
-<div class="note" role="note"><strong>Datos de referencia:</strong> cada libro tiene 410 páginas; cada página, 40 renglones; cada renglón, 80 posiciones; el alfabeto considerado tiene 25 símbolos.</div>
-<div class="check"><strong>Consigna común:</strong> para cada actividad, escribe primero qué se cuenta, luego el cálculo o la expresión, y termina con una frase de interpretación en español.</div>
-<table id="tabla-metodo-ejercicios"><caption class="sr-only">Tabla 2: Ficha 26 — Actividades — Sesión 1 · La biblioteca de Babel</caption><thead><tr><th scope="col">Herramienta</th><th scope="col">Cuándo usarla</th><th scope="col">Actividades</th></tr></thead><tbody><tr><td>Producto</td><td>Contar posiciones de un libro.</td><td>1, 2, 3</td></tr><tr><td>Potencia a^n</td><td>Repetir una elección independiente.</td><td>4, 5, 6</td></tr><tr><td>Distinción conceptual</td><td>Separar finito, inmenso e infinito.</td><td>7, 8, 12</td></tr><tr><td>Cota</td><td>Medir una escala sin escribir el número completo.</td><td>9, 10, 13</td></tr><tr><td>Argumentación DNL</td><td>Formular hipótesis, resultado y límite.</td><td>11, 14, 15, 16</td></tr></tbody></table>
-<div class="detail-box"><strong>Objetivo operativo:</strong> producir un cálculo comentado que identifique la base, el exponente y las hipótesis del modelo, sin desarrollar el número obtenido.</div><table class="value-table"><caption class="sr-only">Tabla 3: Ficha 26 — Actividades — Sesión 1 · La biblioteca de Babel</caption><thead><tr><th scope="col">Etapa</th><th scope="col">Consigna para el alumno</th><th scope="col">Forma esperada de la respuesta</th></tr></thead><tbody><tr><td>1</td><td>Identificar páginas, renglones y posiciones.</td><td>À compléter par l’élève / Para completar por el alumno.</td></tr><tr><td>2</td><td>Calcular las posiciones.</td><td>À compléter par l’élève / Para completar por el alumno.</td></tr><tr><td>3</td><td>Escribir la potencia.</td><td>À compléter par l’élève / Para completar por el alumno.</td></tr><tr><td>4</td><td>Concluir.</td><td>Redacción personal justificada, sin respuesta prellenada.</td></tr></tbody></table></section><section class="card" id="competencias">
-<h2 id="2-competencias">2. Competencias</h2>
-<table class="vocab"><caption class="sr-only">Tabla 5: Ficha 26 — Actividades — Sesión 1 · La biblioteca de Babel</caption><thead><tr><th scope="col">Competencia</th><th scope="col">Acción esperada</th><th scope="col">Actividades principales</th></tr></thead><tbody><tr><td>Modelizar</td><td>Traducir una situación literaria a posiciones, símbolos y elecciones.</td><td>1, 2, 3, 5</td></tr><tr><td>Calcular</td><td>Usar productos y potencias sin desarrollar números gigantes.</td><td>2, 3, 4, 5, 9, 10</td></tr><tr><td>Razonar</td><td>Justificar finitud, hipótesis e independencia.</td><td>6, 7, 8, 11, 12</td></tr><tr><td>Comunicar</td><td>Explicar el procedimiento y el límite del modelo en español.</td><td>Todas</td></tr></tbody></table>
-<div class="check"><strong>Criterio común de éxito:</strong> una respuesta lograda contiene una expresión correcta, una justificación breve y una frase de límite.</div>
-</section>
-<section class="card" id="vocabulario">
-<h2 id="3-vocabulario">3. Vocabulario</h2>
-<table class="vocab"><caption class="sr-only">Tabla 6: Ficha 26 — Actividades — Sesión 1 · La biblioteca de Babel</caption><thead><tr><th scope="col">Término</th><th scope="col">Significado</th><th scope="col">Frase útil</th></tr></thead><tbody><tr><td>posición</td><td>Lugar que puede ocupar un símbolo.</td><td>“El libro tiene… posiciones.”</td></tr><tr><td>símbolo</td><td>Opción posible para una posición.</td><td>“Cada posición admite 25 símbolos.”</td></tr><tr><td>potencia</td><td>Elección repetida muchas veces.</td><td>“El total se escribe como una potencia.”</td></tr><tr><td>hipótesis</td><td>Supuesto usado para construir el modelo.</td><td>“El modelo supone que…”</td></tr><tr><td>finito</td><td>Definido por un número fijo.</td><td>“El número es finito porque…”</td></tr><tr><td>inmenso</td><td>Demasiado grande para una búsqueda practicable.</td><td>“Es inmenso porque…”</td></tr><tr><td>límite del modelo</td><td>Lo que el cálculo no demuestra.</td><td>“El cálculo muestra…, pero no demuestra…”</td></tr></tbody></table>
+<section class="card session-frame" id="orientaciones"><h2>Orientaciones de trabajo</h2><p>Nivel: Seconde general y tecnológica · Duración orientativa: 2 sesiones de 55 minutos para las actividades 1–8; las actividades 9–16 se usan como profundización y síntesis. Trabajo individual para los cálculos, en pareja para la comprobación y oral breve para la actividad 15.</p><ul><li>Prerrequisitos: producto, potencias de exponente natural, desigualdades sencillas y lectura de una tabla.</li><li>Producción esperada: cálculo comentado, interpretación matemática y límite del modelo.</li><li>Criterios: expresión correcta, objeto contado identificado, hipótesis explicitada y frase comprensible en español.</li></ul></section><section class="card" id="vocabulario">
+<h2 id="3-vocabulario">1. Vocabulario</h2>
+<table class="vocab"><caption class="sr-only">Tabla 6: Ficha 26 — Actividades — Sesión 1 · La biblioteca de Babel</caption><thead><tr><th scope="col">Término</th><th scope="col">Significado</th><th scope="col">Frase útil</th></tr></thead><tbody><tr><td>posición</td><td>Lugar que puede ocupar un símbolo.</td><td>“El libro tiene… posiciones.”</td></tr><tr><td>símbolo</td><td>Opción posible para una posición.</td><td>“Cada posición admite 25 símbolos.”</td></tr><tr><td>potencia</td><td>Elección repetida muchas veces.</td><td>“El total se escribe como una potencia.”</td></tr><tr><td>hipótesis</td><td>Supuesto usado para construir el modelo.</td><td>“El modelo supone que…”</td></tr><tr><td>finito</td><td>Definido por un número fijo.</td><td>“El número es finito porque…”</td></tr><tr><td>inmenso</td><td>Demasiado grande para una búsqueda practicable.</td><td>“Es inmenso porque…”</td></tr><tr><td>límite del modelo</td><td>Lo que el cálculo no demuestra.</td><td>“El cálculo muestra…, pero no demuestra…”</td></tr><tr><td>acotar</td><td>Situar una cantidad entre una cota inferior y una cota superior.</td><td>“Acotamos la potencia entre…”</td></tr></tbody></table>
 </section>
 <section class="card level" id="apoyo">
-<h2 id="4-bases-para-comprender">4. Bases para comprender</h2>
-<div class="exercise" data-id="e1"><h3 id="1-diagnostico-codigos-pequenos">1. Diagnóstico: códigos pequeños</h3><p class="small method-hint">Antes de Borges, empieza con un modelo pequeño.</p><p>Un código tiene 2 posiciones. En cada posición hay 3 símbolos posibles.</p><ol class="todo"><li>Dibuja o enumera algunas posibilidades.</li><li>Calcula el número total de códigos.</li><li>Completa: el resultado es finito porque...</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e1" type="button">Marcar como realizado</button></div>
-<div class="exercise" data-id="e2"><h3 id="2-identificar-los-datos-del-libro">2. Identificar los datos del libro</h3><p class="small method-hint">No calcules todavía la potencia.</p><p>El libro del modelo tiene 410 páginas, 40 renglones por página y 80 posiciones por renglón.</p><ol class="todo"><li>Subraya los tres datos que permiten contar posiciones.</li><li>Escribe qué representa cada dato.</li><li>Indica cuál será la unidad del primer resultado.</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e2" type="button">Marcar como realizado</button></div>
-<div class="exercise" data-id="e3"><h3 id="3-contar-las-posiciones-de-un-libro">3. Contar las posiciones de un libro</h3><p class="small method-hint">Producto estructurado: páginas × renglones × posiciones.</p><p>Usa los datos del ejercicio anterior.</p><ol class="todo"><li>Escribe el producto.</li><li>Calcula el número de posiciones.</li><li>Escribe una frase: “Este número cuenta…”</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e3" type="button">Marcar como realizado</button></div>
-<div class="exercise" data-id="e4"><h3 id="4-comprender-una-potencia">4. Comprender una potencia</h3><p class="small method-hint">La base cuenta las opciones y el exponente cuenta las posiciones.</p><p>Hay 4 símbolos posibles y 3 posiciones independientes.</p><ol class="todo"><li>Escribe el producto repetido.</li><li>Escribe la potencia correspondiente.</li><li>Explica qué significan la base y el exponente.</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e4" type="button">Marcar como realizado</button></div>
+<h2 id="4-bases-para-comprender">2. Bases para comprender</h2>
+<div class="exercise" data-id="e1"><h3 id="1-diagnostico-codigos-pequenos">1. Diagnóstico: códigos pequeños</h3><p class="small activity-meta">Dificultad: básico · Duración orientativa: 5 min · Criterio: cálculo o argumento visible y conclusión en español.</p><p class="small method-hint">Antes de Borges, empieza con un modelo pequeño.</p><p>Un código tiene 2 posiciones. En cada posición hay 3 símbolos posibles.</p><ol class="todo"><li>Dibuja o enumera algunas posibilidades.</li><li>Calcula el número total de códigos.</li><li>Completa: el resultado es finito porque...</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e1" type="button">Marcar como realizado</button></div>
+<div class="exercise" data-id="e2"><h3 id="2-identificar-los-datos-del-libro">2. Identificar los datos del libro</h3><p class="small activity-meta">Dificultad: básico · Duración orientativa: 5 min · Criterio: cálculo o argumento visible y conclusión en español.</p><p class="small method-hint">No calcules todavía la potencia.</p><p>El libro del modelo tiene 410 páginas, 40 renglones por página y 80 posiciones por renglón.</p><ol class="todo"><li>Subraya los tres datos que permiten contar posiciones.</li><li>Escribe qué representa cada dato.</li><li>Indica cuál será la unidad del primer resultado.</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e2" type="button">Marcar como realizado</button></div>
+<div class="exercise" data-id="e3"><h3 id="3-contar-las-posiciones-de-un-libro">3. Contar las posiciones de un libro</h3><p class="small activity-meta">Dificultad: básico · Duración orientativa: 7 min · Criterio: cálculo o argumento visible y conclusión en español.</p><p class="small method-hint">Producto estructurado: páginas × renglones × posiciones.</p><p>Usa los datos del ejercicio anterior.</p><ol class="todo"><li>Escribe el producto.</li><li>Calcula el número de posiciones.</li><li>Escribe una frase: “Este número cuenta…”</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e3" type="button">Marcar como realizado</button></div>
+<div class="exercise" data-id="e4"><h3 id="4-comprender-una-potencia">4. Comprender una potencia</h3><p class="small activity-meta">Dificultad: básico · Duración orientativa: 5 min · Criterio: cálculo o argumento visible y conclusión en español.</p><p class="small method-hint">La base cuenta las opciones y el exponente cuenta las posiciones.</p><p>Hay 4 símbolos posibles y 3 posiciones independientes.</p><ol class="todo"><li>Escribe el producto repetido.</li><li>Escribe la potencia correspondiente.</li><li>Explica qué significan la base y el exponente.</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e4" type="button">Marcar como realizado</button></div>
 </section>
-<section class="card level" id="consolidacion"><h2 id="5-construir-el-modelo">5. Construir el modelo</h2>
-<div class="exercise" data-id="e5"><h3 id="5-modelizar-los-libros-posibles">5. Modelizar los libros posibles</h3><p class="small method-hint">Tronco común de la sesión.</p><p>Ahora cada una de las 1 312 000 posiciones puede recibir uno de 25 símbolos.</p><ol class="todo"><li>Escribe la potencia que representa el número total de libros posibles.</li><li>Indica qué representa la base.</li><li>Indica qué representa el exponente.</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e5" type="button">Marcar como realizado</button></div>
-<div class="exercise" data-id="e6"><h3 id="6-evitar-un-error-frecuente">6. Evitar un error frecuente</h3><p class="small method-hint">Compara dos expresiones posibles.</p><p>Un alumno escribe 25 × 1 312 000. Otro escribe 25<sup>1 312 000</sup>.</p><ol class="todo"><li>Indica cuál corresponde al modelo.</li><li>Explica por qué el producto 25 × 1 312 000 no cuenta todos los libros.</li><li>Termina con una frase usando “cada posición”.</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e6" type="button">Marcar como realizado</button></div>
-<div class="exercise" data-id="e7"><h3 id="7-finito-inmenso-o-infinito">7. Finito, inmenso o infinito</h3><p class="small method-hint">Justifica cada elección.</p><ol class="todo"><li>1 312 000 posiciones.</li><li>25<sup>1 312 000</sup> libros posibles.</li><li>Una escalera imaginada sin final.</li><li>Un conjunto definido por un formato fijo y un alfabeto fijo.</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e7" type="button">Marcar como realizado</button></div>
-<div class="exercise" data-id="e8"><h3 id="8-frase-dnl-de-conclusion">8. Frase DNL de conclusión</h3><p class="small method-hint">Usa las palabras finito, inmenso, hipótesis y modelo.</p><ol class="todo"><li>Escribe una frase que explique por qué el número es finito.</li><li>Escribe una frase que explique por qué es inmenso.</li><li>Escribe una frase sobre lo que el cálculo no demuestra.</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e8" type="button">Marcar como realizado</button></div>
+<section class="card level" id="consolidacion"><h2 id="5-construir-el-modelo">3. Construir el modelo</h2>
+<div class="exercise" data-id="e5"><h3 id="5-modelizar-los-libros-posibles">5. Modelizar los libros posibles</h3><p class="small activity-meta">Dificultad: intermedio · Duración orientativa: 5 min · Criterio: cálculo o argumento visible y conclusión en español.</p><p class="small method-hint">Tronco común de la sesión.</p><p>Ahora cada una de las 1 312 000 posiciones puede recibir uno de 25 símbolos.</p><ol class="todo"><li>Escribe la potencia que representa el número total de libros posibles.</li><li>Indica qué representa la base.</li><li>Indica qué representa el exponente.</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e5" type="button">Marcar como realizado</button></div>
+<div class="exercise" data-id="e6"><h3 id="6-evitar-un-error-frecuente">6. Evitar un error frecuente</h3><p class="small activity-meta">Dificultad: intermedio · Duración orientativa: 5 min · Criterio: cálculo o argumento visible y conclusión en español.</p><p class="small method-hint">Compara dos expresiones posibles.</p><p>Un alumno escribe 25 × 1 312 000. Otro escribe 25<sup>1 312 000</sup>.</p><ol class="todo"><li>Indica cuál corresponde al modelo.</li><li>Explica por qué el producto 25 × 1 312 000 no cuenta todos los libros.</li><li>Termina con una frase usando “cada posición”.</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e6" type="button">Marcar como realizado</button></div>
+<div class="exercise" data-id="e7"><h3 id="7-finito-inmenso-o-infinito">7. Finito, inmenso o infinito</h3><p class="small activity-meta">Dificultad: intermedio · Duración orientativa: 5 min · Criterio: cálculo o argumento visible y conclusión en español.</p><p class="small method-hint">Justifica cada elección.</p><ol class="todo"><li>1 312 000 posiciones.</li><li>25<sup>1 312 000</sup> libros posibles.</li><li>Una escalera imaginada sin final.</li><li>Un conjunto definido por un formato fijo y un alfabeto fijo.</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e7" type="button">Marcar como realizado</button></div>
+<div class="exercise" data-id="e8"><h3 id="8-frase-dnl-de-conclusion">8. Frase DNL de conclusión</h3><p class="small activity-meta">Dificultad: intermedio · Duración orientativa: 7 min · Criterio: cálculo o argumento visible y conclusión en español.</p><p class="small method-hint">Usa las palabras finito, inmenso, hipótesis y modelo.</p><ol class="todo"><li>Escribe una frase que explique por qué el número es finito.</li><li>Escribe una frase que explique por qué es inmenso.</li><li>Escribe una frase sobre lo que el cálculo no demuestra.</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e8" type="button">Marcar como realizado</button></div>
 </section>
-<section class="card level" id="profundizacion"><h2 id="6-razonar-con-ayuda">6. Razonar con ayuda</h2>
-<div class="exercise" data-id="e9"><h3 id="9-acotar-sin-calcularlo-todo">9. Acotar sin calcularlo todo</h3><p class="small method-hint">Ampliación accesible: compara 25 con potencias sencillas de 10.</p><ol class="todo"><li>Completa: 10<sup>n</sup> &lt; 25<sup>n</sup> &lt; 100<sup>n</sup>.</li><li>Reemplaza n por 1 312 000.</li><li>Explica por qué esto basta para mostrar que el resultado es inmenso.</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e9" type="button">Marcar como realizado</button></div>
-<div class="exercise" data-id="e10"><h3 id="10-restringir-una-pagina">10. Restringir una página</h3><p class="small method-hint">Ampliación: fijar una parte reduce el exponente.</p><p>Una página tiene 40 × 80 posiciones. La primera página queda fijada.</p><ol class="todo"><li>Calcula cuántas posiciones quedan libres.</li><li>Escribe la nueva potencia.</li><li>Explica por qué el conjunto sigue siendo inmenso.</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e10" type="button">Marcar como realizado</button></div>
-<div class="exercise" data-id="e11"><h3 id="11-hipotesis-del-modelo">11. Hipótesis del modelo</h3><p class="small method-hint">Un cálculo depende de hipótesis.</p><ol class="todo"><li>Escribe dos hipótesis necesarias para obtener 25<sup>1 312 000</sup>.</li><li>Indica qué cambiaría si se añadiera un símbolo al alfabeto.</li><li>Explica por qué el modelo simplifica el relato.</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e11" type="button">Marcar como realizado</button></div>
-<div class="exercise" data-id="e12"><h3 id="12-informacion-y-conocimiento">12. Información y conocimiento</h3><p class="small method-hint">Vínculo con la lectura crítica.</p><p>La biblioteca contiene todos los textos posibles del modelo.</p><ol class="todo"><li>Explica por qué eso no proporciona automáticamente la verdad.</li><li>Da un ejemplo de libro falso pero cercano a un libro verdadero.</li><li>Concluye en español: “Más información no significa…”</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e12" type="button">Marcar como realizado</button></div>
+<section class="card level" id="profundizacion"><h2 id="6-razonar-con-ayuda">4. Razonar con ayuda</h2>
+<div class="exercise" data-id="e9"><h3 id="9-acotar-sin-calcularlo-todo">9. Acotar sin calcularlo todo</h3><p class="small activity-meta">Dificultad: profundización · Duración orientativa: 5 min · Criterio: cálculo o argumento visible y conclusión en español.</p><p class="small method-hint">Ampliación accesible: compara 25 con potencias sencillas de 10.</p><ol class="todo"><li>Justifica que, para todo entero n ≥ 1, 10ⁿ &lt; 25ⁿ &lt; 100ⁿ.</li><li>Reemplaza n por 1 312 000.</li><li>Explica por qué esto basta para mostrar que el resultado es inmenso.</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e9" type="button">Marcar como realizado</button></div>
+<div class="exercise" data-id="e10"><h3 id="10-restringir-una-pagina">10. Restringir una página</h3><p class="small activity-meta">Dificultad: profundización · Duración orientativa: 7 min · Criterio: cálculo o argumento visible y conclusión en español.</p><p class="small method-hint">Ampliación: fijar una parte reduce el exponente.</p><p>Una página tiene 40 × 80 posiciones. La primera página queda fijada.</p><ol class="todo"><li>Calcula cuántas posiciones quedan libres.</li><li>Escribe la nueva potencia.</li><li>Explica por qué el conjunto sigue siendo inmenso.</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e10" type="button">Marcar como realizado</button></div>
+<div class="exercise" data-id="e11"><h3 id="11-hipotesis-del-modelo">11. Hipótesis del modelo</h3><p class="small activity-meta">Dificultad: profundización · Duración orientativa: 7 min · Criterio: cálculo o argumento visible y conclusión en español.</p><p class="small method-hint">Un cálculo depende de hipótesis.</p><ol class="todo"><li>Escribe dos hipótesis necesarias para obtener 25<sup>1 312 000</sup>.</li><li>Indica qué cambiaría si se añadiera un símbolo al alfabeto.</li><li>Explica por qué el modelo simplifica el relato.</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e11" type="button">Marcar como realizado</button></div>
+<div class="exercise" data-id="e12"><h3 id="12-informacion-y-conocimiento">12. Información y conocimiento</h3><p class="small activity-meta">Dificultad: profundización · Duración orientativa: 7 min · Criterio: cálculo o argumento visible y conclusión en español.</p><p class="small method-hint">Vínculo con la lectura crítica.</p><p>La biblioteca contiene todos los textos posibles del modelo.</p><ol class="todo"><li>Explica por qué eso no proporciona automáticamente la verdad.</li><li>Da un ejemplo de libro falso pero cercano a un libro verdadero.</li><li>Concluye en español: “Más información no significa…”</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e12" type="button">Marcar como realizado</button></div>
 </section>
-<section class="card level" id="desafio"><h2 id="7-sintetizar-y-comunicar">7. Sintetizar y comunicar</h2>
-<div class="exercise" data-id="e13"><h3 id="13-comparar-con-potencias-de-2">13. Comparar con potencias de 2</h3><p class="small method-hint">Desafío: 16 &lt; 25 &lt; 32.</p><ol class="todo"><li>Escribe 16 y 32 como potencias de 2.</li><li>Acota 25<sup>1 312 000</sup> entre dos potencias de 2.</li><li>Indica qué permite comprender esta comparación.</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e13" type="button">Marcar como realizado</button></div>
-<div class="exercise" data-id="e14"><h3 id="14-construir-una-respuesta-verificable">14. Construir una respuesta verificable</h3><p class="small method-hint">Prepara la evidencia de la sesión.</p><ol class="todo"><li>Copia tu producto para el número de posiciones.</li><li>Copia la potencia final.</li><li>Añade una frase sobre el límite del modelo.</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e14" type="button">Marcar como realizado</button></div>
-<div class="exercise" data-id="e15"><h3 id="15-mini-oral-de-30-segundos">15. Mini-oral de 30 segundos</h3><p class="small method-hint">Mediación DNL.</p><ol class="todo"><li>Presenta la base 25.</li><li>Presenta el exponente 1 312 000.</li><li>Explica “finito pero inmenso”.</li><li>Termina con “el modelo supone que…”</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e15" type="button">Marcar como realizado</button></div>
-<div class="exercise" data-id="e16"><h3 id="16-sintesis-final">16. Síntesis final</h3><p class="small method-hint">Escribe 4 o 5 líneas.</p><ol class="todo"><li>Explica cómo se pasa del relato al modelo.</li><li>Da la fórmula obtenida.</li><li>Distingue finito, inmenso e infinito.</li><li>Precisa un límite del cálculo.</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e16" type="button">Marcar como realizado</button></div>
+<section class="card level" id="desafio"><h2 id="7-sintetizar-y-comunicar">5. Sintetizar y comunicar</h2>
+<div class="exercise" data-id="e13"><h3 id="13-comparar-con-potencias-de-2">13. Comparar con potencias de 2</h3><p class="small activity-meta">Dificultad: profundización · Duración orientativa: 5 min · Criterio: cálculo o argumento visible y conclusión en español.</p><p class="small method-hint">Desafío: 16 &lt; 25 &lt; 32.</p><ol class="todo"><li>Escribe 16 y 32 como potencias de 2.</li><li>Para n = 1 312 000, acota 25ⁿ entre dos potencias de 2.</li><li>Indica qué permite comprender esta comparación.</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e13" type="button">Marcar como realizado</button></div>
+<div class="exercise" data-id="e14"><h3 id="14-construir-una-respuesta-verificable">14. Construir una respuesta verificable</h3><p class="small activity-meta">Dificultad: síntesis · Duración orientativa: 5 min · Criterio: cálculo o argumento visible y conclusión en español.</p><p class="small method-hint">Prepara la evidencia de la sesión.</p><ol class="todo"><li>Copia tu producto para el número de posiciones.</li><li>Copia la potencia final.</li><li>Añade una frase sobre el límite del modelo.</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e14" type="button">Marcar como realizado</button></div>
+<div class="exercise" data-id="e15"><h3 id="15-mini-oral-de-30-segundos">15. Mini-oral de 30 segundos</h3><p class="small activity-meta">Dificultad: síntesis · Duración orientativa: 3 min · Criterio: cálculo o argumento visible y conclusión en español.</p><p class="small method-hint">Mediación DNL.</p><ol class="todo"><li>Presenta la base 25.</li><li>Presenta el exponente 1 312 000.</li><li>Explica “finito pero inmenso”.</li><li>Termina con “el modelo supone que…”</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e15" type="button">Marcar como realizado</button></div>
+<div class="exercise" data-id="e16"><h3 id="16-sintesis-final">16. Síntesis final</h3><p class="small activity-meta">Dificultad: síntesis · Duración orientativa: 7 min · Criterio: cálculo o argumento visible y conclusión en español.</p><p class="small method-hint">Escribe 4 o 5 líneas.</p><ol class="todo"><li>Explica cómo se pasa del relato al modelo.</li><li>Da la fórmula obtenida.</li><li>Distingue finito, inmenso e infinito.</li><li>Precisa un límite del cálculo.</li></ol><div aria-label="Espacio de respuesta del alumno" class="student-response"></div><button data-id="e16" type="button">Marcar como realizado</button></div>
 </section>
-<details class="extension card" id="extensiones"><summary>📚 8. Extensión — Borges, bibliotecas y redes</summary><div class="note" role="note"><strong>Extensión:</strong> esta parte prolonga la sesión con imágenes, red hexagonal y contexto cultural. No forma parte del tronco común de la sesión 1.</div><div class="grid"><div class="col6"><a aria-label="Abrir imagen: Borges en la Biblioteca Nacional" class="img-link" href="https://commons.wikimedia.org/wiki/Special:FilePath/Borges%20biblioteca%20nacional.jpg?width=1200" rel="noopener noreferrer" target="_blank" title="Abrir la imagen en tamaño completo"><img alt="Borges en la Biblioteca Nacional" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Borges%20biblioteca%20nacional.jpg?width=1200" style="width:100%;height:230px;object-fit:cover"/></a></div><div class="col6"><a aria-label="Abrir imagen: Panal real con celdas hexagonales" class="img-link" href="https://commons.wikimedia.org/wiki/Special:FilePath/Honeycomb%20on%20a%20tree.jpg?width=1200" rel="noopener noreferrer" target="_blank" title="Abrir la imagen en tamaño completo"><img alt="Panal real con celdas hexagonales" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Honeycomb%20on%20a%20tree.jpg?width=1200" style="width:100%;height:230px;object-fit:cover"/></a></div></div><div class="video-container"><iframe allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/6uRc285X0S4" style="border:0;" title="Borges y la Biblioteca de Babel"></iframe></div></details></main>
+<details class="extension card" id="extensiones"><summary>📚 6. Extensión — Borges, bibliotecas y redes</summary><div class="extension-content extension-requirements">Extensión facultativa · Dificultad: media. Prerrequisitos: lectura de imágenes, red hexagonal y vocabulario cultural. Producción esperada: tres frases que relacionen una imagen, una idea matemática y un límite del modelo.</div><div class="note" role="note"><strong>Extensión:</strong> esta parte prolonga la sesión con imágenes, red hexagonal y contexto cultural. No forma parte del tronco común de la sesión 1.</div><div class="grid"><div class="col6"><a aria-label="Abrir imagen: Borges en la Biblioteca Nacional" class="img-link" href="https://commons.wikimedia.org/wiki/Special:FilePath/Borges%20biblioteca%20nacional.jpg?width=1200" rel="noopener noreferrer" target="_blank" title="Abrir la imagen en tamaño completo"><img alt="Borges en la Biblioteca Nacional" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://commons.wikimedia.org/wiki/Special:FilePath/Borges%20biblioteca%20nacional.jpg?width=1200" style="width:100%;height:230px;object-fit:cover"/></a></div><div class="col6"><a aria-label="Abrir imagen: Panal real con celdas hexagonales" class="img-link" href="https://commons.wikimedia.org/wiki/Special:FilePath/Honeycomb%20on%20a%20tree.jpg?width=1200" rel="noopener noreferrer" target="_blank" title="Abrir la imagen en tamaño completo"><img alt="Panal real con celdas hexagonales" decoding="async" loading="lazy" referrerpolicy="no-referrer" src="https://commons.wikimedia.org/wiki/Special:FilePath/Honeycomb%20on%20a%20tree.jpg?width=1200" style="width:100%;height:230px;object-fit:cover"/></a></div></div><div class="video-container"><iframe allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" sandbox="allow-scripts allow-same-origin allow-presentation" src="https://www.youtube-nocookie.com/embed/6uRc285X0S4" style="border:0;" title="Borges y la Biblioteca de Babel"></iframe></div></details></main>
 <nav aria-label="Recurso pedagógico asociado" class="related-resource"><a href="26-Fichas-Curso-Borges-biblioteca-babel.html">Consultar la ficha de curso: Borges y la Biblioteca de Babel</a><a aria-current="page" href="26-Fichas-Trabajo-Borges-biblioteca-babel.html">Abrir la ficha de trabajo: Borges y la Biblioteca de Babel</a><a href="Seconde-Modulo6-ES-avec-lien-FR.html">Volver al módulo 6</a></nav><footer class="footer" role="contentinfo"><p>🌄 Ficha de trabajo DNL · Matemáticas en español · Borges y la Biblioteca de Babel: potencias, conteo y límites del modelo · Lycée-Pensionnat Sacré-Cœur, Reims · © 2026-2027 · CC BY-NC-SA 4.0.</p></footer>
 <script>(()=>{'use strict';const key='dnl-s26-borges-trabajo-progreso';const buttons=[...document.querySelectorAll('.exercise button[data-id]')];const close=()=>document.querySelectorAll('details').forEach(d=>d.open=false);const render=()=>{let done=[];try{done=JSON.parse(localStorage.getItem(key)||'[]')}catch(e){localStorage.removeItem(key)}buttons.forEach(b=>{const on=done.includes(b.dataset.id);b.classList.toggle('done',on);b.setAttribute('aria-pressed',String(on));b.textContent=on?'Realizado':'Marcar como realizado'});const n=done.length;const fill=document.getElementById('globalFill');const text=document.getElementById('globalText');if(fill)fill.style.width=(n/buttons.length*100)+'%';if(text)text.textContent=n+'/'+buttons.length+' actividades marcadas'};buttons.forEach(b=>b.addEventListener('click',()=>{let done=[];try{done=JSON.parse(localStorage.getItem(key)||'[]')}catch(e){}const id=b.dataset.id;done=done.includes(id)?done.filter(x=>x!==id):[...done,id];localStorage.setItem(key,JSON.stringify(done));render()}));document.querySelector('[data-action=reset]')?.addEventListener('click',()=>{if(confirm('¿Borrar todo el progreso?')){localStorage.removeItem(key);close();render()}});document.querySelector('[data-action=print]')?.addEventListener('click',()=>window.print());document.addEventListener('DOMContentLoaded',()=>{close();render()});window.addEventListener('pageshow',close);})();</script></body>
 </html>
