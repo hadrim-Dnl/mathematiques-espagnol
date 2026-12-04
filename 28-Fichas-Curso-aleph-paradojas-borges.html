@@ -3,10 +3,6 @@
 <html lang="es">
 <head>
 <link href="https://hadrim-dnl.github.io/mathematiques-espagnol/28-Fichas-Curso-aleph-paradojas-borges.html" rel="canonical"/>
-
-
-
-
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="Ficha de curso de la sesión 3: El Aleph, comparación de representaciones finitas, información conservada, visible, perdida y límite del modelo." name="description"/>
@@ -158,12 +154,140 @@ header.hero > .badge {
     }
 }
 </style>
+<meta content="https://hadrim-dnl.github.io/mathematiques-espagnol/28-Fichas-Curso-aleph-paradojas-borges.html" property="og:url"/><style id="related-resource-model">.related-resource{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:center;width:min(100%,76rem);margin:2rem auto;padding:1rem}.related-resource a{display:inline-flex;min-height:44px;align-items:center;justify-content:center;max-width:100%;padding:.7rem 1rem;border:2px solid currentColor;border-radius:999px;font-weight:800;text-align:center}@media(max-width:23.4375rem){.related-resource{flex-direction:column;width:calc(100% - 1.5rem)}.related-resource a{width:100%}}@media print{.related-resource{display:none!important}}</style>
+
+
+
+
+
+
+<!-- STYLE-OR-MAILLAGE-FIN-DEBUT -->
+<style id="style-or-maillage-fin">
+:root {
+  --maillage-or-clair: #f8d96a;
+  --maillage-or: #d4a72c;
+  --maillage-or-fonce: #725300;
+  --maillage-texte: #211800;
+  --maillage-focus: #005fcc;
+}
+
+/*
+  Maillage en bas des pages :
+  - seo-sequence-nav : parcours, module precedent, module suivant ;
+  - related-resource : fiche de cours, fiche de travail, retour au module.
+*/
+nav.seo-sequence-nav,
+nav.related-resource {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: .75rem !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: min(calc(100% - 1.5rem), 76rem) !important;
+  max-width: 76rem !important;
+  margin: 2rem auto !important;
+  padding: 1rem !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  text-align: center !important;
+}
+
+nav.seo-sequence-nav > a,
+nav.related-resource > a {
+  display: inline-flex !important;
+  min-width: 0 !important;
+  min-height: 2.75rem !important;
+  max-width: 100% !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: .75rem 1.1rem !important;
+  color: var(--maillage-texte) !important;
+  background: linear-gradient(
+    180deg,
+    var(--maillage-or-clair) 0%,
+    var(--maillage-or) 100%
+  ) !important;
+  border: 2px solid var(--maillage-or-fonce) !important;
+  border-radius: .8rem !important;
+  box-shadow: 0 .28rem .65rem rgb(70 48 0 / 24%) !important;
+  font: inherit !important;
+  font-weight: 850 !important;
+  line-height: 1.25 !important;
+  text-align: center !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  overflow-wrap: anywhere !important;
+  cursor: pointer !important;
+  touch-action: manipulation !important;
+  transition: transform 160ms ease, box-shadow 160ms ease,
+              color 160ms ease, background 160ms ease !important;
+}
+
+nav.seo-sequence-nav > a:hover,
+nav.related-resource > a:hover {
+  color: #ffffff !important;
+  background: var(--maillage-or-fonce) !important;
+  border-color: var(--maillage-or-fonce) !important;
+  box-shadow: 0 .42rem .9rem rgb(70 48 0 / 32%) !important;
+  transform: translateY(-1px) !important;
+}
+
+nav.seo-sequence-nav > a:focus-visible,
+nav.related-resource > a:focus-visible {
+  outline: 3px solid var(--maillage-focus) !important;
+  outline-offset: 3px !important;
+}
+
+nav.seo-sequence-nav > a:active,
+nav.related-resource > a:active {
+  box-shadow: none !important;
+  transform: translateY(0) !important;
+}
+
+nav.seo-sequence-nav > a[aria-current="page"],
+nav.related-resource > a[aria-current="page"] {
+  color: #ffffff !important;
+  background: var(--maillage-or-fonce) !important;
+  border-color: #3f2d00 !important;
+  box-shadow: inset 0 0 0 2px #fff0ad !important;
+}
+
+/* Mobile : un bouton par ligne, sans debordement horizontal. */
+@media (max-width: 23.4375rem) {
+  nav.seo-sequence-nav,
+  nav.related-resource {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: calc(100% - 1rem) !important;
+    padding: .5rem !important;
+  }
+
+  nav.seo-sequence-nav > a,
+  nav.related-resource > a {
+    width: 100% !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  nav.seo-sequence-nav > a,
+  nav.related-resource > a {
+    transition: none !important;
+  }
+}
+
+@media print {
+  nav.seo-sequence-nav,
+  nav.related-resource {
+    display: none !important;
+  }
+}
+</style>
+<!-- STYLE-OR-MAILLAGE-FIN-FIN -->
+
 </head>
 <body>
 <header id="top">
-
-
-
 <h1>Ficha 28 — Curso — Sesión 3 · El Aleph y representaciones finitas</h1>
 <p>Ficha de curso · DNL Matemáticas en español · Representaciones finitas · Información visible · Información perdida · Límite del modelo</p>
 <div class="tags"><span class="tag">DNL Matemáticas en español</span><span class="tag">El Aleph</span><span class="tag">Seconde</span></div>
@@ -261,6 +385,6 @@ header.hero > .badge {
 <details class="extension"><summary>13.5. Mapas culturales</summary><section class="card" id="mapas"><div class="ext-explain"><strong>📌 En pocas palabras</strong> — Esta extensión presenta los mapas como representaciones selectivas del territorio.<br/><strong>🧮 Puente DNL-mates</strong> — Aplica escala, distancia y rutas; explica qué omite el mapa.</div><div class="ext-media"><div class="media-card"><a class="imglink" href="https://commons.wikimedia.org/wiki/Special:FilePath/Map_of_Buenos_Aires.jpg?width=1200" rel="noopener noreferrer" target="_blank" title="Abrir la imagen en tamaño completo"><img alt="Biblioteca Nacional de la República Argentina" decoding="async" loading="lazy" onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/Avenida%20Corrientes.jpg?width=1200';" src="https://commons.wikimedia.org/wiki/Special:FilePath/Biblioteca_Nacional_de_la_Rep%C3%BAblica_Argentina.jpg?width=1200"/></a><div class="cap"><p>Referencia cultural de Buenos Aires: situar el espacio urbano y discutir qué selecciona una representación.</p></div></div><div class="media-card"><div class="video-container"><iframe allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/vAko5s5MGOg" title="Vídeo explicativo en español"></iframe></div><div class="cap"><p>Recurso distinto para comprender esta extensión.</p></div></div></div><h2>13.5. Mapas culturales</h2><div class="grid"><div class="col6"><h3>Buenos Aires</h3><p class="small">Buenos Aires permite ubicar el mundo urbano de Borges: cafés, librerías, barrios, avenidas y memoria literaria.</p></div><div class="col6"><h3>Ginebra</h3><p class="small">Ginebra forma parte de la biografía de Borges y abre el relato hacia una cultura europea de lectura, traducción y memoria.</p></div></div></section></details>
 <details class="extension"><summary>13.6. Cronología visual esencial</summary><section class="card" id="cronologia"><div class="ext-explain"><strong>📌 En pocas palabras</strong> — Esta extensión presenta una cronología esencial de vida y obra.<br/><strong>🧮 Puente DNL-mates</strong> — Ordena fechas y calcula intervalos entre acontecimientos.</div><div class="ext-media"><div class="media-card"><a class="imglink" href="https://commons.wikimedia.org/wiki/Special:FilePath/Jorge_Luis_Borges_1969.jpg?width=1200" rel="noopener noreferrer" target="_blank" title="Abrir la imagen en tamaño completo"><img alt="Jorge Luis Borges en 1969" decoding="async" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Jorge_Luis_Borges_1969.jpg?width=1200"/></a><div class="cap"><p>Jorge Luis Borges en 1969: identifica escala, forma, relación o información seleccionada.</p></div></div><div class="media-card"><div class="video-container"><iframe allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/GGoMZG_x0r0" title="Vídeo explicativo en español"></iframe></div><div class="cap"><p>Recurso distinto para comprender esta extensión.</p></div></div></div><h2>13.6. Cronología visual esencial</h2><div class="timeline"><div class="titem"><div class="year">1899</div><p>Nace Jorge Luis Borges en Buenos Aires.</p></div><div class="titem"><div class="year">1914-1918</div><p>Borges vive en Europa durante la Primera Guerra Mundial y estudia en Ginebra.</p></div><div class="titem"><div class="year">1921</div><p>Regresa a Buenos Aires y participa en revistas y movimientos literarios de vanguardia.</p></div><div class="titem"><div class="year">1937-1945</div><p>Trabaja como bibliotecario municipal y consolida una cultura enciclopédica.</p></div><div class="titem"><div class="year">1945</div><p>Se publica inicialmente el cuento <em>El Aleph</em>.</p></div><div class="titem"><div class="year">1949</div><p>Aparece el libro <em>El Aleph</em>, una de las colecciones fundamentalos de Borges.</p></div><div class="titem"><div class="year">1955</div><p>Borges es nombrado director de la Biblioteca Nacional de Argentina.</p></div><div class="titem"><div class="year">1986</div><p>Muere en Ginebra.</p></div></div></section></details>
 </main>
-<footer class="footer" role="contentinfo"><p>🌄 Ficha Curso DNL Matemáticas en español Lycée-Pensionnat Sacré-Cœur, Reims © 2027 - CC-BY-NC-SA 4.0</p></footer>
+<nav aria-label="Recurso pedagógico asociado" class="related-resource"><a aria-current="page" href="28-Fichas-Curso-aleph-paradojas-borges.html">Consultar la ficha de curso: El Aleph y representaciones finitas</a><a href="28-Fichas-Trabajo-aleph-paradojas-borges.html">Abrir la ficha de trabajo: El Aleph y representaciones finitas</a><a href="Seconde-Modulo6-ES-avec-lien-FR.html">Volver al módulo 6</a></nav><footer class="footer" role="contentinfo"><p>🌄 Ficha Curso DNL Matemáticas en español Lycée-Pensionnat Sacré-Cœur, Reims © 2027 - CC-BY-NC-SA 4.0</p></footer>
 <script defer="" src="borges28-curso.min.js?v=20260809-1"></script></body>
 </html>
