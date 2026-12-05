@@ -1,0 +1,75 @@
+{
+  "token": "gTH2gZvqQgENlyqUQTRbsTsNVwd9GuJufwZ6U8ikgDA",
+  "files": {
+    "index.html": {
+      "sha256": "45d061ee4361078420f49e7b2efc6051551ccb7b4a0aceb5d4c59be0b876c8ec",
+      "verification_meta": [
+        [
+          "google-site-verification",
+          "gTH2gZvqQgENlyqUQTRbsTsNVwd9GuJufwZ6U8ikgDA"
+        ]
+      ],
+      "in_head": true,
+      "canonical": [
+        "https://hadrim-dnl.github.io/mathematiques-espagnol/"
+      ],
+      "hreflang": [
+        [
+          "fr",
+          "https://hadrim-dnl.github.io/mathematiques-espagnol/"
+        ],
+        [
+          "es",
+          "https://hadrim-dnl.github.io/mathematiques-espagnol/index-ES.html"
+        ],
+        [
+          "x-default",
+          "https://hadrim-dnl.github.io/mathematiques-espagnol/"
+        ]
+      ],
+      "analytics_scripts": []
+    },
+    "index-ES.html": {
+      "sha256": "2af0abac909adbc50f6946ea35a876a4e6a427882d719a16568eccd7481392fc",
+      "verification_meta": [
+        [
+          "google-site-verification",
+          "gTH2gZvqQgENlyqUQTRbsTsNVwd9GuJufwZ6U8ikgDA"
+        ]
+      ],
+      "in_head": true,
+      "canonical": [
+        "https://hadrim-dnl.github.io/mathematiques-espagnol/index-ES.html"
+      ],
+      "hreflang": [
+        [
+          "fr",
+          "https://hadrim-dnl.github.io/mathematiques-espagnol/"
+        ],
+        [
+          "es",
+          "https://hadrim-dnl.github.io/mathematiques-espagnol/index-ES.html"
+        ],
+        [
+          "x-default",
+          "https://hadrim-dnl.github.io/mathematiques-espagnol/"
+        ]
+      ],
+      "analytics_scripts": []
+    }
+  },
+  "analytics": {},
+  "tests": {
+    "TST-GSC-01-meta-exact": true,
+    "TST-GSC-02-in-head": true,
+    "TST-SEO-01-canonical-preserved": true,
+    "TST-SEO-02-hreflang-preserved": true,
+    "TST-GA-01-existing-code": false,
+    "TST-LIVE-01": "non-verifiable-before-publication"
+  },
+  "notes": [
+    "Aucun identifiant Google Analytics G-XXXXXXXXXX, UA-XXXXXXXX-X ou conteneur GTM-XXXXXXX n’a été fourni; aucun script de mesure n’a été inventé.",
+    "La balise de validation Search Console est indépendante de Google Analytics et de Google Tag Manager.",
+    "Une validation DNS nécessite un domaine personnalisé et un enregistrement TXT chez le fournisseur DNS; elle ne s’applique pas directement au sous-domaine hadrim-dnl.github.io."
+  ]
+}

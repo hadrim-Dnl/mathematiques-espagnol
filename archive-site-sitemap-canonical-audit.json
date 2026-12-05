@@ -1,0 +1,16 @@
+{
+  "html_count": 112,
+  "sitemap_url_count": 112,
+  "errors": [],
+  "html_not_listed": [],
+  "tests": {
+    "sitemap_present": true,
+    "robots_present": true,
+    "all_targets_exist": true,
+    "canonicals_exact": true,
+    "no_noindex": true,
+    "urls_unique": true,
+    "all_archived_html_listed": true,
+    "live_http": "non-verifiable-before-publication"
+  }
+}
