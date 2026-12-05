@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<link href="https://hadrim-dnl.github.io/mathematiques-espagnol/04-ficha-curso-nazca.html" rel="canonical"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Nasca: regularidades, transformaciones y modelización geométrica | DNL</title>
+<meta content="Vista aérea del geoglifo del mono de Nazca" name="twitter:image:alt"/><meta content="Curso DNL sobre geometría nasca: simetría, rotación, traslación, frisos, escala, medidas y verificación de regularidades con prudencia cultural." name="twitter:description"/><meta content="Nasca: regularidades, transformaciones y modelización geomét" name="twitter:title"/><meta content="summary" name="twitter:card"/><meta content="Vista aérea del geoglifo del mono de Nazca" property="og:image:alt"/><meta content="Curso DNL sobre geometría nasca: simetría, rotación, traslación, frisos, escala, medidas y verificación de regularidades con prudencia cultural." property="og:description"/><meta content="Nasca: regularidades, transformaciones y modelización geomét" property="og:title"/><meta content="es_ES" property="og:locale"/><meta content="article" property="og:type"/><meta content="#26343b" name="theme-color"/><meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/><meta content="geometría nasca, simetría, rotación, traslación, frisos, escala, transformaciones geométricas, DNL matemáticas" name="keywords"/><meta content="Curso DNL sobre geometría nasca: simetría, rotación, traslación, frisos, escala, medidas y verificación de regularidades con prudencia cultural." name="description"/><meta content="strict-origin-when-cross-origin" name="referrer"/>
+<style id="styles-module-04-final">:root{color-scheme:light;--ink:#27343a;--muted:#59686d;--charcoal:#203137;--paper:#fffdf8;--canvas:#f4f1e8;--surface:#fff;--terracotta:#9d3f2f;--terracotta-dark:#783024;--ochre:#c78b24;--ochre-soft:#f7e9bd;--turquoise:#2e6f73;--green:#3f7258;--blue:#356a82;--purple:#6a5185;--danger:#91382f;--line:#d8d8ce;--focus:#ffbf47;--radius:.85rem;--radius-lg:1.25rem;--shadow:0 .35rem 1.2rem rgb(32 49 55/.09);--shadow-hover:0 .9rem 2.2rem rgb(32 49 55/.16);--content:76rem;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:5.75rem;-webkit-text-size-adjust:100%}body{min-width:0;margin:0;color:var(--ink);background:linear-gradient(180deg,#fbfaf5,var(--canvas));font:1rem/1.65 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-x:hidden}img,video,iframe,svg{display:block;max-width:100%}img{height:auto}button,input,textarea,select{font:inherit}p,ul,ol{margin-top:0}ul,ol{padding-left:1.35rem}li+li{margin-top:.35rem}a{color:var(--blue);text-decoration-thickness:.09em;text-underline-offset:.18em}a,button,summary{transition:color .18s ease,background-color .18s ease,border-color .18s ease,box-shadow .25s var(--ease),transform .25s var(--ease),filter .2s ease}a:hover{color:var(--terracotta-dark)}:focus-visible{outline:3px solid var(--focus);outline-offset:3px}.skip{position:fixed;z-index:1000;top:.7rem;left:.7rem;padding:.7rem 1rem;color:#fff;background:var(--charcoal);border:3px solid var(--focus);border-radius:.55rem;font-weight:800;text-decoration:none;transform:translateY(-170%)}.skip:focus{transform:none}
+header,.hero{position:relative;isolation:isolate;display:grid;align-content:center;min-height:18rem;padding:4.75rem 1rem 3rem;color:#fff;text-align:center;background:linear-gradient(125deg,var(--charcoal),var(--terracotta) 62%,var(--ochre));border-bottom:.35rem solid var(--ochre);overflow:hidden}.hero-bg{position:absolute;inset:0;z-index:-2}.hero-bg a,.hero-bg img{width:100%;height:100%}.hero-bg img{object-fit:cover;filter:none}header::after,.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgb(23 31 34/.42),rgb(23 31 34/.14) 50%,rgb(23 31 34/.34))}.hero-content{position:relative;z-index:1}header h1,.hero h1{max-width:26ch;margin:.55rem auto .85rem;color:#fff;font:700 clamp(2rem,8vw,3.75rem)/1.08 Georgia,"Times New Roman",serif;text-wrap:balance;text-shadow:0 2px 8px rgb(0 0 0/.75)}header p,.hero p{max-width:65rem;margin:.4rem auto;color:#fff;font-size:clamp(1rem,2.3vw,1.17rem);text-shadow:0 2px 5px rgb(0 0 0/.8)}.tag,.badge,.pill{display:inline-flex;align-items:center;margin:.2rem;padding:.4rem .72rem;color:#fff;background:rgb(255 255 255/.18);border:1px solid rgb(255 255 255/.5);border-radius:999px;font-size:.86rem;font-weight:800;backdrop-filter:blur(4px)}
+.nav,nav{position:sticky;z-index:100;top:0;display:flex;align-items:center;gap:.45rem;width:min(100%,calc(var(--content) + 2rem));margin:0 auto 1rem;padding:.7rem 1rem;overflow-x:auto;color:var(--terracotta);background:rgb(255 253 248/.96);border:1px solid var(--line);border-top:0;border-radius:0 0 var(--radius-lg) var(--radius-lg);box-shadow:var(--shadow);scroll-snap-type:x proximity;overscroll-behavior-inline:contain;scrollbar-width:thin;backdrop-filter:blur(12px)}.nav-inner{display:flex;align-items:center;gap:.45rem;min-width:max-content}.nav-title,.nav-inner>strong,nav>strong{flex:0 0 auto;white-space:nowrap;color:var(--terracotta);font-size:.86rem;font-weight:900}.nav a,nav>a,.nav-inner>a{flex:0 0 auto;display:inline-flex;min-height:2.55rem;align-items:center;padding:.48rem .74rem;color:var(--terracotta-dark);background:#fff2e8;border:1px solid transparent;border-radius:999px;font-size:.84rem;font-weight:800;text-decoration:none;white-space:nowrap;scroll-snap-align:start}.nav a:hover,nav>a:hover,.nav-inner>a:hover{color:#fff;background:var(--terracotta);box-shadow:0 .35rem .9rem rgb(157 63 47/.2);transform:translateY(-1px)}
+main,.container{width:min(100%,calc(var(--content) + 2rem));margin:auto;padding:clamp(.75rem,3vw,1.5rem)}main:focus{outline:none}section{margin:0 0 1.5rem}.card,.exercise,.intro,.rubric,.note,details.extension,details.extension-block{min-width:0;max-width:100%;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:var(--shadow);overflow-wrap:anywhere}.card,.exercise,.intro,.rubric{padding:clamp(1rem,3vw,1.65rem)}.card,.intro{border-top:.3rem solid var(--terracotta)}.exercise{margin:1rem 0;border-left:.38rem solid var(--terracotta)}.exercise.basic{border-left-color:var(--green)}.exercise.inter{border-left-color:var(--blue)}.exercise.adv{border-left-color:var(--ochre)}.exercise.expert{border-left-color:var(--purple)}.card,.exercise,.intro,.box,.gallery-item{transition:border-color .2s ease,box-shadow .25s var(--ease),transform .25s var(--ease)}h2,h3,h4{color:var(--charcoal);line-height:1.22;text-wrap:balance}h2{margin:.1rem 0 1rem;font:700 clamp(1.45rem,5vw,2.15rem)/1.18 Georgia,"Times New Roman",serif}h3{margin:.4rem 0 .7rem;font-size:clamp(1.1rem,3.3vw,1.4rem)}.title{margin:0 0 1rem;padding-left:1rem;border-left:.35rem solid var(--terracotta)}.title h2{margin:0}.title p,.small,.caption,.cap{color:var(--muted)}.lead{font-size:1.06rem}.grid,.align-grid,.video-grid,.gallery,.cols{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem;margin-block:1rem}.grid>*,.align-grid>*,.video-grid>*,.cols>*{min-width:0}.box,.comp,.task,.q,.align-card-item,.cols>section{padding:1rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}.box h3,.comp strong,.align-card strong,.cols h3{color:var(--terracotta)}.note,.warning,.ext-explain,.source-task,aside{margin:1rem 0;padding:1rem;background:#eef7f1;border:1px solid var(--line);border-left:.32rem solid var(--green);border-radius:var(--radius)}.warning,.ext-explain,aside{background:var(--ochre-soft);border-left-color:var(--ochre)}.source-task{background:#fff1e7;border-left-color:var(--terracotta)}.source-task strong{color:var(--terracotta-dark)}.formula{display:block;margin:.8rem 0;padding:.85rem 1rem;color:var(--charcoal);background:#edf5f7;border:1px solid #cbdce2;border-left:.32rem solid var(--blue);border-radius:var(--radius);font-weight:800;overflow-wrap:anywhere}.meta,.actions,.print-actions{display:flex;flex-wrap:wrap;gap:.65rem}.meta{margin:.6rem 0}.meta .badge{color:var(--charcoal);background:var(--ochre-soft);border-color:#ddc474}.actions,.print-actions{justify-content:center;margin:1rem auto}.print-actions{width:min(100%,var(--content));padding:0 1rem}.level{margin:2rem 0 .8rem;padding:1.1rem 1.25rem;color:#fff;background:linear-gradient(120deg,var(--charcoal),var(--terracotta));border-radius:var(--radius-lg);box-shadow:var(--shadow)}.level h2,.level p{margin:.2rem 0;color:#fff}.exercise>h2{display:flex;gap:.7rem;align-items:flex-start}.exercise>h2>span{display:grid;flex:0 0 2.3rem;height:2.3rem;place-items:center;color:#fff;background:var(--terracotta);border-radius:50%;font:800 1rem/1 system-ui}
+.answer textarea{width:100%;min-height:8rem;padding:.85rem;color:var(--ink);background:#fff;border:1px solid #b8c5c3;border-radius:var(--radius);line-height:1.55;resize:vertical;transition:border-color .18s ease,box-shadow .18s ease}.answer textarea:hover{border-color:var(--terracotta)}.answer textarea:focus{border-color:var(--terracotta);box-shadow:0 0 0 .25rem rgb(157 63 47/.15);outline:0}button,.btn{display:inline-flex;min-height:2.8rem;align-items:center;justify-content:center;padding:.72rem 1.05rem;color:#fff;background:linear-gradient(135deg,var(--terracotta),#bd6d31);border:1px solid transparent;border-radius:999px;box-shadow:0 .4rem 1rem rgb(157 63 47/.2);font-weight:850;cursor:pointer;text-decoration:none}button.secondary{background:linear-gradient(135deg,var(--blue),var(--turquoise))}button.ghost{color:var(--charcoal);background:#fff;border-color:var(--line)}button:hover:not(:disabled),.btn:hover{color:#fff;box-shadow:var(--shadow-hover);filter:brightness(1.04);transform:translateY(-2px)}button.ghost:hover{background:var(--charcoal)}button:active,.btn:active{transform:translateY(0) scale(.98)}button:disabled{cursor:not-allowed;opacity:.62}
+.table,.table-wrap{width:100%;max-width:100%;margin:1rem 0;overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overscroll-behavior-inline:contain;-webkit-overflow-scrolling:touch;scrollbar-gutter:stable}.table:focus-visible,.table-wrap:focus-visible{outline:3px solid var(--focus);outline-offset:3px}table,.align-table{width:100%;min-width:36rem;border-collapse:collapse;background:#fff}caption{caption-side:top;padding:.75rem;color:var(--charcoal);background:var(--ochre-soft);font-weight:800;text-align:left}th,td{padding:.72rem .78rem;text-align:left;vertical-align:top;border:1px solid var(--line)}th{color:#fff;background:var(--terracotta-dark);font-weight:800}tbody tr:nth-child(even) td{background:#f4f6f2}
+.gallery-item{overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:var(--radius)}.gallery-item img,.card img,.exercise-image,.extension-image,.museum-image,.nazca-image{width:100%;height:auto;max-height:32rem;object-fit:contain;background:#fbf6ec;filter:none;transition:transform .35s var(--ease),filter .25s ease}.gallery-item a:hover img,.card a:hover img{transform:scale(1.012)}.caption,.cap{padding:.8rem 1rem;background:#faf7ee;border-top:2px solid var(--ochre)}.video{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:#111;border:2px solid var(--line);border-radius:var(--radius)}.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}details{margin:1rem 0}details.extension,details.extension-block{padding:0;overflow:hidden}details>summary{padding:1rem 1.15rem;color:var(--terracotta-dark);background:#fff1e7;font-weight:900;cursor:pointer}details>summary:hover{color:#fff;background:var(--terracotta)}details[open]>summary{border-radius:var(--radius-lg) var(--radius-lg) 0 0}details.extension>section.card,details.extension>.grid,details.extension-block>.grid,details.extension>.note{margin:1rem}.offline-message{margin:.7rem;padding:.75rem;color:var(--danger);background:#fff4f2;border-left:.3rem solid currentColor;border-radius:.55rem;font-weight:800}.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;border:0!important}footer{margin-top:3rem;padding:2rem 1rem;color:#fff;background:linear-gradient(100deg,var(--charcoal),#31464c,var(--terracotta-dark));border-top:.35rem solid var(--ochre);text-align:center}footer p{max-width:var(--content);margin:auto;color:#fff;text-align:center}
+@media(min-width:36rem){.grid,.align-grid,.video-grid,.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.actions button,.print-actions button{width:auto}}
+@media(min-width:50rem){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:64rem){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.align-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.card:hover,.exercise:hover,.intro:hover,.box:hover,.gallery-item:hover{box-shadow:var(--shadow-hover)}header,.hero{min-height:21rem}}
+@media(max-width:35.99rem){header,.hero{min-height:17rem;padding:4rem .85rem 2.5rem}.nav,nav{width:100%;border-inline:0;border-radius:0}.nav-title,.nav-inner>strong,nav>strong{position:sticky;left:0;z-index:2;padding:.35rem;background:var(--paper)}main,.container{padding:.7rem}.actions button,.print-actions button{width:100%}table,.align-table{min-width:32rem}}
+@media(hover:hover){.box:hover,.comp:hover,.align-card-item:hover{border-color:rgb(157 63 47/.45);transform:translateY(-2px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+@media(forced-colors:active){button,.btn,.tag,.badge{border:1px solid ButtonText}}
+@media print{thead{display:table-header-group}tfoot{display:table-footer-group}body{color:#111;background:#fff;font-size:10pt}.nav,nav,.skip,.no-print,button,.btn,.actions,.print-actions,.video-grid,.video{display:none!important}header,.hero{min-height:0;padding:1cm;color:#111;background:#fff;border-bottom:2px solid #333}header::after,.hero::after,.hero-bg{display:none}.hero h1,header h1,.hero p,header p{color:#111;text-shadow:none}.card,.exercise,.intro,.rubric,.note,details.extension,details.extension-block{margin:.45cm 0;padding:.35cm;background:#fff;box-shadow:none;break-inside:auto}.table,.table-wrap{overflow:visible;border:0}table,.align-table{min-width:0;font-size:8pt}.gallery-item img,.card img{filter:none!important}h2,h3,h4,.formula,aside,table,figure,summary{break-inside:avoid}}
+.hero-content{width:100%;max-width:76rem;margin-inline:auto;text-align:center}
+.hero-content>.tag{vertical-align:middle}
+:root{--tap:2.75rem;--gutter:clamp(.75rem,2.2vw,2rem)}
+html{overflow-x:visible;scroll-padding-top:1rem}
+body{min-width:0;max-width:100%;overflow-x:visible;overflow-wrap:anywhere}
+header,main,footer,nav,section,article,aside,div,figure{min-width:0}
+h1,h2,h3,h4{overflow-wrap:normal;word-break:normal;hyphens:none}
+img{max-width:100%;height:auto;filter:none;opacity:1}
+:where(a,button,input,textarea,select,summary,[tabindex]):focus-visible{outline:.2rem solid var(--focus);outline-offset:.2rem;box-shadow:0 0 0 .2rem #fff,0 0 0 .4rem var(--focus)}
+:where(a,button,summary):active{transform:translateY(.06rem)}
+.nav{position:static;overflow:visible;padding:.55rem;background:var(--paper);backdrop-filter:none}
+.nav-inner,body>nav{display:grid;grid-template-columns:minmax(0,1fr);gap:.45rem;overflow:visible;width:min(100%,var(--content));margin-inline:auto}
+.nav-title,.nav-inner>strong,body>nav>strong{position:static;grid-column:1/-1;padding:.35rem;color:var(--terracotta-dark);background:transparent;white-space:normal}
+.nav-inner>a,body>nav>a{display:flex;min-width:0;min-height:var(--tap);align-items:center;justify-content:center;padding:.55rem .65rem;text-align:center;white-space:normal}
+main,.container{width:min(100%,calc(var(--content) + 2rem));padding:var(--gutter)}
+.grid,.align-grid,.gallery,.video-grid,.cols{grid-template-columns:minmax(0,1fr)}
+.grid>*,.align-grid>*,.gallery>*,.video-grid>*,.cols>*{min-width:0}
+.table,.table-wrap{max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain;-webkit-overflow-scrolling:touch}
+table,.align-table{min-width:34rem}
+button,.btn,.actions button,.print-actions button,details>summary{min-width:var(--tap);min-height:var(--tap)}
+textarea,input,select{max-width:100%}
+.hero-photo-layout{display:flex;min-height:0;padding:0;flex-direction:column;background:var(--charcoal);border-bottom:.35rem solid var(--ochre)}
+.hero-photo-layout::before,.hero-photo-layout::after{display:none;content:none}
+.hero-photo-layout .hero-bg{position:relative;z-index:0;order:-1;width:100%;height:clamp(15rem,58vw,34rem);overflow:hidden;background:#e6dfd2}
+.hero-photo-layout .hero-bg a,.hero-photo-layout .hero-bg img{display:block;width:100%;height:100%}
+.hero-photo-layout .hero-bg img{object-fit:cover;object-position:center 48%;background:transparent;filter:none;opacity:1}
+.hero-photo-layout .hero-content{position:relative;z-index:1;width:min(calc(100% - 2 * var(--gutter)),68rem);margin-inline:auto;padding:clamp(1.25rem,4vw,2.25rem) 0 1.5rem;background:transparent;border:0;box-shadow:none;backdrop-filter:none}
+.hero-photo-layout .hero-content h1,.hero-photo-layout .hero-content p{color:#fff;background:transparent;border:0;box-shadow:none;text-shadow:none}
+.hero-photo-layout .tag,.hero-photo-layout .badge{display:inline-flex;width:fit-content;max-width:100%;min-height:2.25rem;margin:.2rem;padding:.35rem .7rem;color:#fff;background:var(--terracotta-dark);border:1px solid #fff;border-radius:999px;line-height:1.2;white-space:normal;backdrop-filter:none}
+@media(min-width:23.4375rem){.nav-inner,body>nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:48rem){.grid,.gallery,.video-grid,.cols{grid-template-columns:repeat(2,minmax(0,1fr))}table,.align-table{min-width:100%}}
+@media(min-width:64rem){.nav-inner,body>nav{display:flex;flex-wrap:wrap;justify-content:center}.nav-title,.nav-inner>strong,body>nav>strong{flex-basis:100%;text-align:center}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.nav,body>nav{width:min(calc(100% - 2rem),calc(var(--content) + 2rem));margin:1rem auto;border:1px solid var(--line);border-radius:var(--radius-lg)}}
+@media(max-width:23.4375rem){main,.container{padding:.75rem}.card,.exercise,.rubric,.intro{padding:1rem}.actions>button,.print-actions>button{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(forced-colors:active){button,.btn,.nav-inner>a,body>nav>a{border:1px solid ButtonText}.tag,.badge{border:1px solid CanvasText}}
+@media print{.nav,body>nav,.skip,.no-print,button,.btn,.actions,.print-actions,.video,.video-grid{display:none!important}html,body{overflow:visible}body{color:#111;background:#fff;font-size:10pt}.hero-photo-layout,header{display:block;min-height:0;padding:.5cm;color:#111;background:#fff;border:1px solid #777}.hero-photo-layout .hero-bg{display:none}.hero-photo-layout .hero-content{width:auto;padding:0}.hero-photo-layout .hero-content h1,.hero-photo-layout .hero-content p,header h1,header p{color:#111;text-shadow:none}.tag,.badge{color:#111!important;background:#fff!important;border:1px solid #777!important}.card,.exercise,.intro,.rubric,.note,details,figure{box-shadow:none;break-inside:avoid}h1,h2,h3,h4{break-after:avoid}.table,.table-wrap{overflow:visible;border:0;box-shadow:none}table,.align-table{min-width:0;font-size:8pt}thead{display:table-header-group}details>summary{display:none}details>:not(summary){display:block!important}footer{display:block;color:#111;background:#fff;border-top:1px solid #777}footer p{color:#111}}
+html{overflow-x:visible;scroll-padding-top:1rem}
+body{min-width:0;max-width:100%;overflow-x:visible;overflow-wrap:anywhere}
+header,main,footer,nav,section,article,aside,div,figure{min-width:0}
+h1,h2,h3,h4{overflow-wrap:normal;word-break:normal;hyphens:none}
+img{max-width:100%;height:auto;filter:none;opacity:1}
+:where(a,button,input,textarea,select,summary,[tabindex]):focus-visible{outline:.2rem solid var(--focus);outline-offset:.2rem;box-shadow:0 0 0 .2rem #fff,0 0 0 .4rem var(--focus)}
+.table,.table-wrap{max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain;-webkit-overflow-scrolling:touch}
+.grid>*,.align-grid>*,.gallery>*,.video-grid>*,.cols>*{min-width:0}
+.hero-photo-layout::before,.hero-photo-layout::after{display:none;content:none}
+.hero-photo-layout .hero-bg img{filter:none;opacity:1}
+.hero-photo-layout .hero-content{background:transparent;border:0;box-shadow:none;backdrop-filter:none}
+.hero-photo-layout .hero-content h1,.hero-photo-layout .hero-content p{background:transparent;border:0;box-shadow:none;text-shadow:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(forced-colors:active){button,.btn,.nav a,nav a,.tag,.badge{border:1px solid ButtonText}}
+@media print{html,body{overflow:visible}.nav,nav,.skip,.no-print,button,.btn,.actions,.print-actions,.video,.video-grid{display:none!important}.hero-photo-layout .hero-bg{display:none}.hero-photo-layout .hero-content{padding:0;background:#fff}.hero-photo-layout .hero-content h1,.hero-photo-layout .hero-content p{color:#111;text-shadow:none}.table,.table-wrap{overflow:visible}table,.align-table{min-width:0}thead{display:table-header-group}}
+
+html{overflow-x:visible;scroll-padding-top:1rem}body{min-width:0;max-width:100%;overflow-x:visible;overflow-wrap:anywhere}header,main,footer,nav,section,article,aside,div,figure{min-width:0}h1,h2,h3,h4{overflow-wrap:normal;word-break:normal;hyphens:none}img{max-width:100%;height:auto;filter:none;opacity:1}:where(a,button,input,textarea,select,summary,[tabindex]):focus-visible{outline:.2rem solid var(--focus);outline-offset:.2rem;box-shadow:0 0 0 .2rem #fff,0 0 0 .4rem var(--focus)}
+.hero-photo-below{display:flex;min-height:0;padding:0;flex-direction:column;color:#fff;background:var(--charcoal);border-bottom:.35rem solid var(--ochre);overflow:visible;text-align:center}.hero-photo-below::before,.hero-photo-below::after{display:none;content:none}.hero-photo-below .hero-content{order:0;width:min(calc(100% - 2 * clamp(.75rem,2.2vw,2rem)),68rem);margin-inline:auto;padding:clamp(1.5rem,4vw,2.75rem) 0;background:transparent;border:0;box-shadow:none;backdrop-filter:none}.hero-photo-below .hero-content h1,.hero-photo-below .hero-content p{color:#fff;background:transparent;border:0;box-shadow:none;text-shadow:none}.hero-photo-below .tag,.hero-photo-below .badge{background:var(--terracotta-dark);border:1px solid #fff;backdrop-filter:none}.hero-photo-below .hero-bg{position:relative;inset:auto;z-index:0;order:1;width:min(100%,68rem);height:auto;margin:0 auto clamp(1rem,3vw,2rem);overflow:hidden;background:#e6dfd2;border:0;box-shadow:none}.hero-photo-below .hero-bg a,.hero-photo-below .hero-bg img{display:block;width:100%;height:auto}.hero-photo-below .hero-bg img{aspect-ratio:6894/4587;max-height:38rem;object-fit:cover;object-position:center 48%;background:transparent;filter:none;opacity:1}
+.nav,nav{position:static;overflow:visible;backdrop-filter:none}.nav-inner,body>nav{display:grid;grid-template-columns:minmax(0,1fr);gap:.45rem;width:min(100%,var(--content));margin-inline:auto;overflow:visible}.nav-title,.nav-inner>strong,body>nav>strong{position:static;grid-column:1/-1;white-space:normal}.nav-inner>a,body>nav>a{display:flex;min-width:0;min-height:2.75rem;align-items:center;justify-content:center;text-align:center;white-space:normal}main,.container{width:min(100%,calc(var(--content) + 2rem));padding:clamp(.75rem,2.2vw,2rem)}.grid>*,.align-grid>*,.gallery>*,.video-grid>*,.cols>*{min-width:0}.table,.table-wrap{max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain;-webkit-overflow-scrolling:touch}
+@media(min-width:23.4375rem){.nav-inner,body>nav{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:48rem){.cols,.grid,.gallery,.video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}table,.align-table{min-width:100%}}@media(min-width:64rem){.nav-inner,body>nav{display:flex;flex-wrap:wrap;justify-content:center}.nav-title,.nav-inner>strong,body>nav>strong{flex-basis:100%;text-align:center}}@media(max-width:23.4375rem){.hero-photo-below .hero-content{padding:1.25rem 0}.hero-photo-below .hero-bg{width:100%;margin-bottom:.75rem}main,.container{padding:.75rem}.actions>button,.print-actions>button{width:100%}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}@media(forced-colors:active){button,.btn,.nav a,nav a,.tag,.badge{border:1px solid ButtonText}}@media print{html,body{overflow:visible}.nav,nav,.skip,.no-print,button,.btn,.actions,.print-actions,.video,.video-grid{display:none!important}.hero-photo-below{display:block;padding:.5cm;color:#111;background:#fff;border-bottom:1px solid #777}.hero-photo-below .hero-content{width:auto;padding:0}.hero-photo-below .hero-content h1,.hero-photo-below .hero-content p{color:#111;text-shadow:none}.hero-photo-below .hero-bg{display:none}.table,.table-wrap{overflow:visible}table,.align-table{min-width:0}thead{display:table-header-group}}
+
+header>.hero-content, .hero>.hero-content{order:1}header>.hero-content>*:not(h1),.hero>.hero-content>*:not(h1){display:none!important}
+
+
+
+:root{
+  color-scheme:light;
+  --ui-bg:#f3f6f4;
+  --ui-surface:#fffdf8;
+  --ui-text:#1d2d32;
+  --ui-muted:#526268;
+  --ui-primary:#0f5d50;
+  --ui-primary-strong:#0a433a;
+  --ui-accent:#8a3d1c;
+  --ui-accent-strong:#642b14;
+  --ui-gold:#b6851f;
+  --ui-border:#b9c9c3;
+  --ui-focus:#ffbf47;
+  --ui-danger:#8f2f2a;
+  --ui-radius-sm:.625rem;
+  --ui-radius-md:1rem;
+  --ui-radius-lg:1.375rem;
+  --ui-shadow:0 .25rem 1rem rgb(20 52 45 / .10);
+  --ui-content:76rem;
+  --ui-gutter:clamp(.75rem,3vw,2rem);
+  --ui-tap:2.75rem;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{min-width:0;overflow-x:clip;scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:1rem}
+body{min-width:0;max-width:100%;margin:0;overflow-x:clip;color:var(--ui-text);background:linear-gradient(180deg,#fafcfb 0,var(--ui-bg) 34rem);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:1rem;line-height:1.65}
+header,main,footer,nav,section,article,aside,figure,div{min-width:0}
+main,.container,.wrap{width:min(100%,calc(var(--ui-content) + 2 * var(--ui-gutter)));margin-inline:auto;padding-inline:var(--ui-gutter)}
+img,picture,video,canvas,iframe{display:block;max-width:100%;height:auto}
+img{filter:none!important;opacity:1!important}
+svg{max-width:100%;height:auto}
+h1,h2,h3,h4{overflow-wrap:break-word;word-break:normal;hyphens:auto;text-wrap:balance;line-height:1.2}
+p,li,td,th,figcaption,.caption,.cap{overflow-wrap:anywhere}
+a{color:#145b78;text-decoration-thickness:.09em;text-underline-offset:.18em}
+a:hover{color:var(--ui-accent)}
+:where(a,button,input,textarea,select,summary,[tabindex]):focus-visible{outline:.2rem solid var(--ui-focus)!important;outline-offset:.2rem!important;box-shadow:0 0 0 .18rem #fff,0 0 0 .4rem var(--ui-focus)!important}
+:where(button,.btn,a,summary){-webkit-tap-highlight-color:transparent}
+button,.btn,input,select,textarea,summary{font:inherit}
+button,.btn,summary,.nav a,nav a{min-height:var(--ui-tap)}
+button,.btn{max-width:100%;padding:.7rem 1rem;border-radius:999px;transition:background-color .18s ease,color .18s ease,border-color .18s ease,box-shadow .18s ease,transform .18s ease}
+button:hover,.btn:hover{transform:translateY(-1px)}
+button:active,.btn:active,a:active,summary:active{transform:translateY(1px)}
+.skip{z-index:10000}
+header{display:flex!important;min-height:0!important;padding:0!important;flex-direction:column!important;overflow:hidden;color:#fff;background:var(--ui-primary-strong);border-bottom:.35rem solid var(--ui-gold)}
+header::before,header::after{display:none!important;content:none!important}
+header>.hero-bg{position:relative!important;inset:auto!important;z-index:0!important;order:0!important;width:100%!important;height:auto!important;max-height:none!important;margin:0!important;overflow:hidden;background:#dfe8e4}
+header>.hero-bg a,header>.hero-bg img{display:block;width:100%;height:auto}
+header>.hero-bg img{aspect-ratio:16/7;object-fit:cover;object-position:center;background:transparent}
+header>.hero-content,header>.wrap,header>.header-copy{position:relative!important;z-index:1!important;order:1!important;width:min(100%,var(--ui-content));margin-inline:auto;padding:clamp(1.25rem,4vw,2.75rem) var(--ui-gutter)!important;color:#fff;background:transparent!important;text-align:center}
+header h1,header h2,header p{max-width:68rem;margin-inline:auto;color:#fff!important;text-shadow:none!important}
+header .tag,header .badge{color:#fff!important;background:var(--ui-accent-strong)!important;border:1px solid #fff!important}
+.nav,body>nav{position:static!important;width:100%!important;margin:0!important;padding:.65rem var(--ui-gutter)!important;overflow:visible!important;background:rgb(255 253 248 / .98)!important;border-bottom:1px solid var(--ui-border);box-shadow:var(--ui-shadow)}
+.nav-inner,body>nav{display:grid!important;grid-template-columns:minmax(0,1fr);gap:.5rem;align-items:stretch}
+.nav-inner>strong,body>nav>strong{position:static!important;grid-column:1/-1;padding:.3rem;color:var(--ui-accent-strong);background:transparent!important;text-align:center;white-space:normal!important}
+.nav-inner>a,body>nav>a{display:flex!important;min-width:0!important;align-items:center;justify-content:center;padding:.55rem .7rem;text-align:center;white-space:normal!important;border:1px solid transparent;border-radius:999px}
+.grid,.gallery,.ext-media,.cols,.cards,.sessions,.session-grid{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:1rem!important}
+.grid>*,.gallery>*,.ext-media>*,.cols>*,.cards>*,.sessions>*,.session-grid>*{min-width:0}
+.card,.exercise,.intro,.rubric,.box,.task,.media-card,.gallery-item,details{max-width:100%;border-color:var(--ui-border)!important;border-radius:var(--ui-radius-lg)!important;box-shadow:var(--ui-shadow)}
+.table-wrap{width:100%;max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain;-webkit-overflow-scrolling:touch}
+table{width:100%;max-width:100%;border-collapse:collapse}
+th,td{padding:.65rem;vertical-align:top}
+textarea,input,select{max-width:100%}
+textarea{width:100%;resize:vertical}
+details{overflow:hidden}
+details[open]{overflow:visible}
+details>summary{display:list-item;padding:1rem 1.1rem;cursor:pointer;list-style-position:inside}
+details>summary:hover{color:#fff;background:var(--ui-accent)}
+figure{max-width:100%;margin-inline:0}
+footer{display:flex;min-height:0;align-items:center;justify-content:center;margin-top:2rem;padding:1.25rem var(--ui-gutter);color:#fff;background:var(--ui-primary-strong);border-top:.3rem solid var(--ui-gold);text-align:center}
+footer p{max-width:var(--ui-content);margin:0;color:#fff}
+@media (min-width:23.4375rem){.nav-inner,body>nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:48rem){.grid,.gallery,.ext-media,.cols,.cards,.sessions,.session-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.nav-inner,body>nav{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:64rem){.nav-inner,body>nav{display:flex!important;flex-wrap:wrap;justify-content:center}.nav-inner>strong,body>nav>strong{flex-basis:100%}.grid,.cards,.sessions,.session-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media (min-width:90rem){body{font-size:1.0625rem}}
+@media (max-width:20rem){body{font-size:.9375rem}main,.container,.wrap{padding-inline:.625rem}button,.btn,.actions button,.document-actions button{width:100%}header>.hero-bg img{aspect-ratio:4/3}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+@media (forced-colors:active){button,.btn,a,summary{border:1px solid ButtonText}.tag,.badge{border:1px solid CanvasText!important}}
+@media print{
+  @page{size:A4;margin:1.4cm}
+  html,body{overflow:visible!important;color:#111;background:#fff;font-size:10pt}
+  .skip,.nav,body>nav,.no-print,.actions,.document-actions,button,.btn{display:none!important}
+  header{display:block!important;color:#111;background:#fff;border:1px solid #777}
+  header>.hero-bg{display:none!important}
+  header>.hero-content,header>.wrap,header>.header-copy{width:auto;padding:.5cm!important}
+  header h1,header h2,header p,header .tag,header .badge{color:#111!important;background:#fff!important;border-color:#777!important}
+  main,.container,.wrap{width:100%;padding:0}
+  .grid,.gallery,.ext-media,.cols,.cards,.sessions,.session-grid{display:block!important}
+  .card,.exercise,.intro,.rubric,.box,.task,.media-card,.gallery-item,details,figure{box-shadow:none!important;break-inside:avoid}
+  details>summary{display:none}
+  details>:not(summary){display:block!important}
+  .table-wrap{overflow:visible!important}
+  table{font-size:8.5pt}
+  thead{display:table-header-group}
+  h1,h2,h3,h4{break-after:avoid}
+  a{color:#111;text-decoration:underline}
+  footer{color:#111;background:#fff;border-top:1px solid #777}
+  footer p{color:#111}
+}
+
+html,body{overflow-x:clip!important}.hero-photo-below{display:flex!important;flex-direction:column!important;padding:0!important}.hero-photo-below>.hero-bg{position:relative!important;inset:auto!important;z-index:0!important;order:0!important;width:100%!important;height:auto!important;margin:0!important}.hero-photo-below>.hero-bg a,.hero-photo-below>.hero-bg img{display:block;width:100%;height:auto}.hero-photo-below>.hero-bg img{aspect-ratio:6894/4587;object-fit:contain;object-position:center;background:#e6dfd2}.hero-photo-below>.hero-content{order:1!important;width:min(100%,68rem)!important;margin-inline:auto!important;padding:clamp(1.25rem,4vw,2.4rem) var(--ui-gutter,1rem)!important;background:transparent!important;border:0!important;box-shadow:none!important}.hero-photo-below>.hero-content h1{color:#fff!important;background:transparent!important;text-shadow:none!important}.media-credit{margin:.5rem 0 0;padding:.65rem .8rem;color:var(--ui-muted,#526268);background:#fffaf0;font-size:.875rem}.video-fallback{display:inline-flex;margin:.6rem 0 0}footer,footer p{width:100%;text-align:center;overflow-wrap:anywhere}@media(max-width:23.4375rem){table,.align-table{min-width:30rem}}@media print{details,details[open]{display:block!important;overflow:visible!important}details>summary{display:none!important}details>*:not(summary){display:block!important}.table,.table-wrap{overflow:visible!important}textarea{min-height:4cm;border:1px solid #777!important}.hero-photo-below>.hero-bg{display:none!important}footer{break-inside:avoid}}
+html,body{overflow-x:clip!important}.hero-photo-layout{display:flex!important;min-height:0!important;padding:0!important;flex-direction:column!important;background:#0a433a!important}.hero-photo-layout>.hero-bg{position:relative!important;order:0!important;width:100%!important;height:auto!important;margin:0!important}.hero-photo-layout>.hero-bg img{display:block;width:100%!important;height:auto!important;aspect-ratio:auto!important;object-fit:contain!important;background:#f2eee5}.hero-photo-layout>.hero-content{order:1!important;width:min(100%,76rem)!important;margin:auto!important;padding:clamp(1.25rem,4vw,2.5rem) clamp(.75rem,3vw,2rem)!important;background:transparent!important}.actions,.print-actions{display:flex!important;flex-wrap:wrap!important;align-items:center!important;justify-content:center!important;gap:.75rem!important;width:min(100%,76rem)!important;margin:1rem auto!important;padding-inline:clamp(.75rem,3vw,2rem)!important}.actions>button,.print-actions>button{margin:0!important}.table,.table-wrap{max-width:100%;overflow-x:auto}.table:focus-visible,.table-wrap:focus-visible{outline:.2rem solid #ffbf47;outline-offset:.2rem}footer,footer p{width:100%;text-align:center;overflow-wrap:anywhere}@media(max-width:23.4375rem){main,.container,.wrap{padding:.75rem!important}.actions,.print-actions{flex-direction:column!important}.actions>button,.print-actions>button{width:min(100%,22rem)!important}table,.align-table{min-width:30rem}}@media print{.actions,.print-actions{display:none!important}.hero-bg{display:block!important}.hero-bg img{width:100%!important;max-height:5.2cm!important;object-fit:contain!important}details.extension,details.extension[open],details.extension-block,details.extension-block[open]{display:block!important;overflow:visible!important}details.extension>summary,details.extension-block>summary{display:none!important}details.extension>*:not(summary),details.extension-block>*:not(summary){display:block!important}.table,.table-wrap{overflow:visible!important}textarea{min-height:4cm;border:1px solid #777!important}footer{break-inside:avoid}}</style><meta content="https://hadrim-dnl.github.io/mathematiques-espagnol/04-ficha-curso-nazca.html" property="og:url"/><meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="googlebot"/><style id="audit-final-wcag-seo">
+html,body{max-width:100%;overflow-x:clip}*,*::before,*::after{box-sizing:border-box}img,video,iframe,svg,canvas{max-width:100%;height:auto}.btn-complete[data-session],.actions,.print-actions,.document-actions{margin-inline:auto;justify-content:center;text-align:center}.btn-complete[data-session]{display:flex;width:fit-content}.footer,footer,footer p,.footer-content{width:100%;text-align:center;margin-inline:auto}:where(a,button,input,textarea,select,summary,[tabindex]):focus-visible{outline:.2rem solid #ffbf47;outline-offset:.2rem}a,button,summary{min-height:2.75rem}.table-wrap{max-width:100%;overflow-x:auto}@media(max-width:23.4375rem){.btn-complete[data-session],.actions>button,.print-actions>button,.document-actions>button{width:100%}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "url": "https://hadrim-dnl.github.io/mathematiques-espagnol/04-ficha-curso-nazca.html", "name": "Nasca: regularidades, transformaciones y modelización geomét", "description": "Curso DNL sobre geometría nasca: simetría, rotación, traslación, frisos, escala, medidas y verificación de regularidades con prudencia cultural.", "inLanguage": "es-ES", "educationalLevel": "Lycée / Seconde", "isPartOf": {"@type": "WebSite", "name": "DNL mathématiques en espagnol au lycée | Parcours 90 h", "url": "https://hadrim-dnl.github.io/mathematiques-espagnol/"}}</script>
+
+
+
+
+
+
+<!-- STYLE-OR-MAILLAGE-FIN-DEBUT -->
+<style id="style-or-maillage-fin">
+:root {
+  --maillage-or-clair: #f8d96a;
+  --maillage-or: #d4a72c;
+  --maillage-or-fonce: #725300;
+  --maillage-texte: #211800;
+  --maillage-focus: #005fcc;
+}
+
+/*
+  Maillage en bas des pages :
+  - seo-sequence-nav : parcours, module precedent, module suivant ;
+  - related-resource : fiche de cours, fiche de travail, retour au module.
+*/
+nav.seo-sequence-nav,
+nav.related-resource {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: .75rem !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: min(calc(100% - 1.5rem), 76rem) !important;
+  max-width: 76rem !important;
+  margin: 2rem auto !important;
+  padding: 1rem !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  text-align: center !important;
+}
+
+nav.seo-sequence-nav > a,
+nav.related-resource > a {
+  display: inline-flex !important;
+  min-width: 0 !important;
+  min-height: 2.75rem !important;
+  max-width: 100% !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: .75rem 1.1rem !important;
+  color: var(--maillage-texte) !important;
+  background: linear-gradient(
+    180deg,
+    var(--maillage-or-clair) 0%,
+    var(--maillage-or) 100%
+  ) !important;
+  border: 2px solid var(--maillage-or-fonce) !important;
+  border-radius: .8rem !important;
+  box-shadow: 0 .28rem .65rem rgb(70 48 0 / 24%) !important;
+  font: inherit !important;
+  font-weight: 850 !important;
+  line-height: 1.25 !important;
+  text-align: center !important;
+  text-decoration: none !important;
+  white-space: normal !important;
+  overflow-wrap: anywhere !important;
+  cursor: pointer !important;
+  touch-action: manipulation !important;
+  transition: transform 160ms ease, box-shadow 160ms ease,
+              color 160ms ease, background 160ms ease !important;
+}
+
+nav.seo-sequence-nav > a:hover,
+nav.related-resource > a:hover {
+  color: #ffffff !important;
+  background: var(--maillage-or-fonce) !important;
+  border-color: var(--maillage-or-fonce) !important;
+  box-shadow: 0 .42rem .9rem rgb(70 48 0 / 32%) !important;
+  transform: translateY(-1px) !important;
+}
+
+nav.seo-sequence-nav > a:focus-visible,
+nav.related-resource > a:focus-visible {
+  outline: 3px solid var(--maillage-focus) !important;
+  outline-offset: 3px !important;
+}
+
+nav.seo-sequence-nav > a:active,
+nav.related-resource > a:active {
+  box-shadow: none !important;
+  transform: translateY(0) !important;
+}
+
+nav.seo-sequence-nav > a[aria-current="page"],
+nav.related-resource > a[aria-current="page"] {
+  color: #ffffff !important;
+  background: var(--maillage-or-fonce) !important;
+  border-color: #3f2d00 !important;
+  box-shadow: inset 0 0 0 2px #fff0ad !important;
+}
+
+/* Mobile : un bouton par ligne, sans debordement horizontal. */
+@media (max-width: 23.4375rem) {
+  nav.seo-sequence-nav,
+  nav.related-resource {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: calc(100% - 1rem) !important;
+    padding: .5rem !important;
+  }
+
+  nav.seo-sequence-nav > a,
+  nav.related-resource > a {
+    width: 100% !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  nav.seo-sequence-nav > a,
+  nav.related-resource > a {
+    transition: none !important;
+  }
+}
+
+@media print {
+  nav.seo-sequence-nav,
+  nav.related-resource {
+    display: none !important;
+  }
+}
+</style>
+<!-- STYLE-OR-MAILLAGE-FIN-FIN -->
+
+</head>
+<body data-extension-policy="collapsed-on-load"><a class="skip" href="#contenido">Ir al contenido principal</a>
+<header class="hero hero-photo-layout" id="top">
+<div class="hero-bg"><a aria-label="Vista aérea del geoglifo del mono de Nazca (se abre en una nueva pestaña)" class="imglink" href="https://commons.wikimedia.org/wiki/File:Líneas_de_Nazca,_Nazca,_Perú,_2015-07-29,_DD_49.JPG" rel="noopener noreferrer" target="_blank" title="Abrir la fotografía en una pestaña nueva"><img alt="Vista aérea del geoglifo del mono de Nazca" data-offline-message="Imagen no disponible sin conexión." decoding="async" fetchpriority="high" height="4587" src="https://commons.wikimedia.org/wiki/Special:FilePath/Líneas%20de%20Nazca%2C%20Nazca%2C%20Perú%2C%202015-07-29%2C%20DD%2049.JPG?width=1600" style="max-width:100%;height:auto" width="6894"/></a></div><div class="hero-content"><h1 id="titulo-pagina">Nasca: regularidades, transformaciones y modelización geométrica</h1></div></header>
+<div aria-label="Impresión de la ficha de curso Nazca" class="print-actions no-print" role="group"><button data-action="download-text" type="button">Descargar texto</button><button data-action="print" type="button">Imprimir</button></div>
+<nav aria-label="Navegación principal de la ficha" class="nav"><div class="nav-inner"><strong>Navegación:</strong><a href="#resumen">Conceptos</a><a href="#herramientas-4eso">Herramientas</a><a href="#modelos">Modelos</a><a href="#procedimientos">Métodos</a><a href="#puente">Progresión</a><a href="#herramientas">Controles</a><a href="#plantillas">Frases</a><a href="#kit-matematico">Evidencia</a><a href="#videos-matematicos">Vídeos</a><a href="#extensiones">Contexto</a></div></nav>
+<main aria-labelledby="titulo-pagina" class="container" id="contenido" tabindex="-1">
+<section aria-labelledby="titulo-marco-modulo" class="card" id="marco-modulo"><h2 id="titulo-marco-modulo">Objetivos, nivel y pregunta guía</h2><ul><li>Nivel: Seconde general y tecnológica; nivel lingüístico orientativo A2 hacia B1.</li><li>Pregunta guía: ¿Cómo puede un modelo geométrico describir una imagen patrimonial sin sustituir el contexto histórico y cultural?</li><li>Prerrequisitos: fracciones, porcentajes, proporcionalidad, teorema de Pitágoras y transformaciones del plano.</li><li>Producción: un motivo anotado con una transformación, un cálculo comprobado y una conclusión cultural prudente.</li></ul></section><section aria-labelledby="titulo-seccion-8" class="card" id="resumen"><h2 id="titulo-seccion-8">1. Conceptos matemáticos</h2><h3>1.1. Motivo, patrón y friso</h3><p>Un friso es una configuración periódica en una dirección. Siempre admite una traslación y puede admitir otras simetrías.</p><h3>1.2. Rotación regular</h3><div class="formula">Para n motivos distribuidos regularmente alrededor de un mismo centro: α = 360° ÷ n</div><h3>1.3. Razón y comparación</h3><div class="formula">Razón = medida A ÷ medida B</div><p>Una razón se interpreta comparándola con 1 o con otra razón. No basta con calcular: hay que explicar qué describe.</p><h3>1.4. Porcentaje</h3><div class="formula">Porcentaje = parte ÷ total × 100</div><h3>1.5. Escala</h3><div class="formula">Escala numérica = longitud en el dibujo ÷ longitud real, expresadas en la misma unidad.</div><h3>1.6. Pitágoras en un modelo rectangular</h3><div class="formula">En un rectángulo modelo: d = √(L² + l²)</div><h3>1.7. Medición crítica</h3><p>Una medida tomada sobre una fotografía puede depender de la perspectiva, del encuadre, de la escala disponible y del estado de conservación.</p></section><section aria-labelledby="titulo-seccion-9" class="card" id="herramientas-4eso"><h2 id="titulo-seccion-9">1.8. Herramientas matemáticas de consolidación</h2><div class="grid"><div class="box"><h3>Razones y comparación con 1</h3><p>Calcula una razón con magnitudes expresadas en la misma unidad. Si H÷A es mayor que 1, el objeto es más alto que ancho; si es menor que 1, es más ancho que alto.</p></div><div class="box"><h3>Escala</h3><p>Convierte primero las unidades. Después aplica la relación entre la medida del dibujo y la medida real, y escribe la unidad final.</p></div><div class="box"><h3>Rotación regular</h3><p>Cuando n motivos ocupan una vuelta completa y están distribuidos regularmente, el ángulo entre dos motivos consecutivos es 360°÷n.</p></div><div class="box"><h3>Medición prudente</h3><p>Una fotografía puede deformar longitudes por la perspectiva o el encuadre. Toda medida debe presentarse como estimación si no existe una escala fiable.</p></div></div></section>
+<section aria-labelledby="titulo-seccion-10" class="card" id="modelos"><h2 id="titulo-seccion-10">2. Modelos matemáticos aplicados a Nazca</h2><div class="grid"><div class="box"><h3>Geoglifo como rectángulo envolvente</h3><p>Permite estimar largo, ancho, diagonal y escala; no reproduce toda la forma real.</p></div><div class="box"><h3>Vasija como objeto proporcional</h3><p>La comparación H/A ayuda a describir la silueta sin confundir estética y cálculo.</p></div><div class="box"><h3>Borde circular como rotación</h3><p>Si los motivos se reparten regularmente, el ángulo entre dos motivos depende de una vuelta completa de 360°.</p></div><div class="box"><h3>Banda decorativa como friso</h3><p>Una banda se puede estudiar mediante traslación, alternancia de colores y porcentaje de altura.</p></div></div></section>
+<section aria-labelledby="titulo-seccion-11" class="card" id="procedimientos"><h2 id="titulo-seccion-11">3. Procedimientos matemáticos</h2><div class="grid"><div class="box"><h3>Método 1 · Observo</h3><ol><li>Identifico el objeto: vasija, banda, geoglifo o motivo.</li><li>Busco ejes, centros, repeticiones y colores.</li><li>Nombro la transformación si existe.</li></ol></div><div class="box"><h3>Método 2 · Mido</h3><ol><li>Escribo las medidas útiles.</li><li>Indico unidades.</li><li>Compruebo si debo convertir.</li></ol></div><div class="box"><h3>Método 3 · Calculo</h3><ol><li>Elijo fórmula.</li><li>Escribo operación sin saltar etapas.</li><li>Verifico el orden de magnitud.</li></ol></div><div class="box"><h3>Método 4 · Interpreto</h3><ol><li>Explico qué representa el resultado.</li><li>Relaciono con la forma o el diseño.</li><li>Reconozco el límite del modelo.</li></ol></div></div><h3>Errores frecuentes</h3><ul><li>Confundir una fracción con un porcentaje.</li><li>Olvidar la unidad.</li><li>Usar un resultado numérico sin interpretación.</li><li>Presentar una hipótesis cultural como si fuera una prueba matemática.</li></ul></section>
+<section aria-labelledby="titulo-seccion-12" class="card" id="puente"><h2 id="titulo-seccion-12">4. Progresión de los aprendizajes</h2><div class="grid"><div class="box"><h3>Apoyo</h3><p>Clasificar, describir y justificar con vocabulario geométrico.</p></div><div class="box"><h3>Consolidación</h3><p>Utilizar una fórmula o una razón y escribir una frase de interpretación.</p></div><div class="box"><h3>Profundización</h3><p>Combinar modelo, cálculo y justificación. Verificar las restricciones una por una.</p></div><div class="box"><h3>Desafío guiado</h3><p>Generalizar, criticar la medición, construir criterios y producir una síntesis.</p></div></div></section>
+<section aria-labelledby="titulo-seccion-13" class="card" id="herramientas"><h2 id="titulo-seccion-13">5. Controles de transformación y medición</h2><div class="grid"><div class="box"><h3>Lista de control de rotación</h3><ul><li>¿Hay una vuelta completa?</li><li>¿Los motivos están distribuidos regularmente?</li><li>¿He usado 360°?</li></ul></div><div class="box"><h3>Lista de control de porcentaje</h3><ul><li>¿Cuál es la parte?</li><li>¿Cuál es el total?</li><li>¿He multiplicado por 100?</li></ul></div><div class="box"><h3>Lista de control de escala</h3><ul><li>¿La escala está indicada?</li><li>¿Las unidades son compatibles?</li><li>¿El resultado final tiene sentido?</li></ul></div><div class="box"><h3>Lista de control de diseño</h3><ul><li>¿Respeta eje, número de motivos y colores?</li><li>¿La banda respeta la condición de proporción?</li><li>¿La justificación es clara?</li></ul></div></div></section>
+<section aria-labelledby="titulo-seccion-14" class="card" id="plantillas"><h2 id="titulo-seccion-14">6. Modelos para redactar en español</h2><div class="grid"><div class="box"><h3>Respuesta completa</h3><p><strong>Observo</strong> …. <strong>Mido</strong> …. <strong>Calculo</strong> con …. <strong>Interpreto</strong> que ….</p></div><div class="box"><h3>Verificación</h3><p>“Lo verifico porque la unidad es … y el resultado parece coherente con ….”</p></div><div class="box"><h3>Modelo</h3><p>“Este modelo simplifica la figura porque …, pero permite estudiar ….”</p></div><div class="box"><h3>Prudencia cultural</h3><p>“El cálculo describe la forma; no prueba por sí solo la intención cultural.”</p></div></div></section>
+<section aria-labelledby="titulo-seccion-15" class="card" id="kit-matematico"><h2 id="titulo-seccion-15">7. Preparación de la evidencia</h2><p class="lead">Bloque operativo para seleccionar una fórmula, organizar las unidades, comprobar el resultado y redactar una interpretación. </p><div class="grid"><div class="box"><h3>Fórmulas clave</h3><ul><li>Rotación: α = 360° ÷ n.</li><li>Porcentaje: parte ÷ total × 100.</li><li>Razón: A ÷ B (interpretar comparando con 1).</li><li>Pitágoras: d = √(L² + l²).</li></ul></div><div class="box"><h3>Lista de control de unidades</h3><ul><li>¿He escrito las unidades?</li><li>¿He convertido cm ↔ m si hace falta?</li><li>¿Mi resultado tiene sentido (orden de magnitud)?</li></ul></div><div class="box"><h3>Lista de control de interpretación</h3><ul><li>¿Qué representa el número en el objeto?</li><li>¿Qué sugiere sobre la forma (sin exagerar)?</li><li>¿Reconozco un límite del modelo (foto, rectángulo…)?</li></ul></div><div class="box"><h3>Vocabulario útil en español</h3><ul><li>eje / espejo / mitad</li><li>motivo / banda / friso / repetición</li><li>escala / proporción / porcentaje</li><li>modelo / aproximación / límite</li></ul></div></div><h3>Aplicaciones del método</h3><div class="grid">
+<div class="box"><h3>Aplicación A · Rotación</h3><p>Si un borde tiene <em>n</em> motivos regulares, escribe primero α=360°÷n. Comprueba que n sea positivo y que n×α reconstruya una vuelta completa.</p></div>
+<div class="box"><h3>Aplicación B · Proporción</h3><p>Para comparar altura y anchura, calcula H÷A con las mismas unidades. Un valor mayor que 1 describe un objeto más alto que ancho.</p></div>
+<div class="box"><h3>Aplicación C · Escala</h3><p>Convierte primero las unidades; aplica después la relación entre dibujo y realidad. Indica siempre la unidad de la medida obtenida.</p></div>
+<div class="box"><h3>Aplicación D · Pitágoras</h3><p>En un rectángulo de lados L y l, la diagonal cumple d²=L²+l². La diagonal obtenida pertenece al modelo rectangular, no al contorno exacto del geoglifo.</p></div>
+</div>
+<h3>Tabla de decisión matemática</h3><div aria-label="Tabla desplazable: Tabla de decisión matemática" class="table-wrap" role="region" tabindex="0"><table><caption>Tabla: Tabla de decisión matemática</caption><thead><tr><th scope="col">Situación</th><th scope="col">Método</th><th scope="col">Control</th></tr></thead><tbody>
+<tr><td>Repetición alrededor de un centro</td><td>360°÷n</td><td>n×α=360°</td></tr>
+<tr><td>Parte de una longitud total</td><td>parte÷total×100</td><td>Resultado entre 0 % y 100 %</td></tr>
+<tr><td>Comparación de dos dimensiones</td><td>Razón con unidades iguales</td><td>Interpretación respecto a 1</td></tr>
+<tr><td>Medida sobre una fotografía</td><td>Escala + estimación</td><td>Incertidumbre y límite del modelo</td></tr>
+</tbody></table></div></section>
+<section aria-labelledby="titulo-seccion-16" class="card" id="videos-matematicos"><h2 id="titulo-seccion-16">8. Vídeos de apoyo matemático en español</h2><p>Recursos para repasar transformaciones y escalas antes de aplicarlas a una reproducción.</p><div class="video-grid"><div><h3>Transformaciones geométricas</h3><div class="video"><iframe allowfullscreen="" loading="lazy" src="https://www.youtube-nocookie.com/embed/-MYt7KNDTCg" title="Traslación, rotación y simetría para secundaria">El navegador no puede mostrar este vídeo integrado.</iframe></div><a class="video-fallback" href="https://www.youtube.com/watch?v=-MYt7KNDTCg" rel="noopener noreferrer" target="_blank">Abrir el vídeo en una pestaña nueva</a></div><div><h3>Escalas y proporcionalidad</h3><div class="video"><iframe allowfullscreen="" loading="lazy" src="https://www.youtube-nocookie.com/embed/o8JyvatuXr0" title="Escalas y proporcionalidad en español">El navegador no puede mostrar este vídeo integrado.</iframe></div><a class="video-fallback" href="https://www.youtube.com/watch?v=o8JyvatuXr0" rel="noopener noreferrer" target="_blank">Abrir el vídeo en una pestaña nueva</a></div></div></section><section aria-labelledby="titulo-seccion-17" class="card" id="cierre-didactico"><h2 id="titulo-seccion-17">8.1. Cierre didáctico de la ficha de curso</h2><div class="grid"><div class="box"><h3>Saber matemático</h3><p>Una regularidad geométrica se describe mediante una transformación y sus elementos característicos: eje para una simetría axial; centro y ángulo para una rotación; dirección, sentido y longitud para un vector de traslación. Las transformaciones conservan las longitudes y los ángulos.</p></div><div class="box"><h3>Control</h3><p>La prueba se basa en un trazado, una medida, una superposición o una verificación de las restricciones.</p></div><div class="box"><h3>Frase DNL</h3><p>«Se observa una …; lo verifico con …; sin embargo, esto no demuestra la intención cultural.»</p></div><div class="box"><h3>Prudencia cultural</h3><p>Las herramientas geométricas actuales describen regularidades visibles; no permiten reconstruir por sí solas los significados ni las intenciones de quienes produjeron estos objetos y geoglifos.</p></div></div></section><details class="extension" id="extensiones"><summary>9. Contexto asociado</summary><div class="note ext-explain">Contexto histórico, técnico y patrimonial directamente relacionado con la geometría y la cultura nasca. En este recurso se usa «nasca» para la cultura y «Nazca» cuando forma parte de un nombre propio o de la grafía de una fuente.</div></details>
+<details class="extension" id="extension-2"><summary>9.1. Geoglifos y paisaje desértico</summary><section aria-labelledby="titulo-seccion-19" class="card"><h2 id="titulo-seccion-19">9.1. Geoglifos y paisaje desértico</h2><div class="ext-explain">Síntesis — En numerosos geoglifos de las pampas de Nasca y Palpa se retiraron piedras superficiales oscuras para hacer visible un suelo más claro. La aridez contribuyó a su conservación, pero la superficie sigue siendo frágil.<br/>Uso DNL-matemáticas — Identifica formas, estima longitudes con una escala y distingue una medida, una aproximación y una interpretación cultural.</div><div class="grid"><div class="gallery-item"><a aria-label="Fotografía aérea del colibrí de Nazca (se abre en una nueva pestaña)" class="imglink" href="https://commons.wikimedia.org/wiki/File:L%C3%ADneas_de_Nazca,_Nazca,_Per%C3%BA,_2015-07-29,_DD_52.JPG" rel="noopener noreferrer" target="_blank" title="Abrir la fotografía en una pestaña nueva"><img alt="Fotografía aérea del colibrí de Nazca" data-offline-message="Imagen no disponible sin conexión." decoding="async" height="4755" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%ADneas%20de%20Nazca%2C%20Nazca%2C%20Per%C3%BA%2C%202015-07-29%2C%20DD%2052.JPG?width=1200" style="max-width:100%;height:auto" width="7836"/></a><div class="caption">El colibrí: escala amplia, curvas y observación aérea.</div><p class="media-credit">Colibrí de las Líneas de Nazca, fotografía aérea de Diego Delso, 29 de julio de 2015, CC BY-SA 4.0, vía Wikimedia Commons.</p></div><div><h3>Vídeo en español — Líneas de Nazca</h3><div class="video"><iframe allowfullscreen="" loading="lazy" src="https://www.youtube-nocookie.com/embed/5Iu3zq7n6IU" title="Líneas y geoglifos de Nasca y Palpa">El navegador no puede mostrar este vídeo integrado.</iframe></div><a class="video-fallback" href="https://www.youtube.com/watch?v=5Iu3zq7n6IU" rel="noopener noreferrer" target="_blank">Abrir el vídeo en una pestaña nueva</a></div></div></section></details>
+<details class="extension" id="extension-3"><summary>9.2. Cahuachi y organización regional</summary><section aria-labelledby="titulo-seccion-20" class="card"><h2 id="titulo-seccion-20">9.2. Cahuachi y organización regional</h2><div class="ext-explain">Síntesis — Cahuachi se presenta aquí como un sitio arqueológico vinculado a la región nasca. Sus funciones precisas, su cronología y sus relaciones regionales requieren una fuente arqueológica identificada; esos detalles no son verificables aquí. Uso DNL-matemáticas — Ordena hechos documentados en una cronología e interpreta distancias en un mapa.</div><div class="grid"><div class="gallery-item"><a aria-label="Fotografía del centro ceremonial de Cahuachi (se abre en una nueva pestaña)" class="imglink" href="https://commons.wikimedia.org/wiki/File:Cahuachi.jpg" rel="noopener noreferrer" target="_blank" title="Abrir la fotografía en una pestaña nueva"><img alt="Fotografía del centro ceremonial de Cahuachi" data-offline-message="Imagen no disponible sin conexión." decoding="async" height="1314" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Cahuachi.jpg?width=1200" style="max-width:100%;height:auto" width="5172"/></a><div class="caption">Cahuachi: arquitectura, territorio y vida ceremonial.</div><p class="media-credit">Sitio arqueológico de Cahuachi; autor y licencia de este archivo exacto: no verificables en este audit.</p></div><div><h3>Vídeo en español — Cultura Nazca</h3><div class="video"><iframe allowfullscreen="" loading="lazy" src="https://www.youtube-nocookie.com/embed/CnbueXtVVLY" title="Cahuachi, centro ceremonial Nazca">El navegador no puede mostrar este vídeo integrado.</iframe></div><a class="video-fallback" href="https://www.youtube.com/watch?v=CnbueXtVVLY" rel="noopener noreferrer" target="_blank">Abrir el vídeo en una pestaña nueva</a></div></div></section></details>
+<details class="extension" id="extension-4"><summary>9.3. Puquios e ingeniería hidráulica</summary><section aria-labelledby="titulo-seccion-21" class="card"><h2 id="titulo-seccion-21">9.3. Puquios e ingeniería hidráulica</h2><div class="ext-explain">Síntesis — Los puquios de la región son sistemas de captación y conducción de agua. La datación, las fases de transformación y la forma actual de los accesos requieren una fuente arqueológica precisa; esos detalles no son verificables aquí. Uso DNL-matemáticas — Observa recorridos, pendientes y longitudes sin deducir una datación a partir de la forma.</div><div class="grid"><div class="gallery-item"><a aria-label="Fotografía de un acceso en espiral de Cantalloc (se abre en una nueva pestaña)" class="imglink" href="https://commons.wikimedia.org/wiki/File:Acueductos_subterr%C3%A1neos_de_Cantalloc,_Nazca,_Per%C3%BA,_2015-07-29,_DD_11.JPG" rel="noopener noreferrer" target="_blank" title="Abrir la fotografía en una pestaña nueva"><img alt="Fotografía de un acceso en espiral de Cantalloc" data-offline-message="Imagen no disponible sin conexión." decoding="async" height="4155" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Acueductos%20subterr%C3%A1neos%20de%20Cantalloc%2C%20Nazca%2C%20Per%C3%BA%2C%202015-07-29%2C%20DD%2011.JPG?width=1200" style="max-width:100%;height:auto" width="6499"/></a><div class="caption">Cantalloc: espiral de acceso y gestión del agua.</div><p class="media-credit">Acceso de Cantalloc, fotografía de Diego Delso, 29 de julio de 2015, CC BY-SA 4.0, vía Wikimedia Commons.</p></div><div><h3>Vídeo en español — Acueductos de Cantalloc</h3><div class="video"><iframe allowfullscreen="" loading="lazy" src="https://www.youtube-nocookie.com/embed/07mtFa7_Wnc" title="Acueductos de Cantalloc y puquios">El navegador no puede mostrar este vídeo integrado.</iframe></div><a class="video-fallback" href="https://www.youtube.com/watch?v=07mtFa7_Wnc" rel="noopener noreferrer" target="_blank">Abrir el vídeo en una pestaña nueva</a></div></div></section></details>
+<details class="extension" id="extension-5"><summary>9.4. Cerámica, textiles y conservación</summary><section aria-labelledby="titulo-seccion-22" class="card"><h2 id="titulo-seccion-22">9.4. Cerámica, textiles y conservación</h2><div class="ext-explain">Síntesis — En determinadas cerámicas y textiles nasca se observan colores, bandas y motivos repetidos. El estudio de técnicas, usos e iconografía requiere la ficha de la pieza y su contexto arqueológico.<br/>Uso DNL-matemáticas — Reconoce frisos, simetrías y proporciones; calcula la parte ocupada por una banda y explica los límites de medir una fotografía.</div><div class="grid"><div class="gallery-item"><a aria-label="Fotografía de una vasija nasca (se abre en una nueva pestaña)" class="imglink" href="https://commons.wikimedia.org/wiki/File:Double_Spout_Bottle_MET_DP218996.jpg" rel="noopener noreferrer" target="_blank" title="Abrir la fotografía en una pestaña nueva"><img alt="Fotografía de una vasija nasca" data-offline-message="Imagen no disponible sin conexión." decoding="async" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Double%20Spout%20Bottle%20MET%20DP218996.jpg?width=1200"/></a><div class="caption">Vasija nasca: bandas, colores y proporciones.</div><p class="media-credit">Botella nasca de doble pico; imagen de The Metropolitan Museum of Art, dominio público.</p></div><div><h3>Vídeo en español — Cerámica Nazca</h3><div class="video"><iframe allowfullscreen="" loading="lazy" src="https://www.youtube-nocookie.com/embed/CRAhNmp67ik" title="Cerámica Nazca en español">El navegador no puede mostrar este vídeo integrado.</iframe></div><a class="video-fallback" href="https://www.youtube.com/watch?v=CRAhNmp67ik" rel="noopener noreferrer" target="_blank">Abrir el vídeo en una pestaña nueva</a></div></div></section></details></main>
+<nav aria-label="Navegación contextual" class="seo-sequence-nav"><a href="index-ES.html">Itinerario DNL de Matemáticas en español</a><a href="seconde-modulo1-es.html">Módulo 1: matemáticas precolombinas</a></nav><footer role="contentinfo"><p>🌄 Ficha de curso DNL · Matemáticas en español · Nasca: regularidades, transformaciones y modelización geométrica · Lycée-Pensionnat Sacré-Cœur, Reims · © 2026-2027 · CC BY-NC-SA 4.0.</p></footer>
+<script id="script-imprimer-autonomo">
+(() => {
+  "use strict";
+  const printButton = document.querySelector('[data-action="print"]');
+  printButton?.addEventListener("click", () => window.print());
+})();
+</script>
+<script id="script-media-fallback-autonomo">
+(() => {
+  "use strict";
+  document.querySelectorAll("img[data-offline-message]").forEach(image => {
+    image.addEventListener("error", () => {
+      image.hidden = true;
+      const container = image.closest(".gallery-item, .card, figure") || image.parentElement;
+      if (!container || container.querySelector(".offline-message")) return;
+      const message = document.createElement("p");
+      message.className = "offline-message";
+      message.textContent = image.dataset.offlineMessage;
+      container.appendChild(message);
+    }, { once: true });
+  });
+})();
+</script>
+<script id="script-descargar-texto">(() => {"use strict";const b=document.querySelector('[data-action="download-text"]');b?.addEventListener("click",()=>{const t=document.querySelector("main")?.innerText.trim()||"";const blob=new Blob([t],{type:"text/plain;charset=utf-8"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="curso-geometria-nazca.txt";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),0);});})();</script>
+<script id="script-extensions-course">(() => { "use strict"; const items=[...document.querySelectorAll("details.extension,details.extension-block")]; const closeAll=()=>items.forEach(item=>{item.open=false;item.removeAttribute("open");}); closeAll(); window.addEventListener("pageshow",closeAll); window.addEventListener("pagehide",closeAll); document.addEventListener("dnl:reset",closeAll); window.addEventListener("beforeprint",()=>items.forEach(item=>{item.open=true;})); window.addEventListener("afterprint",closeAll); })();</script>
+</body>
+</html>
