@@ -1,16 +1,5 @@
 # robots.txt - DNL mathematiques en espagnol
-# Site public : https://hadrim-dnl.github.io/mathematiques-espagnol/
-
 User-agent: *
 Allow: /
 
-# Fichiers techniques sans interet dans les resultats de recherche
-Disallow: /.git/
-Disallow: /.github/
-
-# Les ressources CSS, JavaScript, images et documents restent explorables.
-
 Sitemap: https://hadrim-dnl.github.io/mathematiques-espagnol/sitemap.xml
-
-# Fichier de presentation destine aux agents et assistants IA
-# https://hadrim-dnl.github.io/mathematiques-espagnol/llms.txt
