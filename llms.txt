@@ -1,0 +1,19 @@
+# DNL mathématiques en espagnol au lycée
+
+> Ressources pédagogiques gratuites et bilingues pour enseigner les mathématiques en espagnol au lycée français. Le parcours comprend 18 modules sur 90 heures, de la Seconde à la Terminale.
+
+## Pages principales
+- [Accueil en français](https://hadrim-dnl.github.io/mathematiques-espagnol/)
+- [Inicio en español](https://hadrim-dnl.github.io/mathematiques-espagnol/index-es.html)
+- [Sitemap XML](https://hadrim-dnl.github.io/mathematiques-espagnol/sitemap.xml)
+
+## Contenus
+- 6 modules de Seconde : civilisations précolombiennes, Al-Andalus, proportionnalité, statistiques, Gaudí et Borges.
+- 6 modules de Première : géométrie 3D, art cinétique, suites, probabilités, fractales et Octavio Paz.
+- 6 modules de Terminale : urbanisme, humanités numériques, statistiques, musique, art conceptuel et réalisme magique.
+- Modules transversaux sur les fêtes, traditions et musiques hispaniques.
+
+## Auteur et licence
+- Auteur : Mohammed Hadri
+- Établissement : Lycée Pensionnat Sacré-Cœur, Reims, France
+- Licence : CC BY-NC-SA 4.0
